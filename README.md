@@ -4,6 +4,8 @@
 
 [2026-12-04 阶段记录：有限储能的空间斥力场](research/2026-12-04-space-field.md) 汇总容量稀释、暗物质束缚相与视界张力猜想，并记录两项沿用标准距离关系的超新星检验。
 
+[最新研究交接：用观测尺度估算今天的斥力](research/2026-12-04-handoff.md) 记录黑洞临界关系的尺度换算、两种输入口径及续研起点。
+
 ## 一、已证伪或搁置的路线
 
 **拟合口径。** 超新星拟合使用 Pantheon+SH0ES 的 1,657 条光变曲线记录（含 77 条造父变星标定记录）和完整统计、系统协方差。联合拟合加入 DESI DR2 的 13 个 BAO 距离测量及其协方差，声视界 $r_d$ 自由，忽略两组数据间的交叉协方差。没有加入 CMB 距离先验。定义 $\Delta\chi^2=\chi^2_{\rm 模型}-\chi^2_{\rm 同数据基线}$，正值表示拟合变差。平直常数 $\Lambda$ 的基线分别为 **1452.02**（超新星）和 **1465.32**（超新星 + BAO）。[超新星数据和官方似然](https://github.com/PantheonPlusSH0ES/DataRelease) · [DESI DR2 距离与协方差](https://github.com/CobayaSampler/bao_data/tree/master/desi_bao_dr2)
