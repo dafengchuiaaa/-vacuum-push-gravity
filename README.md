@@ -2,13 +2,13 @@
 
 **计算入口 · [物理公式与统一符号总表](research/model-symbols.md)**
 
-[原始引力式](research/model-symbols.md#弱场引力定标) · [$K(a)$ 与储能密度](research/model-symbols.md#有界剩余强度与密度峰) · [背景膨胀与总能量密度](research/model-symbols.md#背景膨胀与共动能量账) · [小题狂做 · 哈勃张力](research/2026-12-06-nine-questions.md#第一题哈勃张力)
+[原始引力式](research/model-symbols.md#弱场引力定标) · [$K(a)$ 与储能密度](research/model-symbols.md#有界剩余强度与密度峰) · [背景膨胀与总能量密度](research/model-symbols.md#背景膨胀与共动能量账) · [九题第 1 题 · 哈勃张力](research/2026-12-06-nine-questions.md#第一题哈勃张力)
 
 当前宇宙学基线采用恒定的 $G$、观测定标的 $\Lambda$ 与冷暗物质。v2.2 保留为中子星强场支线。
 
 当前储能拟合采用无量纲状态系数 $K$ 的有界模型，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
 
-[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
+[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [九个宇宙学问题](research/2026-12-06-nine-questions.md)
 
 [历史模型归档](#三历史模型归档) · [归档模型公式](research/model-symbols.md#附录历史模型与文献对照)
 
