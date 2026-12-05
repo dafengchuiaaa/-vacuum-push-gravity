@@ -1,6 +1,6 @@
 # 物理公式与统一符号总表
 
-[原始引力式](#弱场引力定标) · [$K(a)$ 与储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [哈勃张力的计算入口](#哈勃张力的计算入口)
+[原始引力式](#弱场引力定标) · [$K(a)$ 与储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [九题第 1 题 · 哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
 
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
@@ -114,18 +114,6 @@ $$
 
 这是均匀宇宙的 GR 背景方程。原始引力能量积分用于局域弱场。中间的联系由背景动力学给出。局域换算 $G(a)=c^2\gamma_g(a)$ 保留同一历元的引力响应。[GR 背景与共动能量账](2026-12-04-space-field.md)
 
-## 哈勃张力的计算入口
-
-| 要算的量 | 计算式 | 代入时采用的量 |
-|---|---|---|
-| 今天的哈勃常数 | $H_0=H(1)$。用平直 GR 背景时，$H_0=\sqrt{8\pi G_0\varepsilon_{\rm tot}(1)/(3c^2)}$ | 今天实测的 $G_0$、该背景今天的总能量密度 |
-| 模型的拖曳声视界 | $r_d=\displaystyle\int_{z_d}^{\infty}c_s(z)/H(z)\,dz$ | 同一模型的早期膨胀率、声速和拖曳红移 |
-| 两个红移的膨胀率比 | $H(z_2)/H(z_1)=(D_H/r_d)(z_1)/(D_H/r_d)(z_2)$ | 同一套径向 BAO 数据，共同的 $r_d$ 在比值里约掉 |
-
-**核对今天的绝对量。** 常数 $\Lambda$ 对照里，$\varepsilon_\Lambda=\Lambda c^4/(8\pi G)$。原记录的 $\varepsilon_\Lambda\simeq5.69\times10^{-10}\ {\rm J/m^3}$ 与 $\Omega_{\Lambda,0}=0.62506$ 来自同一次含 SH0ES 标定的拟合。两者相除得到当时的临界能量密度约 $9.10\times10^{-10}\ {\rm J/m^3}$，代回得到约 $73.43\ {\rm km\,s^{-1}\,Mpc^{-1}}$。这一步复核原拟合的换算。[原定标记录](2026-12-04-handoff.md#已算到哪里)
-
-**仓库既有拟合。** DES-Dovekie 储能背景的 $H_0=67.57\ {\rm km\,s^{-1}\,Mpc^{-1}}$ 与 $r_d=147.075\ {\rm Mpc}$ 来自同一套采用标准早期刻度的拟合。用项目模型自己计算声学标尺时，按上表用该模型的早期 $H(z)$、$c_s(z)$ 和 $z_d$ 积分。[第 1 题的既有结果](2026-12-06-nine-questions.md#第一题的数值结果)
-
 ## 距离、声学尺度与拟合
 
 
@@ -162,7 +150,7 @@ $$
 
 **似然与对比。** 残差向量 $\Delta\mathbf d$、协方差 $\mathbf C$ 给出 $\chi^2=\Delta\mathbf d^{\mathsf T}\mathbf C^{-1}\Delta\mathbf d$。令 $\mathbf C=\mathbf L\mathbf L^{\mathsf T}$，对超新星共同零点用 $\mathbf u=\mathbf L^{-1}\Delta\mathbf d$、$\mathbf v=\mathbf L^{-1}\mathbf 1$ 后，剖面 $\chi^2=\mathbf u^{\mathsf T}\mathbf u-(\mathbf u^{\mathsf T}\mathbf v)^2/(\mathbf v^{\mathsf T}\mathbf v)$。忽略数据集间交叉协方差时总 $\chi^2$ 为分项和，$\Delta\chi^2=\chi^2_{\rm model}-\chi^2_{\rm ref}$。超新星与 BAO 的共用参数代价为 $\chi^2_{\rm joint,min}-\chi^2_{\rm SN,min}-\chi^2_{\rm BAO,min}$。独立高斯近似下，两项哈勃率估计之差以 $|H_{0,1}-H_{0,2}|/\sqrt{\sigma_{H_0,1}^2+\sigma_{H_0,2}^2}$ 换算为合并标准差。
 
-[Hogg 距离定义](https://arxiv.org/abs/astro-ph/9905116) · [Planck 距离先验](https://arxiv.org/abs/1808.05724) · [本仓库的拟合口径](2026-12-05-relaxation.md) · [哈勃常数比较](2026-12-06-nine-questions.md)
+[Hogg 距离定义](https://arxiv.org/abs/astro-ph/9905116) · [Planck 距离先验](https://arxiv.org/abs/1808.05724) · [本仓库的拟合口径](2026-12-05-relaxation.md) · [哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
 
 ## 线性结构增长
 

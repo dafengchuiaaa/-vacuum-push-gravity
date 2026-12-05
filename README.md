@@ -2,7 +2,7 @@
 
 **计算入口 · [物理公式与统一符号总表](research/model-symbols.md)**
 
-[原始引力式](research/model-symbols.md#弱场引力定标) · [$K(a)$ 与储能密度](research/model-symbols.md#有界剩余强度与密度峰) · [背景膨胀与总能量密度](research/model-symbols.md#背景膨胀与共动能量账) · [哈勃张力的计算入口](research/model-symbols.md#哈勃张力的计算入口)
+[原始引力式](research/model-symbols.md#弱场引力定标) · [$K(a)$ 与储能密度](research/model-symbols.md#有界剩余强度与密度峰) · [背景膨胀与总能量密度](research/model-symbols.md#背景膨胀与共动能量账) · [九题第 1 题 · 哈勃张力](research/2026-12-06-nine-questions.md#第一题哈勃张力)
 
 当前宇宙学基线采用恒定的 $G$、观测定标的 $\Lambda$ 与冷暗物质。v2.2 保留为中子星强场支线。
 
