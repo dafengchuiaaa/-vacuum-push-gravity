@@ -59,12 +59,12 @@ def linear_signal_slope(samples: list[tuple[float, float, float]]) -> float:
     )
 
 
-def signal_magnitude(h: float, samples: list[tuple[float, float, float]]) -> float:
-    if h == 0:
+def signal_magnitude(kappa_m: float, samples: list[tuple[float, float, float]]) -> float:
+    if kappa_m == 0:
         return 0.0
     # expm1 preserves the small difference from one at the eclipse limit.
-    return (AZIMUTH_FACTOR / h) * math.fsum(
-        weight * math.expm1(-h * near) * math.expm1(-h * far)
+    return (AZIMUTH_FACTOR / kappa_m) * math.fsum(
+        weight * math.expm1(-kappa_m * near) * math.expm1(-kappa_m * far)
         for weight, near, far in samples
     )
 
@@ -90,8 +90,8 @@ def save_plot(path: Path, coefficients: list[float], signals: list[float]) -> No
         label="Published gravimeter sensitivity (reference)"
     )
     axis.set(
-        xlabel=r"Shielding coefficient $h$ ($\mathrm{m^2/kg}$)",
-        ylabel=r"Cross-signal magnitude $|D_z|$ ($\mathrm{m/s^2}$)",
+        xlabel=r"Shielding coefficient $\kappa_m$ ($\mathrm{m^2/kg}$)",
+        ylabel=r"Cross-signal magnitude $|\Delta g_z|$ ($\mathrm{m/s^2}$)",
     )
     axis.set_xlim(coefficients[0], coefficients[-1])
     axis.grid(True, alpha=0.20)
@@ -109,15 +109,15 @@ def main() -> None:
     far_disk = Disk(radius=0.10, thickness=0.010, distance=0.40, density=19_300)
     samples = overlap_quadrature(near_disk, far_disk)
     coefficients = [10 ** (-19 + index / 40) for index in range(721)]
-    signals = [signal_magnitude(h, samples) for h in coefficients]
+    signals = [signal_magnitude(kappa_m, samples) for kappa_m in coefficients]
     peak_index = signals.index(max(signals))
 
     print(f"Near disk, linear acceleration: {near_disk.linear_acceleration():.6e} m/s²")
     print(f"Far disk, linear acceleration: {far_disk.linear_acceleration():.6e} m/s²")
-    print(f"Small-h signal slope: {linear_signal_slope(samples):.6e} kg/(m s²)")
+    print(f"Small-kappa_m signal slope: {linear_signal_slope(samples):.6e} kg/(m s²)")
     print(f"Signal at the eclipse limit: {signal_magnitude(ECLIPSE_LIMIT, samples):.6e} m/s²")
     print(f"Largest signal on the grid: {signals[peak_index]:.6e} m/s²")
-    print(f"h at the grid peak: {coefficients[peak_index]:.6e} m²/kg")
+    print(f"kappa_m at the grid peak: {coefficients[peak_index]:.6e} m²/kg")
     if args.plot:
         save_plot(args.plot, coefficients, signals)
 
