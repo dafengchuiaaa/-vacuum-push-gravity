@@ -1,29 +1,42 @@
-# 物理公式与统一符号总表
+<div align="center">
+
+# 物理公式 · 统一符号总表
+
+**变 G 主线 / 有界 K 储能 / 距离与增长 / 强场支线**
+
+![Units](https://img.shields.io/badge/units-GeV-7c3aed)
+![Audit](https://img.shields.io/badge/audit-dimension%20checked-16a34a)
+![Scope](https://img.shields.io/badge/scope-current%20%2B%20archive-1f6feb)
+
+</div>
 
 [原始引力式](#弱场引力定标) · [$K(a)$ 与储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [小题狂做 · 哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
 
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
 > [!IMPORTANT]
-> **$\gamma_g(a)$ 与 $G(a)$ 是同一个场强的两种单位表示，不是两个独立物理量。**
+> **$\gamma_g(a)$ 是斥力场强，$G(a)$ 是牛顿引力耦合，不是场强。**
 >
 > $$
-> G(a)=c^2\gamma_g(a).
+> \Delta E=Mc^2,\qquad
+> |\mathbf g|=\frac{G(a)M}{r^2}
+> =\gamma_g(a)\frac{\Delta E}{r^2},\qquad
+> \gamma_g(a)=\frac{G(a)}{c^2}.
 > $$
 >
-> $a$ 是宇宙尺度因子，今天 $a=1$。斥力场强定义为 $\gamma_g(a)\equiv |\mathbf g|r^2/\Delta E$，即把点源弱场公式 $|\mathbf g|=\gamma_g(a)\Delta E/r^2$ 中的 $r^{-2}$ 因子约掉后的响应系数，单位为 m/kg。$G(a)=c^2\gamma_g(a)$ 只是把同一场强换成牛顿引力系数的单位 m³/(kg·s²)。在自然单位 $c=1$ 下，两者数值相同。引力源及其分布相同时，场强越大，弱场引力加速度越大。
+> $a$ 是宇宙尺度因子，今天 $a=1$。场强定义为 $\gamma_g(a)\equiv |\mathbf g|r^2/\Delta E$，即把点源弱场公式中的 $r^{-2}$ 因子约掉后的响应系数。$G(a)$ 先通过质能方程 $\Delta E=Mc^2$ 换成能量源，再换算出场强 $\gamma_g(a)$。自然单位 $c=1$ 下两者数值相同，但物理概念不同。
 
-本式 $a$ 无量纲，$\gamma_g$ 为 m/kg，$c$ 为 m/s，故 $c^2\gamma_g$ 为 m³/(kg·s²)，与 $G$ 同单位。
+> **单位制：** 本页主表默认 $c=\hbar=1$，以能量 GeV 为基准。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿耦合 $[G]=\mathrm{GeV}^{-2}$，能量 $[\Delta E]=\mathrm{GeV}$，长度 $[r]=\mathrm{GeV}^{-1}$，加速度 $[\mathbf g]=\mathrm{GeV}$。SI 单位只在需要与观测数据对照时保留。
 
 ## 仓库内容分类与阅读路径
 
 | 类别 | 主要内容 | 阅读入口 |
 |---|---|---|
-| 变 $G$ 理论主线 | 同一场强的两种表示 $\gamma_g(a)$ 与 $G(a)=c^2\gamma_g(a)$、局域弱场响应；$G_0=G(1)$ 是今日实测值 | [弱场引力定标](#弱场引力定标) |
+| 变 $G$ 理论主线 | 牛顿耦合 $G(a)$、由质能方程换算的场强 $\gamma_g(a)=G(a)/c^2$、局域弱场响应；$G_0=G(1)$ 是今日实测值 | [弱场引力定标](#弱场引力定标) |
 | 当前观测对照 | 已有距离拟合暂冻为恒定 $G=G_0$，并采用观测定标的 $\Lambda$ 与冷暗物质；这是对照实现，不是变 $G$ 理论本身 | [README](../README.md)、[背景能量账](2026-12-04-space-field.md) |
 | 当前储能拟合 | 有界状态系数 $K(a)$、储能刻度 $\eta_X=2K$、密度曲线、距离与增长预测；数值结果目前属于恒定 $G$ 对照 | [有界 $K$](2026-12-06-bounded-k.md) |
 | 强场支线 | v2.2 有质量 DEF 标量—张量理论、中子星静态算例与观测边界 | [README 中子星支线](../README.md#中子星支线-v22有质量-def-的最小作用量) |
-| 开放猜想 | 自由态/束缚相转移、真空相变壳、暗成分能量交换 | [空间场骨架](2026-12-04-space-field.md)、[README 开放猜想](../README.md#二下一阶段待检验的开放猜想) |
+| 开放猜想 | 自由态/束缚相转移、真空相变壳、暗成分能量交换 | [空间场骨架](2026-12-04-space-field.md)、[README 开放猜想](../README.md#open-questions) |
 | 历史拟合档案 | 驱动—弛豫、自由峰位、体积增长幂律、动态推力、方案 A、变 $G$ 组合 | [历史模型附录](#附录历史模型与文献对照) |
 | 局域弱场档案 | 指数衰减律、四状态差分、双圆盘与日食条件上限；指数律已弃用 | [弱场叠加](../weak-field-superposition.md) |
 | 复算资产 | 双盘脚本与 SVG、单超新星对照脚本、变 $G$ BAO 核查脚本；原始多维拟合脚本未纳入本仓库 | [双盘脚本](../dual_disk.py)、[单星脚本](supernova_check.py)、[变 $G$ 脚本](variable_g_check.py) |
@@ -32,7 +45,7 @@
 ## 符号统一约定与核查结论
 
 - **哈勃距离统一为 $D_H=c/H$。** 旧稿的 $R_H$ 只保留在查档列，不再作为现行公式符号；$D_H$ 用于径向 BAO，$D_H(0)=c/H_0$ 用于物理尺度对照。
-- **同一场强一般写作 $G(a)$，今日值写作 $G_0\equiv G(1)$；$\gamma_g(a)=G(a)/c^2$ 是它的 m/kg 表示。** 只有在明确标注的恒定场强对照或暂冻实现中才写 $G\equiv G_0$；不能把这种拟合近似当成理论主线。裸引力耦合 $G_*$ 只属于 DEF 支线。
+- **牛顿耦合一般写作 $G(a)$，今日值写作 $G_0\equiv G(1)$；场强写 $\gamma_g(a)=G(a)/c^2$。** 只有在明确标注的恒定 $G$ 对照或暂冻实现中才写 $G\equiv G_0$；不能把这种拟合近似当成理论主线。裸引力耦合 $G_*$ 只属于 DEF 支线。
 - **$X$ 是储能成分的通用标记。** 常数 $\Lambda$ 对照行满足 $\Omega_{X,0}=\Omega_{\Lambda,0}$、$\varepsilon_X=\varepsilon_\Lambda$；其他行不得作此替换。
 - **$\mathcal A$ 与 $\mathcal A_{\rm bg}$ 分开。** 无下标的 $\mathcal A(\chi)$ 仅是 DEF 共形因子；$\mathcal A_{\rm bg}$、$\mathcal A_{\rm loc}$、$\mathcal A_\Lambda$、$\mathcal A_{\rm push}$ 均为相对加速度或加速度贡献。
 - **量纲核查结果：** 弱场、有界 $K$、GR 背景、距离、增长、球壳与双盘公式的量纲彼此一致；已补全符号表和逐公式字符注释。
@@ -59,12 +72,12 @@ $$
 | 字符 | 含义 | 量纲或单位 |
 |---|---|---|
 | $\mathbf x,\mathbf y$ | 探测器位置、源积分点位置 | m |
-| $\hat{\mathbf n},s$ | 从探测器指向源的单位方向、沿射线的距离 | 无量纲、m |
-| $\varepsilon_{\rm tot},\varepsilon_{\rm vac},\delta\varepsilon$ | 总能量密度、均匀背景密度、源超额能量密度 | J/m³ |
-| $\Sigma_E$ | 沿射线的能量柱密度 | J/m² |
+| $\hat{\mathbf n},s$ | 从探测器指向源的单位方向、沿射线的距离 | 无量纲、GeV⁻¹ |
+| $\varepsilon_{\rm tot},\varepsilon_{\rm vac},\delta\varepsilon$ | 总能量密度、均匀背景密度、源超额能量密度 | GeV⁴ |
+| $\Sigma_E$ | 沿射线的能量柱密度 | GeV³ |
 | $\Delta E$ | 源区超额总能量 | J |
-| $\mathbf g_{\rm lin}$ | 线性极限引力加速度 | m/s² |
-| $\gamma_g,G,c$ | 同一场强的 m/kg 表示、同一场强的牛顿单位表示、光速 | m/kg、m³/(kg·s²)、m/s |
+| $\mathbf g_{\rm lin}$ | 线性极限引力加速度 | GeV |
+| $\gamma_g,G,c$ | 斥力场强、牛顿引力耦合、光速 | GeV⁻²、GeV⁻²、1 |
 | $d^3y$ | 源空间体积微元 | m³ |
 
 对近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码的超额能量主要是静质量能 $\Delta E\simeq Mc^2$，因此可用扭秤的 $GM/r^2$ 定标：
@@ -72,10 +85,10 @@ $$
 $$
 |\mathbf g|\simeq\frac{\gamma_g(a)\Delta E}{r^2}
 =\frac{G(a)\Delta E}{c^2r^2},\qquad
-G(a)=\gamma_g(a)c^2,\qquad \gamma_g(1)\simeq7.43\times10^{-28}\ {\rm m/kg}.
+G(a)=\gamma_g(a)c^2,\qquad \gamma_g(1)\simeq6.71\times10^{-39}\ {\rm GeV}^{-2}.
 $$
 
-其中 $r$ 为源心到探测器的距离（m），$M$ 为普通砝码质量（kg），$\Delta E\simeq Mc^2$ 为超额能量（J）；$|\mathbf g|$ 为加速度幅值（m/s²）。由 $|\mathbf g|=\gamma_g(a)\Delta E/r^2$ 可得 $\gamma_g(a)=|\mathbf g|r^2/\Delta E$，单位为 m/kg；$G(a)=\gamma_g(a)c^2$ 两侧均为 m³/(kg·s²)。
+其中 $r$ 为源心到探测器的距离（GeV⁻¹），$M$ 为普通砝码质量（GeV），$\Delta E\simeq Mc^2$ 为超额能量（GeV）；$|\mathbf g|$ 为加速度幅值（GeV）。由 $|\mathbf g|=\gamma_g(a)\Delta E/r^2$ 可得 $\gamma_g(a)=|\mathbf g|r^2/\Delta E$，单位为 GeV⁻²；$G(a)=\gamma_g(a)c^2$ 在自然单位下与 $\gamma_g(a)$ 同单位、同数值。
 
 $G(a)=\gamma_g(a)c^2$ 给出同一历元的换算，今天的斥力场强 $\gamma_g(1)$ 用弱场测量定标，并由此得到 $G_0=G(1)$。指数衰减律及真空密度比例假设见[历史附录](#视线指数衰减与双圆盘)。[能量推力原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md#1-由总能量分布计算净推力)
 
@@ -94,7 +107,7 @@ $$
 
 **本块字符注释。** $K,u$ 为无量纲状态变量；$a,a_K,\lambda$ 为无量纲尺度比；$n_K$ 为无量纲演化指数；$z_K$ 为红移；$x_K=\ln a_K$ 为无量纲对数尺度。$\ln[K/(1-K)]$ 与 $\ln[(a_K/a)^{n_K}]$ 均无量纲。
 
-**再算储能密度。** 同一共动区域的物理体积 $V=V_0a^3$，自由态储能为 $U$，实际储能密度为 $\varepsilon_X=U/V$（J/m³）。储能拟合采用 $\eta_X=d\ln U/d\ln V=2K$ 作为刻度。单独守恒时 $p_X=-2K\varepsilon_X$。取 $x=\ln a$，
+**再算储能密度。** 同一共动区域的物理体积 $V=V_0a^3$，自由态储能为 $U$，实际储能密度为 $\varepsilon_X=U/V$（GeV⁴）。储能拟合采用 $\eta_X=d\ln U/d\ln V=2K$ 作为刻度。单独守恒时 $p_X=-2K\varepsilon_X$。取 $x=\ln a$，
 
 $$
 \begin{gathered}
@@ -104,7 +117,7 @@ $$
 \end{gathered}
 $$
 
-**本块字符注释。** $V,V_0$ 为物理体积（m³），$U$ 为实际储能（J），$\varepsilon_X$ 为储能密度（J/m³），$\eta_X=d\ln U/d\ln V$ 与 $p_X$ 分别为无量纲斜率与压强（Pa），$x=\ln a$、$x_K=\ln a_K$ 均为无量纲对数尺度。$d\ln\varepsilon_X/d\ln a$ 与指数 $6/n_K$ 均无量纲，因此密度比为无量纲量。
+**本块字符注释。** $V,V_0$ 为物理体积（GeV⁻³），$U$ 为实际储能（GeV），$\varepsilon_X$ 为储能密度（GeV⁴），$\eta_X=d\ln U/d\ln V$ 与 $p_X$ 分别为无量纲斜率与压强（GeV⁴），$x=\ln a$、$x_K=\ln a_K$ 均为无量纲对数尺度。$d\ln\varepsilon_X/d\ln a$ 与指数 $6/n_K$ 均无量纲，因此密度比为无量纲量。
 
 由此可查今天的密度与峰值的比例。密度峰在 $a_K$，对应红移 $z_K$，峰顶有 $d\eta_X/d\ln(1+z)=n_K/2$。同一个密度解也可以用峰值密度来写：
 
@@ -114,9 +127,9 @@ $$
 \varepsilon_{X,0}=\varepsilon_X(a_K)a_K^3[2(1-K(1))]^{6/n_K}.
 $$
 
-此处 $\varepsilon_X(a_K)$ 是峰位储能密度（J/m³），$a_K$ 与 $K(1)$ 无量纲，故右侧与 $\varepsilon_{X,0}$ 同为 J/m³。
+此处 $\varepsilon_X(a_K)$ 是峰位储能密度（GeV⁴），$a_K$ 与 $K(1)$ 无量纲，故右侧与 $\varepsilon_{X,0}$ 同为 GeV⁴。
 
-用这条曲线计算 J/m³ 的密度时，直接用已给定的 $\varepsilon_{X,0}$，也可以用已给定的 $\varepsilon_X(a_K)$。这两个写法描述同一条曲线。[储能刻度、密度解与参数](2026-12-06-bounded-k.md)
+用这条曲线计算 GeV⁴ 的密度时，直接用已给定的 $\varepsilon_{X,0}$，也可以用已给定的 $\varepsilon_X(a_K)$。这两个写法描述同一条曲线。[储能刻度、密度解与参数](2026-12-06-bounded-k.md)
 
 ## 背景膨胀与共动能量账
 
@@ -134,7 +147,7 @@ M_X=U/c^2,\quad 0\le\varepsilon_X\le U_{\max}/V,\quad U/\dot V=\varepsilon_X/(3H
 \end{gathered}
 $$
 
-**本块字符注释。** 点号表示对共动固有时间 $t$（s）求导；$H,H_0$ 为 s⁻¹；$E,q,\eta_X,\alpha_X$ 无量纲；$\mathcal A_{\rm bg}$ 为 s⁻²；$V,V_0$ 为 m³；$U,U_{\max}$ 为 J；$M_X$ 为 kg；$\varepsilon_X$ 为 J/m³。$U/\dot V$ 的单位为 J/(m³/s)=kg/(m·s)，与 $\varepsilon_X/(3H)$ 一致。
+**本块字符注释。** 点号表示对共动固有时间 $t$（GeV⁻¹）求导；$H,H_0$ 为 GeV；$E,q,\eta_X,\alpha_X$ 无量纲；$\mathcal A_{\rm bg}$ 为 GeV²；$V,V_0$ 为 GeV⁻³；$U,U_{\max}$ 为 GeV；$M_X$ 为 GeV；$\varepsilon_X$ 为 GeV⁴。$U/\dot V$ 的单位为 GeV⁻²，与 $\varepsilon_X/(3H)$ 一致。
 
 转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 kg/m 计。
 
@@ -164,7 +177,7 @@ p_\Lambda=-\varepsilon_\Lambda,\quad
 \end{gathered}
 $$
 
-**本块字符注释。** $\rho_{\rm crit},\rho_i$ 为 kg/m³；$\varepsilon_{\rm crit},\varepsilon_i,\varepsilon_{\rm tot}$ 为 J/m³；$p_i,p_{\rm tot},p_\Lambda$ 为 Pa；$\Omega_i,\Omega_{k,0},\Omega_{\Lambda,0},w_i$ 无量纲；$\Lambda$ 为 m⁻²；$\mathcal A_{\rm bg},\mathcal A_\Lambda,H$ 为 s⁻² 或 s⁻¹。$\varepsilon_\Lambda=\Lambda c^4/(8\pi G)$ 右侧单位为 J/m³，$\mathcal A_\Lambda=\Lambda c^2/3$ 右侧单位为 s⁻²。
+**本块字符注释。** $\rho_{\rm crit},\rho_i,\varepsilon_{\rm crit},\varepsilon_i,\varepsilon_{\rm tot},p_i,p_{\rm tot},p_\Lambda$ 均为 GeV⁴；$\Omega_i,\Omega_{k,0},\Omega_{\Lambda,0},w_i$ 无量纲；$\Lambda$ 为 GeV²；$\mathcal A_{\rm bg},\mathcal A_\Lambda$ 为 GeV²，$H$ 为 GeV。$\varepsilon_\Lambda=\Lambda c^4/(8\pi G)$ 与 $\mathcal A_\Lambda=\Lambda c^2/3$ 在自然单位下量纲一致。
 
 以上物质和辐射的独立幂律用于标准背景对照，各自遵循单独守恒。$\Omega_{k,0}<0$ 对应正空间曲率。共用拟合表的 $X$ 列若用于常数 $\Lambda$ 行，该行的 $\Omega_{X,0}$ 即 $\Omega_{\Lambda,0}$。
 
@@ -175,7 +188,7 @@ $$
 w_X=p_X/\varepsilon_X=-\eta_X=-1-\alpha_X,\qquad d\ln\varepsilon_X/dx=-3(1+w_X).
 $$
 
-其中 $p_X$ 为 Pa，$\varepsilon_X$ 为 J/m³，$w_X,\eta_X,\alpha_X$ 均无量纲；$\dot U=-p_X\dot V$ 两侧均为 J/s。
+其中 $p_X,\varepsilon_X$ 为 GeV⁴，$w_X,\eta_X,\alpha_X$ 均无量纲；$\dot U=-p_X\dot V$ 两侧均为 GeV²。
 
 平直时上面的密度方程写为
 
@@ -183,7 +196,7 @@ $$
 H^2(a)=\frac{8\pi G}{3c^2}\varepsilon_{\rm tot}(a).
 $$
 
-本式 $G$ 为 m³/(kg·s²)，$c$ 为 m/s，$\varepsilon_{\rm tot}$ 为 J/m³，右侧为 s⁻²，与 $H^2$ 一致。
+本式 $G$ 为 GeV⁻²，$\varepsilon_{\rm tot}$ 为 GeV⁴，$c=1$，右侧为 GeV²，与 $H^2$ 一致。
 
 这是均匀宇宙的 GR 背景方程。原始引力能量积分用于局域弱场。中间的联系由背景动力学给出。局域换算 $G(a)=c^2\gamma_g(a)$ 保留同一历元的引力响应。[GR 背景与共动能量账](2026-12-04-space-field.md)
 
@@ -202,7 +215,7 @@ t_{\rm LB}(z)=\int_0^z\frac{dz'}{(1+z')H(z')} .
 \end{gathered}
 $$
 
-**本块字符注释。** $I,z,z',\Omega_{k,0}$ 无量纲；$D_C,D_M,D_A,D_L,D_H,D_V$ 均为长度（SI 为 m，观测常用 Mpc）；$S_k$ 为无量纲曲率函数；$\mu_{\rm SN}$ 为星等；$t_{\rm LB}$ 为回望时间（s）。$D_V=(zD_M^2D_H)^{1/3}$ 的量纲为长度。
+**本块字符注释。** $I,z,z',\Omega_{k,0}$ 无量纲；$D_C,D_M,D_A,D_L,D_H,D_V$ 均为 GeV⁻¹（观测常用 Mpc）；$S_k$ 为无量纲曲率函数；$\mu_{\rm SN}$ 为星等；$t_{\rm LB}$ 为回望时间（GeV⁻¹）。$D_V=(zD_M^2D_H)^{1/3}$ 的量纲为 GeV⁻¹。
 
 哈勃距离统一用 $D_H=c/H$，亦称哈勃半径；$D_H(0)=c/H_0$ 是今天的物理尺度。Pantheon+ 非标定超新星用 $D_L=(1+z_{\rm HEL})D_M(z_{\rm HD})$，造父星标定条目改用标定距离。BAO 使用 $D_M/r_d$、$D_H/r_d$、$D_V/r_d$。两个红移间的体积增长率之比为
 
@@ -225,7 +238,7 @@ R_{\rm CMB}=\sqrt{\Omega_{m,0}}\,H_0D_M(z_{\rm rec})/c,\quad
 \end{gathered}
 $$
 
-**本块字符注释。** $c_s$ 为 m/s；$r_s,r_d,D_M$ 为长度；$z,z_d,z_{\rm rec}$ 无量纲；$h,\omega_i,\omega_b,R_{\rm CMB},\ell_A$ 均无量纲。$r_s=\int c_s/H\,dz$ 的单位为 m，$R_{\rm CMB}$ 与 $\ell_A$ 的分子分母均为长度。
+**本块字符注释。** $c_s=1$；$r_s,r_d,D_M$ 为 GeV⁻¹；$z,z_d,z_{\rm rec}$ 无量纲；$h,\omega_i,\omega_b,R_{\rm CMB},\ell_A$ 均无量纲。$r_s=\int c_s/H\,dz$ 的单位为 GeV⁻¹，$R_{\rm CMB}$ 与 $\ell_A$ 的分子分母均为 GeV⁻¹。
 
 **似然与对比。** 残差向量 $\Delta\mathbf d$、协方差 $\mathbf C$ 给出 $\chi^2=\Delta\mathbf d^{\mathsf T}\mathbf C^{-1}\Delta\mathbf d$。令 $\mathbf C=\mathbf L\mathbf L^{\mathsf T}$，对超新星共同零点用 $\mathbf u=\mathbf L^{-1}\Delta\mathbf d$、$\mathbf v=\mathbf L^{-1}\mathbf 1$ 后，剖面 $\chi^2=\mathbf u^{\mathsf T}\mathbf u-(\mathbf u^{\mathsf T}\mathbf v)^2/(\mathbf v^{\mathsf T}\mathbf v)$。忽略数据集间交叉协方差时总 $\chi^2$ 为分项和，$\Delta\chi^2=\chi^2_{\rm model}-\chi^2_{\rm ref}$。超新星与 BAO 的共用参数代价为 $\chi^2_{\rm joint,min}-\chi^2_{\rm SN,min}-\chi^2_{\rm BAO,min}$。独立高斯近似下，两项哈勃率估计之差以 $|H_{0,1}-H_{0,2}|/\sqrt{\sigma_{H_0,1}^2+\sigma_{H_0,2}^2}$ 换算为合并标准差。
 
@@ -258,7 +271,7 @@ $$
 B_R=\frac{\partial R}{\partial\ell},\qquad B_R^2=1+v_R^2/c^2-\mathcal C .
 $$
 
-**本块字符注释。** $R,\ell$ 为 m；$M_{\rm MS}$ 为 kg；$\tau$ 为 s；$v_R$ 为 m/s；$\mathcal C,B_R$ 无量纲。$v_R\pm cB_R$ 均为 m/s，表示两束光的面积变化符号。
+**本块字符注释。** $R,\ell$ 为 GeV⁻¹；$M_{\rm MS}$ 为 GeV；$\tau$ 为 GeV⁻¹；$v_R$ 无量纲；$\mathcal C,B_R$ 无量纲。$v_R\pm cB_R$ 均无量纲，表示两束光的面积变化符号。
 
 在 $B_R>0$ 的区域，未来向外及向内的两束光的面积变化符号分别由 $v_R+cB_R$、$v_R-cB_R$ 决定。$\mathcal C=1$ 时 $cB_R=|v_R|$，其中 $v_R<0$ 对应外向临界而内向仍收缩。恒定 $G$ 时 $d\ln\mathcal C/d\tau=d\ln M_{\rm MS}/d\tau-d\ln R/d\tau$。沿球对称边缘面有 $R_{\rm h}=2GM_{\rm MS,h}/c^2$。[球壳检验及其范围](2026-12-05-relaxation.md)
 
@@ -271,7 +284,7 @@ $$
 \varepsilon_{\rm BH,inc}(D_H)=\varepsilon_{\rm crit}/3 .
 $$
 
-**本块字符注释。** $M$ 为 kg，$R,V_{\rm geom}$ 为 m、m³，$D_H$ 为 m，$t_0$ 为 s；$d(Mc^2)/dR$ 为 J/m，$\varepsilon_{\rm BH,inc},\varepsilon_{\rm crit},\varepsilon_\Lambda$ 为 J/m³，$w_X,\Omega_\Lambda$ 无量纲。$R=c^2/\sqrt{8\pi G\varepsilon_{\rm BH,inc}}$ 右侧为 m。
+**本块字符注释。** $M$ 为 GeV，$R,V_{\rm geom}$ 为 GeV⁻¹、GeV⁻³，$D_H$ 为 GeV⁻¹，$t_0$ 为 GeV⁻¹；$d(Mc^2)/dR$ 为 GeV²，$\varepsilon_{\rm BH,inc},\varepsilon_{\rm crit},\varepsilon_\Lambda$ 为 GeV⁴，$w_X,\Omega_\Lambda$ 无量纲。$R=c^2/\sqrt{8\pi G\varepsilon_{\rm BH,inc}}$ 右侧为 GeV⁻¹。
 
 因此 $\varepsilon_\Lambda/\varepsilon_{\rm BH,inc}(D_H)=3\Omega_\Lambda(a)$。也可代入年龄尺度 $R=ct_0$ 或由目标微商反解 $R=c^2/\sqrt{8\pi G\varepsilon_{\rm BH,inc}}$。若另取 $R\propto a$，则尺度量按 $a^{-2}$ 演化，解释为单独守恒流体时对应 $w_X=-1/3$。此计算给出临界能量的体积微商。[尺度比较和前提](2026-12-04-handoff.md)
 
@@ -295,7 +308,7 @@ $$
 
 $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\beta_s$ 为物质耦合，$T_*$ 为爱因斯坦表象物质应力张量迹。$\tilde\varepsilon,\tilde p$ 为物理表象能量密度、压强，$R_E,\tilde R$ 为两表象的恒星半径。均匀零场分支上 $\mathcal A(0)=1$、$\mathcal A'(0)=0$，弱场一阶 $\Phi=\Psi$ 且张量波速 $c_T=c$；最后两项为恢复单位后的约化康普顿长度和传播频率阈值。[强场算例及观测约束](../README.md)
 
-**本块字符注释。** 自然单位 $c=\hbar=1$ 下，$g_{\mu\nu},\tilde g_{\mu\nu},\mathcal A,\Phi,\Psi,\chi,\chi_s,\beta_s$ 均无量纲；$\mathcal R,\Lambda,m_\chi^2$ 具有质量平方；$G_*$ 具有质量负二次方；$T_*$ 具有质量四次方。于是 $\Box_g\chi$ 与 $(m_\chi^2-4\pi G_*\beta_sT_*)\chi$ 均为质量平方，量纲一致。恢复 SI 后，$\tilde\varepsilon$ 为 J/m³，$\tilde p$ 为 Pa，$R_E,\tilde R,\bar\lambda_\chi$ 为 m，$\nu_{\rm th},c_T$ 为 s⁻¹、m/s。
+**本块字符注释。** 自然单位 $c=\hbar=1$ 下，$g_{\mu\nu},\tilde g_{\mu\nu},\mathcal A,\Phi,\Psi,\chi,\chi_s,\beta_s$ 均无量纲；$\mathcal R,\Lambda,m_\chi^2$ 为 GeV²；$G_*$ 为 GeV⁻²；$T_*,\tilde\varepsilon,\tilde p$ 为 GeV⁴。于是 $\Box_g\chi$ 与 $(m_\chi^2-4\pi G_*\beta_sT_*)\chi$ 均为 GeV²，量纲一致；$R_E,\tilde R,\bar\lambda_\chi$ 为 GeV⁻¹，$\nu_{\rm th}$ 为 GeV，$c_T=1$。
 
 > [!NOTE]
 > **DEF 归一化说明。** 当前作用量采用无量纲标量 $\chi$，动能项为 $-2g^{\mu\nu}\partial_\mu\chi\partial_\nu\chi$，所以 $\beta_s$ 无量纲。若改为 canonical 标量场，必须同时重写动能项和物质耦合归一化；不能只改 $\beta_s$ 的单位。本次核查保留原定义。
@@ -306,31 +319,31 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 
 **球形薄界面猜想。** $A_{\rm surf}=4\pi R^2$、$dW=\sigma_{\rm surf}\,dA_{\rm surf}$，故 $dW/dV_{\rm geom}=2\sigma_{\rm surf}/R$。准静态压平衡满足 $(p_{\rm in}-p_{\rm out})R_{\rm crit}=2\sigma_{\rm surf}$。$\sigma_{\rm surf}$ 是界面张力，$\sigma_{\rm crit}$ 是构想中成洞前的临界压缩载荷。[薄界面和定标条件](2026-12-04-space-field.md)
 
-**本块字符注释。** $Q$ 为单位体积单位时间的能量交换率（J/m³/s），$QV$ 为功率（J/s）；$N_b$ 无量纲，$E_b$ 为 J，$U_{\rm bound}$ 为 J，$\varepsilon_{\rm bound}$ 为 J/m³。$A_{\rm surf}$ 为 m²，$W$ 为 J，$\sigma_{\rm surf}$ 为 J/m²，$R,R_{\rm crit}$ 为 m，$p_{\rm in},p_{\rm out}$ 为 Pa，$\sigma_{\rm crit}$ 为 Pa；$(p_{\rm in}-p_{\rm out})R_{\rm crit}$ 与 $2\sigma_{\rm surf}$ 均为 J/m²。
+**本块字符注释。** $Q$ 为单位体积单位时间的能量交换率（GeV⁵），$QV$ 为功率（GeV²）；$N_b$ 无量纲，$E_b,U_{\rm bound}$ 为 GeV，$\varepsilon_{\rm bound}$ 为 GeV⁴。$A_{\rm surf}$ 为 GeV⁻²，$W$ 为 GeV，$\sigma_{\rm surf}$ 为 GeV³，$R,R_{\rm crit}$ 为 GeV⁻¹，$p_{\rm in},p_{\rm out},\sigma_{\rm crit}$ 为 GeV⁴；$(p_{\rm in}-p_{\rm out})R_{\rm crit}$ 与 $2\sigma_{\rm surf}$ 均为 GeV³。
 
 ## 符号、单位与原稿对照
 
 公认物理量采用宇宙学、引力与观测常用写法。项目自定义量统一按下表及所在公式的定义使用。旧记号保留供查档。外部数据字段继续沿用发布名称。[历史模型专用符号](#附录专用符号)
 
-| 统一符号 | 含义 | 量纲或单位 | 旧稿查档 |
+| 统一符号 | 含义 | 自然单位（$c=\hbar=1$） | 旧稿查档 |
 |---|---|---|---|
-| $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃率、无量纲哈勃率、减速参数 | $a,z,E,q$ 无量纲；$t$ 为 s；$H,H_0$ 为 s⁻¹，常以 km/s/Mpc 报告 | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$；$H_0$ 是今天取值，不是时间常数 |
-| $G(a),G_0,g(a),c,\Lambda$ | 历元场强、今日场强、无量纲场强比、光速、宇宙学常数 | $G(a),G_0$ 为 m³/(kg·s²)；$g(a)=G(a)/G_0$ 无量纲；$c$ 为 m/s；$\Lambda$ 为 m⁻² | $\Lambda_0$ 原指常数 $\Lambda$；$G_0\equiv G(1)$；仅恒定场强对照中写 $G\equiv G_0$ |
-| **$\gamma_g(a)$、$G(a)$** | **同一场强的两种单位表示** | $\gamma_g$ 为 m/kg；$G$ 为 m³/(kg·s²)；$G(a)=c^2\gamma_g(a)$；$c=1$ 时数值相同 | $\gamma$ 是同一场强的 m/kg 旧记号 |
-| $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度、质量密度或质量当量密度、压强、状态方程参数 | J/m³、kg/m³、Pa、无量纲 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
-| $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度、源的超额总能量 | J/m³、J/m³、J | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
-| $\varepsilon_X,U,U_{\max},V,V_0,M_X,U_{\rm tot}$ | 储能密度、实际储能、容量上限、共动区域物理体积、今天体积、储能质量当量、总储能 | J/m³、J、J、m³、m³、kg、J | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$；$U_{\max}$ 只指上限，不是实际值 |
-| $\varepsilon_{\rm vac},\varepsilon_\Lambda$ | 局部推力假设的背景真空能密度、GR 常数项等效能量密度 | 均为 J/m³ | $u_0$；两者相等需要额外引力化条件 |
+| $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃率、无量纲哈勃率、减速参数 | $a,z,E,q$ 无量纲；$t$ 为 GeV⁻¹；$H,H_0$ 为 GeV（观测常换算为 km/s/Mpc） | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$；$H_0$ 是今天取值，不是时间常数 |
+| $G(a),G_0,g(a),c,\Lambda$ | 历元牛顿耦合、今日牛顿耦合、无量纲耦合比、光速、宇宙学常数 | $G,G_0$ 为 GeV⁻²；$g(a)$ 无量纲；$c=1$；$\Lambda$ 为 GeV² | $\Lambda_0$ 原指常数 $\Lambda$；$G_0\equiv G(1)$；仅恒定 $G$ 对照中写 $G\equiv G_0$ |
+| **$\gamma_g(a)$、$G(a)$** | **斥力场强、牛顿引力耦合** | $\gamma_g$ 为 GeV⁻²；$G$ 为 GeV⁻²；$\gamma_g(a)=G(a)/c^2$；$c=1$ 时数值相同但概念不同 | $\gamma$ 是斥力场强旧记号 |
+| $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度、质量密度或质量当量密度、压强、状态方程参数 | $\varepsilon_i,\rho_i,p_i$ 为 GeV⁴；$w_i$ 无量纲 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
+| $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度、源的超额总能量 | GeV⁴、GeV⁴、GeV | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
+| $\varepsilon_X,U,U_{\max},V,V_0,M_X,U_{\rm tot}$ | 储能密度、实际储能、容量上限、共动区域物理体积、今天体积、储能质量当量、总储能 | GeV⁴、GeV、GeV、GeV⁻³、GeV⁻³、GeV、GeV | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$；$U_{\max}$ 只指上限，不是实际值 |
+| $\varepsilon_{\rm vac},\varepsilon_\Lambda$ | 局部推力假设的背景真空能密度、GR 常数项等效能量密度 | 均为 GeV⁴ | $u_0$；两者相等需要额外引力化条件 |
 | $\Omega_i(a),\Omega_{i,0},\omega_i,h$ | 历元密度占比、当前占比、物理密度参数、无量纲哈勃常数 | 均为无量纲 | $\Omega_m,\Omega_{m0},\Omega_{X0},\Omega_k$ 在拟合表常写作今值 |
-| $\mathcal A_{\rm bg},\mathcal A_{\rm loc},\mathcal A_\Lambda$ | 平均净相对加速度、局部相对加速度、宇宙学常数贡献 | 均为 s⁻² | $A,A_{\rm net},k_0$ |
-| $K,\eta_X,\alpha_X,a_K,z_K,n_K,x,x_K$ | 有界剩余强度、储能对数体积斜率、密度对数体积斜率、半强度尺度、半强度红移、演化指数、对数尺度因子、半强度对数尺度 | $K,\eta_X,\alpha_X,z_K,n_K,x,x_K$ 无量纲；$a,a_K$ 无量纲 | $K,r,\alpha,a_*,z_*,n$；固定体积注能试验曾用 $K$ 表示有量纲响应比值 |
-| $\sigma_{\rm drive},\sigma_{\rm surf},\sigma_{\rm crit}$ | 体积驱动系数、界面张力、临界压缩载荷 | J/m³、J/m²、Pa | 张力曾用 $\gamma$，与引力响应各有独立定义 |
-| $\mathbf g$ | 局部引力加速度 | m/s² | $\mathbf a$ |
-| $D_C,D_M,D_A,D_L,D_H,D_V,r_d,r_s$ | 视线、横向、角直径、光度、哈勃、体积平均距离、拖曳声视界、声视界 | m，距离常用 Mpc | $D_H$ 为径向 BAO 与物理哈勃半径的统一符号；旧稿 $R_H$ 已归并 |
+| $\mathcal A_{\rm bg},\mathcal A_{\rm loc},\mathcal A_\Lambda$ | 平均净相对加速度、局部相对加速度、宇宙学常数贡献 | 均为 GeV² | $A,A_{\rm net},k_0$ |
+| $K,\eta_X,\alpha_X,a_K,z_K,n_K,x,x_K$ | 有界剩余强度、储能对数体积斜率、密度对数体积斜率、半强度尺度、半强度红移、演化指数、对数尺度因子、半强度对数尺度 | 均为无量纲 | $K,r,\alpha,a_*,z_*,n$；固定体积注能试验曾用 $K$ 表示有量纲响应比值 |
+| $\sigma_{\rm drive},\sigma_{\rm surf},\sigma_{\rm crit}$ | 体积驱动系数、界面张力、临界压缩载荷 | GeV⁴、GeV³、GeV⁴ | 张力曾用 $\gamma$，与引力响应各有独立定义 |
+| $\mathbf g$ | 局部引力加速度 | GeV | $\mathbf a$ |
+| $D_C,D_M,D_A,D_L,D_H,D_V,r_d,r_s$ | 视线、横向、角直径、光度、哈勃、体积平均距离、拖曳声视界、声视界 | 均为 GeV⁻¹（观测常用 Mpc） | $D_H$ 为径向 BAO 与物理哈勃半径的统一符号；旧稿 $R_H$ 已归并 |
 | $R_{\rm CMB},\ell_A,\omega_b$ | CMB 距离移位参数、声学多极尺度、重子物理密度参数 | 均为无量纲 | 距离先验原写 $R$；球面计算的 $R$ 是面积半径 |
 | $D,f,\sigma_8,S_8$ | 线性增长因子、对数增长率、聚集振幅、按物质密度缩放的聚集振幅 | 均为无量纲 | $D$ 在旧稿另有其他含义 |
-| $R,R_{\rm h},\mathcal C,M_{\rm MS},v_R,B_R,V_{\rm geom},\varepsilon_{\rm BH,inc}$ | 面积半径、边缘面半径、紧致度、球内质量、径向速度、径向导数、几何体积、临界能量微商 | m、m、无量纲、kg、m/s、无量纲、m³、J/m³ | 球壳原用 $R,R_h,C,M,v,B$；能量微商原为 $\varepsilon_{\rm 尺度}$ |
-| $\mathcal R,\mathcal A$ | Ricci 标量、DEF 共形因子 | SI 中 $\mathcal R$ 为 m⁻²；自然单位中为质量平方；$\mathcal A$ 无量纲 | $R,A$；无下标 $\mathcal A$ 不作加速度 |
+| $R,R_{\rm h},\mathcal C,M_{\rm MS},v_R,B_R,V_{\rm geom},\varepsilon_{\rm BH,inc}$ | 面积半径、边缘面半径、紧致度、球内质量、径向速度、径向导数、几何体积、临界能量微商 | GeV⁻¹、GeV⁻¹、无量纲、GeV、无量纲、无量纲、GeV⁻³、GeV⁴ | 球壳原用 $R,R_h,C,M,v,B$；能量微商原为 $\varepsilon_{\rm 尺度}$ |
+| $\mathcal R,\mathcal A$ | Ricci 标量、DEF 共形因子 | $\mathcal R$ 为 GeV²；$\mathcal A$ 无量纲 | $R,A$；无下标 $\mathcal A$ 不作加速度 |
 
 [PDG 天体物理常数与参数](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-astrophysical-constants.pdf) · [Planck 2018 参数论文](https://doi.org/10.1051/0004-6361/201833910)
 
@@ -349,7 +362,7 @@ $$
 \frac{\varepsilon_X(a)}{\varepsilon_{X,0}}=e^{-3g_{\rm pk}x-\tfrac32 b_{\rm pk}x^2},\qquad z_{\rm pk}=e^{g_{\rm pk}/b_{\rm pk}}-1 .
 $$
 
-本块除 $\varepsilon_X$ 为 J/m³ 外，$\eta_X,g_{\rm pk},b_{\rm pk},x,z_{\rm pk}$ 与密度比均无量纲；$b_{\rm pk}>0$ 保证峰位红移有限。
+本块除 $\varepsilon_X$ 为 GeV⁴ 外，$\eta_X,g_{\rm pk},b_{\rm pk},x,z_{\rm pk}$ 与密度比均无量纲；$b_{\rm pk}>0$ 保证峰位红移有限。
 
 [峰位和减速转加速结果](2026-12-05-storage-peak.md)
 
@@ -393,7 +406,7 @@ y=\varepsilon_X/\varepsilon_{\rm crit,0},\quad s=\sigma_{\rm drive}/\varepsilon_
 \end{gathered}
 $$
 
-**本块字符注释。** $U,\varepsilon_X,\sigma_{\rm drive}$ 分别为 J、J/m³、J/m³；$\dot U,\dot V$ 分别为 J/s、m³/s；$\Gamma,\Gamma_{\rm eff},H,\Theta$ 为 s⁻¹；$p_X$ 为 Pa；$f_{\rm load},\gamma_{\rm rel},y,s,E,\Omega_{m,0},\Omega_{k,0},x$ 均无量纲。$dy/dx$ 与 $3s$ 均无量纲。
+**本块字符注释。** $U$ 为 GeV，$\varepsilon_X,\sigma_{\rm drive},p_X$ 为 GeV⁴；$\dot U$ 为 GeV²，$\dot V$ 为无量纲；$\Gamma,\Gamma_{\rm eff},H,\Theta$ 为 GeV；$f_{\rm load},\gamma_{\rm rel},y,s,E,\Omega_{m,0},\Omega_{k,0},x$ 均无量纲。$dy/dx$ 与 $3s$ 均无量纲。
 
 上式归一化常数模型的无辐射背景有 $E^2=\Omega_{m,0}a^{-3}+\Omega_{k,0}a^{-2}+y$、早期有限分支 $y\to s$，去除 $H\gg\Gamma$ 时的近似齐次分量 $C_Xa^{-3}$。恒定 $\Gamma$ 时的弛豫时间为 $\Gamma^{-1}$，累积贡献乘 $e^{-\Gamma\Delta t}$。从红移 $2.33$ 到今天的密度降幅为 $\delta_X=1-\varepsilon_X(z=0)/\varepsilon_X(z=2.33)$。
 
@@ -414,7 +427,7 @@ C_m=\frac{\Omega_{m,0}}{1+2\beta_{\rm push}},\quad
 E^2=C_m a^{-3}+(1-C_m)a^{-2(1-\beta_{\rm push})}.
 $$
 
-本块 $\mathcal A_{\rm bg},\mathcal A_{\rm push,0}$ 为 s⁻²，$\rho_m$ 为 kg/m³，$G$ 为 m³/(kg·s²)；$\beta_{\rm push},C_m,E,a$ 均无量纲。$\mathcal A_{\rm push,0}/H_0^2$ 为无量纲比值。
+本块 $\mathcal A_{\rm bg},\mathcal A_{\rm push,0}$ 为 GeV²，$\rho_m$ 为 GeV⁴，$G$ 为 GeV⁻²；$\beta_{\rm push},C_m,E,a$ 均无量纲。$\mathcal A_{\rm push,0}/H_0^2$ 为无量纲比值。
 
 方案 A 已归档，近期才开启的主张已放弃，较早饱和仍与原拟合相容。计算取平直距离几何，积分齐次项 $C_{\rm push}/a^2$ 为零，半幅红移 $z_{\rm on}=a_{\rm on}^{-1}-1$。
 
@@ -426,7 +439,7 @@ H^2=H_0^2\Omega_{m,0}a^{-3}+F_{\rm push},\qquad w_{\rm push}=-(1+2\mathcal A_{\r
 \end{gathered}
 $$
 
-本块 $\mathcal A_{\rm push},F_{\rm push},H^2$ 为 s⁻²；$a,a_{\rm on},z_{\rm on},n_{\rm on},\Omega_{m,0},w_{\rm push}$ 无量纲。积分号内 $a'\mathcal A_{\rm push}(a')da'$ 为 s⁻²，故 $F_{\rm push}$ 与 $H^2$ 同单位。
+本块 $\mathcal A_{\rm push},F_{\rm push},H^2$ 为 GeV²；$a,a_{\rm on},z_{\rm on},n_{\rm on},\Omega_{m,0},w_{\rm push}$ 无量纲。积分号内 $a'\mathcal A_{\rm push}(a')da'$ 为 GeV²，故 $F_{\rm push}$ 与 $H^2$ 同单位。
 
 [动态推力与方案 A 的数值记录](../README.md)
 
@@ -445,9 +458,9 @@ a_{\rm dir}=a_{\rm dir,0}e^{-\kappa_E\Sigma_E}=a_{\rm dir,0}e^{-\kappa_m\Sigma_m
 \end{gathered}
 $$
 
-**本块字符注释。** $a_{\rm dir}$ 为 m/(s²·sr)，$\Sigma_E$ 为 J/m²，$\Sigma_m$ 为 kg/m²，$\kappa_E$ 为 m²/J，$\kappa_m$ 为 m²/kg，$\gamma_g$ 为 m/kg，$G$ 为 m³/(kg·s²)，$\mathbf g$ 为 m/s²。$\kappa_E\Sigma_E$ 与 $\kappa_m\Sigma_m$ 均无量纲，故指数项合法。
+**本块字符注释。** $a_{\rm dir}$ 为 GeV，$\Sigma_E,\Sigma_m$ 为 GeV³，$\kappa_E,\kappa_m$ 为 GeV⁻³，$\gamma_g,G$ 为 GeV⁻²，$\mathbf g$ 为 GeV。$\kappa_E\Sigma_E$ 与 $\kappa_m\Sigma_m$ 均无量纲，故指数项合法。
 
-减弱量的二阶展开为 $a_{\rm dir,0}-a_{\rm dir}=\gamma_g\Sigma_E-q_{\rm sh}\Sigma_E^2+O(a_{\rm dir,0}(\kappa_E\Sigma_E)^3)$，其中 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$，故 $\kappa_E=2q_{\rm sh}/\gamma_g$、$a_{\rm dir,0}=\gamma_g^2/(2q_{\rm sh})$。若另假设 $a_{\rm dir,0}=b_{\rm vac}\varepsilon_{\rm vac}$，则 $\varepsilon_{\rm vac}=\gamma_g/(b_{\rm vac}\kappa_E)$。再令此真空能以 GR 常数项引力化，得到 $\Lambda=8\pi\gamma_g^2/(c^2b_{\rm vac}\kappa_E)$。量纲上，$\gamma_g$ 为 m/kg，$b_{\rm vac}$ 为 m²/kg，$\kappa_E$ 为 m²/J，故右侧为 m⁻²，与 $\Lambda$ 一致。$q_{\rm sh}$ 的单位为 m·s²/kg²。这一步尚无独立定标，具体指数衰减律已弃用。[原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md)
+减弱量的二阶展开为 $a_{\rm dir,0}-a_{\rm dir}=\gamma_g\Sigma_E-q_{\rm sh}\Sigma_E^2+O(a_{\rm dir,0}(\kappa_E\Sigma_E)^3)$，其中 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$，故 $\kappa_E=2q_{\rm sh}/\gamma_g$、$a_{\rm dir,0}=\gamma_g^2/(2q_{\rm sh})$。若另假设 $a_{\rm dir,0}=b_{\rm vac}\varepsilon_{\rm vac}$，则 $\varepsilon_{\rm vac}=\gamma_g/(b_{\rm vac}\kappa_E)$。再令此真空能以 GR 常数项引力化，得到 $\Lambda=8\pi\gamma_g^2/(c^2b_{\rm vac}\kappa_E)$。量纲上，$\gamma_g$ 为 GeV⁻²，$b_{\rm vac}$ 为 GeV⁻³，$\kappa_E$ 为 GeV⁻³，故右侧为 GeV²，与 $\Lambda$ 一致。$q_{\rm sh}$ 的单位为 GeV⁻⁵。这一步尚无独立定标，具体指数衰减律已弃用。[原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md)
 
 **两源四状态。** $\Sigma_{m,1}$、$\Sigma_{m,2}$ 是两源沿同一方向的质量柱密度，$\Sigma_{m,b}$ 是固定背景。$g_z$ 是朝源实验轴的分量。
 
@@ -461,7 +474,7 @@ $$
 \end{aligned}
 $$
 
-**本块字符注释。** $g_{11,z},g_{10,z},g_{01,z},g_{00,z},\Delta g_z$ 均为 m/s²；$\Sigma_{m,1},\Sigma_{m,2},\Sigma_{m,b}$ 为 kg/m²；$\hat{\mathbf n},\hat{\mathbf z}$ 无量纲；$d\Omega$ 为立体角微元（sr，无量纲）。$G\kappa_m\Sigma_{m,1}\Sigma_{m,2}$ 的单位为 m/s²。
+**本块字符注释。** $g_{11,z},g_{10,z},g_{01,z},g_{00,z},\Delta g_z$ 均为 GeV；$\Sigma_{m,1},\Sigma_{m,2},\Sigma_{m,b}$ 为 GeV³；$\hat{\mathbf n},\hat{\mathbf z}$ 无量纲；$d\Omega$ 为立体角微元（sr，无量纲）。$G\kappa_m\Sigma_{m,1}\Sigma_{m,2}$ 的单位为 GeV。
 
 **圆盘几何与线性加速度。** 盘 $i$ 的半径、厚度、轴向中心距、质量密度分别为 $R_i,t_i,d_i,\rho_i$，近远端 $d_{i,\pm}=d_i\pm t_i/2$。令 $\mu=\cos\theta$、$\theta_*=\min_i\arctan(R_i/d_i)$。
 
@@ -477,13 +490,13 @@ g_{i,\rm lin}=2\pi G\rho_i\left[t_i+\sqrt{d_{i,-}^2+R_i^2}-\sqrt{d_{i,+}^2+R_i^2
 \end{gathered}
 $$
 
-**本块字符注释。** $R_i,t_i,d_i,L_i$ 为 m；$\rho_i,\Sigma_{\perp,i},\Sigma_{m,i}$ 为 kg/m³、kg/m²、kg/m²；$M_i$ 为 kg；$\mu,\theta,\theta_*$ 无量纲；$\Delta g_z,g_{i,\rm lin}$ 为 m/s²。方括号中的 $t_i+\sqrt{d_{i,-}^2+R_i^2}-\sqrt{d_{i,+}^2+R_i^2}$ 为 m，乘以 $G\rho_i$ 后为 m/s²。
+**本块字符注释。** $R_i,t_i,d_i,L_i$ 为 GeV⁻¹；$\rho_i,\Sigma_{\perp,i},\Sigma_{m,i}$ 为 GeV⁴、GeV³、GeV³；$M_i$ 为 GeV；$\mu,\theta,\theta_*$ 无量纲；$\Delta g_z,g_{i,\rm lin}$ 为 GeV。方括号中的 $t_i+\sqrt{d_{i,-}^2+R_i^2}-\sqrt{d_{i,+}^2+R_i^2}$ 为 GeV⁻¹，乘以 $G\rho_i$ 后为 GeV。
 
 脚本以 $\mu=d_{i,\pm}/\sqrt{d_{i,\pm}^2+R_i^2}$ 分割积分区间，在 $\Sigma_{m,b}=0$ 下计算精确交叉项的幅值。两盘均在正轴方向时，由 $1-e^{-x}\le\min(1,x)$ 得 $|\Delta g_z|\le G\int\min(\Sigma_{m,1},\Sigma_{m,2})(\hat{\mathbf n}\cdot\hat{\mathbf z})\,d\Omega\le g_{\rm far,lin}$。日食类比用 $d\mathbf g_\odot=G\Sigma_{m,\odot}\hat{\mathbf n}\,d\Omega$、$d\mathbf g_{\rm cross}\simeq-\kappa_m\Sigma_{m,\rm Moon}d\mathbf g_\odot$。在原实验响应和潮汐处理可移用的条件下，$\kappa_m\lesssim2.6\times10^{-16}\ \mathrm{m^2/kg}$、$\kappa_E\lesssim2.9\times10^{-33}\ \mathrm{m^2/J}$、$|\Delta g_z|\lesssim1.23\times10^{-22}\ \mathrm{m/s^2}$。[弱场、日食与双盘记录](../weak-field-superposition.md) · [脚本](../dual_disk.py) · [信号曲线](../dual-disk-constraints.svg)
 
 ### v2.3 标量–高斯–博内
 
-**已搁置。** 自然单位下 $m_{\rm eff}^2=m_\chi^2+\xi\mathcal R-\alpha_{\rm GB}\mathcal G$。$\xi$ 是 Ricci 耦合，$\alpha_{\rm GB}$ 是 GB 耦合，$\mathcal G$ 是 GB 不变量。近 de Sitter 取 $\mathcal R\simeq12H^2$、$\mathcal G\simeq24H^4$；平直辐射主导有 $\mathcal G=-24H^4$。忽略宇宙学背景的 Schwarzschild 无质量极限给出线性起点 $\sqrt{\alpha_{\rm GB,crit}}\simeq0.852\,GM/c^2$。自然单位下 $m_{\rm eff}^2,m_\chi^2,\mathcal R$ 为质量平方，$\mathcal G$ 为质量四次方，$\xi$ 无量纲，$\alpha_{\rm GB}$ 为质量负二次方；SI 中 $\sqrt{\alpha_{\rm GB}}$ 为长度。[参数限制与适用前提](../README.md)
+**已搁置。** 自然单位下 $m_{\rm eff}^2=m_\chi^2+\xi\mathcal R-\alpha_{\rm GB}\mathcal G$。$\xi$ 是 Ricci 耦合，$\alpha_{\rm GB}$ 是 GB 耦合，$\mathcal G$ 是 GB 不变量。近 de Sitter 取 $\mathcal R\simeq12H^2$、$\mathcal G\simeq24H^4$；平直辐射主导有 $\mathcal G=-24H^4$。忽略宇宙学背景的 Schwarzschild 无质量极限给出线性起点 $\sqrt{\alpha_{\rm GB,crit}}\simeq0.852\,GM/c^2$。自然单位下 $m_{\rm eff}^2,m_\chi^2,\mathcal R$ 为 GeV²，$\mathcal G$ 为 GeV⁴，$\xi$ 无量纲，$\alpha_{\rm GB}$ 为 GeV⁻²，$\sqrt{\alpha_{\rm GB}}$ 为 GeV⁻¹。[参数限制与适用前提](../README.md)
 
 ### v3.0 环境屏蔽
 
@@ -491,17 +504,17 @@ $$
 
 ### 附录专用符号
 
-| 统一符号 | 含义 | 量纲或单位 | 旧稿查档 |
+| 统一符号 | 含义 | 自然单位（$c=\hbar=1$） | 旧稿查档 |
 |---|---|---|---|
-| $\mathcal A_{\rm push},F_{\rm push},a_{\rm on},z_{\rm on},n_{\rm on}$ | 历史动态推力贡献、积分项、方案 A 半幅尺度、半幅红移、开启指数 | s⁻²、s⁻²、无量纲、无量纲、无量纲 | $k,F,a_*,z_*,n$ |
+| $\mathcal A_{\rm push},F_{\rm push},a_{\rm on},z_{\rm on},n_{\rm on}$ | 历史动态推力贡献、积分项、方案 A 半幅尺度、半幅红移、开启指数 | GeV²、GeV²、无量纲、无量纲、无量纲 | $k,F,a_*,z_*,n$ |
 | $n_{\dot V},n_{\rm resp},g_{\rm pk},b_{\rm pk},z_{\rm pk}$ | 背景幂指数、固定驱动响应指数、自由峰位偏移、斜率、峰位红移 | 均为无量纲 | 幂律原用 $n,m$，自由峰位原用 $g,b$ |
 | $x_V,C_X,C_m,\beta_{\rm push},y,s$ | 体积增长比、齐次项系数、物质项系数、推力比、归一化储能密度、归一化驱动 | 均为无量纲 | $C_Xa^{-3}$ 为被移除的早期齐次分量 |
-| $\Gamma,\Gamma_0,\Gamma_{\rm eff},\gamma_{\rm rel},f_{\rm load},\Theta$ | 常数弛豫率、载荷率尺度、有效率、无量纲率、储能载荷比例、膨胀标量 | s⁻¹、s⁻¹、s⁻¹、无量纲、无量纲、s⁻¹ | 载荷 $F$ 改为 $f_{\rm load}$；今天有效率为 $\Gamma_0 f_{\rm load}(0)$ |
-| $a_{\rm dir},a_{\rm dir,0},b_{\rm vac}$ | 方向推力、背景方向推力、背景推力与能量密度比例 | m/(s²·sr)、m/(s²·sr)、m²/kg（sr 无量纲） | $A,A_0,b$ |
-| $\Sigma_E,\Sigma_m,\Sigma_\perp,\kappa_E,\kappa_m,\Delta g_z$ | 能量柱密度、质量柱密度、薄盘面密度、能量/质量衰减系数、四状态交叉加速度 | J/m²、kg/m²、kg/m²、m²/J、m²/kg、m/s² | $\Sigma,C,\sigma_i,\kappa,h,D_z$ |
-| $q_{\rm sh}$ | 指数衰减二阶项系数 | m·s²/kg² | 原式未列入符号表；满足 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$ |
-| $R_i,t_i,d_i,\rho_i,L_i,\mu,\theta,\theta_*,M_i,g_{i,\rm lin}$ | 盘半径、厚度、中心距、密度、射线路径、方向余弦、极角、共同半角、盘质量、线性加速度 | m、m、m、kg/m³、m、无量纲、无量纲、无量纲、kg、m/s² | $\Sigma_{\perp,i}=\rho_i t_i$ 为面密度 |
+| $\Gamma,\Gamma_0,\Gamma_{\rm eff},\gamma_{\rm rel},f_{\rm load},\Theta$ | 常数弛豫率、载荷率尺度、有效率、无量纲率、储能载荷比例、膨胀标量 | GeV、GeV、GeV、无量纲、无量纲、GeV | 载荷 $F$ 改为 $f_{\rm load}$；今天有效率为 $\Gamma_0 f_{\rm load}(0)$ |
+| $a_{\rm dir},a_{\rm dir,0},b_{\rm vac}$ | 方向推力、背景方向推力、背景推力与能量密度比例 | GeV、GeV、GeV⁻³（sr 无量纲） | $A,A_0,b$ |
+| $\Sigma_E,\Sigma_m,\Sigma_\perp,\kappa_E,\kappa_m,\Delta g_z$ | 能量柱密度、质量柱密度、薄盘面密度、能量/质量衰减系数、四状态交叉加速度 | GeV³、GeV³、GeV³、GeV⁻³、GeV⁻³、GeV | $\Sigma,C,\sigma_i,\kappa,h,D_z$ |
+| $q_{\rm sh}$ | 指数衰减二阶项系数 | GeV⁻⁵ | 原式未列入符号表；满足 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$ |
+| $R_i,t_i,d_i,\rho_i,L_i,\mu,\theta,\theta_*,M_i,g_{i,\rm lin}$ | 盘半径、厚度、中心距、密度、射线路径、方向余弦、极角、共同半角、盘质量、线性加速度 | GeV⁻¹、GeV⁻¹、GeV⁻¹、GeV⁴、GeV⁻¹、无量纲、无量纲、无量纲、GeV、GeV | $\Sigma_{\perp,i}=\rho_i t_i$ 为面密度 |
 | $\delta_X$ | 指定红移间的储能密度降幅 | 无量纲 | $D$ |
-| $\mathcal G,F_{\rm J}$ | GB 不变量、Jordan 引力调制 | m⁻⁴（自然单位质量四次方）、无量纲 | Jordan 引力调制曾写作 $F$ |
-| $\xi,\alpha_{\rm GB},m_{\rm eff}$ | Ricci 耦合、GB 耦合、有效质量 | 无量纲、m²（自然单位质量负二次方）、自然单位质量 | $\sqrt{\alpha_{\rm GB}}$ 为长度 |
+| $\mathcal G,F_{\rm J}$ | GB 不变量、Jordan 引力调制 | GeV⁴、无量纲 | Jordan 引力调制曾写作 $F$ |
+| $\xi,\alpha_{\rm GB},m_{\rm eff}$ | Ricci 耦合、GB 耦合、有效质量 | 无量纲、GeV⁻²、GeV | $\sqrt{\alpha_{\rm GB}}$ 为 GeV⁻¹ |
 | $s_{\rm J},n_{\rm J}$ | Jordan 调制振幅、形状指数 | 均为无量纲 | $F_{\rm J}=1-s_{\rm J}a^{n_{\rm J}}$ |

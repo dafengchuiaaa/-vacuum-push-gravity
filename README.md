@@ -1,18 +1,51 @@
-# 空间推力研究：路线归档与观测边界
+<div align="center">
 
-**计算入口 · [物理公式与统一符号总表](research/model-symbols.md)**
+# 空间推力 · 变 G 宇宙模型
 
-[原始引力式](research/model-symbols.md#弱场引力定标) · [$K(a)$ 与储能密度](research/model-symbols.md#有界剩余强度与密度峰) · [背景膨胀与总能量密度](research/model-symbols.md#背景膨胀与共动能量账) · [小题狂做 · 哈勃张力](research/2026-12-06-nine-questions.md#第一题哈勃张力)
+**从局域场强到宇宙膨胀的统一核查仓库**
 
-理论主线保留历元场强 $G(a)=c^2\gamma_g(a)$；$\gamma_g(a)$ 与 $G(a)$ 是同一场强的两种单位表示，今日值为 $G_0=G(1)$。已有宇宙学距离拟合采用恒定 $G=G_0$ 的对照实现，并配合观测定标的 $\Lambda$ 与冷暗物质；该对照近似不等于理论假定 $G$ 恒定。v2.2 保留为中子星强场支线。
+![Status](https://img.shields.io/badge/status-research-1f6feb)
+![Units](https://img.shields.io/badge/units-natural-7c3aed)
+![Python](https://img.shields.io/badge/python-3.10%2B-0e7490)
+![License](https://img.shields.io/badge/license-MIT-16a34a)
+
+</div>
+
+> **单位制**：主公式采用 $c=\hbar=1$，能量以 GeV 计。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿引力耦合 $[G]=\mathrm{GeV}^{-2}$；自然单位下数值相同，但物理概念不同。SI 单位只用于观测数据对照。
+
+## 00 / 快速入口
+
+| 模块 | 内容 | 直达 |
+|---|---|---|
+| 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
+| 变 $G$ 主线 | 牛顿耦合 $G(a)$、场强 $\gamma_g(a)=G(a)/c^2$ 与局域弱场定标 | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
+| 当前储能模型 | 有界 $K(a)$、密度曲线与拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
+| 九题复核 | 哈勃张力、$S_8$、量子引力等可算边界 | [小题狂做](research/2026-12-06-nine-questions.md) |
+| 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
+| 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
+
+## 01 / 一句话模型
+
+\[
+\Delta E=Mc^2,\qquad
+|\mathbf g|=\frac{G(a)M}{r^2}
+=\gamma_g(a)\frac{\Delta E}{r^2},
+\qquad
+\gamma_g(a)=\frac{G(a)}{c^2},
+\qquad c=\hbar=1 .
+\]
+
+$G(a)$ 是**牛顿引力耦合，不是场强**；通过质能方程 $\Delta E=Mc^2$ 换算后才得到场强 $\gamma_g(a)$。自然单位下二者数值相同，但物理概念不同。今日值记为 $G_0=G(1)$、$\gamma_{g,0}=G_0/c^2$。
+
+理论主线保留历元牛顿耦合与由其换算的场强。已有宇宙学距离拟合采用恒定 $G=G_0$ 的对照实现，并配合观测定标的 $\Lambda$ 与冷暗物质；该对照近似不等于理论假定 $G$ 恒定。v2.2 保留为中子星强场支线。
 
 当前储能拟合采用无量纲状态系数 $K$ 的有界模型，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
 
 [有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
 
-[历史模型归档](#三历史模型归档) · [归档模型公式](research/model-symbols.md#附录历史模型与文献对照)
+[历史模型归档](#history) · [归档模型公式](research/model-symbols.md#附录历史模型与文献对照)
 
-## 一、变 $G$ 主线、观测对照与中子星支线
+## 02 / 变 $G$ 主线、观测对照与中子星支线
 
 ### 宇宙学观测对照与定标
 
@@ -72,7 +105,9 @@ $$
 
 **下一步强场检验。** 先在 GW170817 成员星的质量范围计算标量荷与耦合四极潮汐 Love 数，再比较带标量相互作用的旋近波形。后续计划向较大 $m_\chi$、较短作用程 $\bar\lambda_\chi=\hbar/(m_\chi c)$ 移动，逐点重算标量化是否仍发生、分支是否稳定，并复核双星与超辐射界限。短程窗口是待扫描方案，目前仅上述基准点完成了静态半径计算。
 
-## 二、下一阶段待检验的开放猜想
+<a id="open-questions"></a>
+
+## 03 / 下一阶段待检验的开放猜想
 
 [2026-12-04 阶段记录：有限储能的空间斥力场](research/2026-12-04-space-field.md) 汇总容量稀释、暗物质束缚相与视界张力猜想，并记录两项沿用标准距离关系的超新星检验。
 
@@ -94,7 +129,9 @@ DESI DR2 与其他观测组合给出了继续检验暗能量演化的动机，�
 
 **决定可证伪性的第一步是界面的因果位置。** 若界面严格位于真正的未来事件视界以内，向外传播的经典信号无法抵达远处观测者，内部反射本身就不能产生可观测并合回声。若模型给出可与外部通信且部分反射的近视界界面，则可把双黑洞并合后的引力波回声作为判据：先由界面位置和反射性质预报回声时延、振幅及频率依赖，再与数据比较。独立的理论判据是界面匹配条件及径向、非球对称扰动下的稳定性。目前尚无壳层作用量、稳定解或回声模板，未报告回声探测。[致密天体边界与晚期引力波信号](https://doi.org/10.1103/PhysRevLett.116.171101)
 
-## 三、历史模型归档
+<a id="history"></a>
+
+## 04 / 历史模型归档
 
 **已归档的数值对照。**
 
