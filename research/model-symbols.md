@@ -1,15 +1,73 @@
 # 物理公式与统一符号总表
 
-**当前计算** · [背景与能量账](#背景膨胀与共动能量账) · [有界剩余强度](#有界剩余强度与密度峰) · [弱场引力定标](#弱场引力定标) · [距离与拟合](#距离声学尺度与拟合) · [结构增长](#线性结构增长)
+[原始引力式](#弱场引力定标) · [$K(a)$ 与储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [哈勃张力的计算入口](#哈勃张力的计算入口)
 
-[局域黑洞的 GR 对照](#球对称黑洞临界面) · [中子星强场支线](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [附录：历史模型与文献对照](#附录历史模型与文献对照)
+[距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
-当前宇宙学计算采用平直、恒定 $G$ 与标准早期刻度。常数 $\Lambda$ 是标准对照，有界 $K$ 是正在研究的储能背景。
+## 弱场引力定标
+
+**先用能量密度算引力。** 在静态弱场中，从局域总能量密度扣除均匀背景，就得到源的超额能量密度。每条射线的能量柱密度 $\Sigma_E$ 使来自该方向的单位质量推力减弱 $\gamma_g\Sigma_E$。各方向的均匀背景推力相消，剩余贡献相加得到引力加速度。
+
+$$
+\begin{aligned}
+\delta\varepsilon(\mathbf y)&=\varepsilon_{\rm tot}(\mathbf y)-\varepsilon_{\rm vac},\\
+\Sigma_E(\mathbf x,\hat{\mathbf n})&=\int_0^\infty \delta\varepsilon(\mathbf x+s\hat{\mathbf n})\,ds,\qquad
+\Delta E=\int_{\rm source}\delta\varepsilon\,d^3y,\\
+\mathbf g_{\rm lin}(\mathbf x)&=\gamma_g\int\delta\varepsilon(\mathbf y)
+\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y\\
+&=\frac{G}{c^2}\int\delta\varepsilon(\mathbf y)
+\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y .
+\end{aligned}
+$$
+
+对近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码的超额能量主要是静质量能 $\Delta E\simeq Mc^2$，因此可用扭秤的 $GM/r^2$ 定标：
+
+$$
+|\mathbf g|\simeq\frac{\gamma_g\Delta E}{r^2}
+=\frac{G\Delta E}{c^2r^2},\qquad
+G=\gamma_g c^2,\qquad \gamma_g\simeq7.43\times10^{-28}\ {\rm m/kg}\quad\text{（今天）}.
+$$
+
+$G=\gamma_g c^2$ 是同一历元的系数换算。考虑时间演化时，写作 $G(a)=c^2\gamma_g(a)$。指数衰减律及真空密度比例假设见[历史附录](#视线指数衰减与双圆盘)。[能量推力原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md#1-由总能量分布计算净推力)
+
+## 有界剩余强度与密度峰
+
+**$K$ 是空间剩余强度系数。** 它没有单位，取值范围为 $0\le K\le1$。相同额外驱动下，$K$ 越大，空间越难被推动。$a$ 是宇宙尺度因子，今天 $a=1$，且 $a=(1+z)^{-1}$。拟合曲线的 $a_K$ 满足 $K(a_K)=1/2$，$n_K>0$ 控制变化快慢。
+
+$$
+\begin{gathered}
+\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},\qquad
+\frac{K}{1-K}=\left(\frac{a_K}{a}\right)^{n_K},\qquad K(a)=\frac{1}{1+(a/a_K)^{n_K}},\\
+z_K=a_K^{-1}-1,\qquad x_K=\ln a_K,\qquad
+K(\lambda a_K)+K(a_K/\lambda)=1\quad(\lambda>0).
+\end{gathered}
+$$
+
+**再算储能密度。** 同一共动区域的物理体积 $V=V_0a^3$，自由态储能为 $U$，实际储能密度为 $\varepsilon_X=U/V$（J/m³）。储能拟合采用 $\eta_X=d\ln U/d\ln V=2K$ 作为刻度。单独守恒时 $p_X=-2K\varepsilon_X$。取 $x=\ln a$，
+
+$$
+\begin{gathered}
+\frac{d\ln\varepsilon_X}{d\ln a}=3(2K-1),\qquad
+\frac{\varepsilon_X(a)}{\varepsilon_{X,0}}=
+\left[\frac{\cosh(n_Kx_K/2)}{\cosh(n_K(x-x_K)/2)}\right]^{6/n_K}.
+\end{gathered}
+$$
+
+由此可查今天的密度与峰值的比例。密度峰在 $a_K$，对应红移 $z_K$，峰顶有 $d\eta_X/d\ln(1+z)=n_K/2$。同一个密度解也可以用峰值密度来写：
+
+$$
+\varepsilon_X(a)=\varepsilon_X(a_K)
+\left(\frac{a_K}{a}\right)^3[2(1-K(a))]^{6/n_K},\qquad
+\varepsilon_{X,0}=\varepsilon_X(a_K)a_K^3[2(1-K(1))]^{6/n_K}.
+$$
+
+以原 DES-Dovekie 参数为例，$K(1)=0.4241$，今天的储能密度为峰值的 $0.9226$ 倍。用这条曲线计算 J/m³ 的密度时，直接用已给定的 $\varepsilon_{X,0}$，也可以用已给定的 $\varepsilon_X(a_K)$。这两个写法描述同一条曲线。[储能刻度、密度解与参数](2026-12-06-bounded-k.md)
 
 ## 背景膨胀与共动能量账
 
+点表示对共动固有时间 $t$ 求导，下标 $0$ 表示今天，$x=\ln a$。$U_{\max}$ 是同一共动区域的储能容量上限。
 
-点表示对共动固有时间 $t$ 求导，下标 $0$ 表示今天，$x=\ln a$。$V$ 是同一共动区域的物理体积，$U$ 是其中的自由态储能，$U_{\max}$ 是其容量上限。
+**总能量密度取模型给出的总量。** $\varepsilon_{\rm tot}$ 表示该方程所包含的全部能量密度，$\varepsilon_X$ 专指上节的自由态储能密度。模型若直接给出 $\varepsilon_{\rm tot}(a)$，就用这一总量计算，各组成只记一次。局域引力式里的 $\delta\varepsilon$ 是源相对于均匀背景多出的能量密度。
 
 $$
 \begin{gathered}
@@ -23,7 +81,7 @@ $$
 
 转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 kg/m 计。
 
-**恒定 $G$ 的 GR 背景。** $\rho_i$ 是质量密度或质量当量密度，$\varepsilon_i=\rho_i c^2$ 是能量密度。下式总量包含所有引力源，真空项只计一次，曲率项独立列出。
+**标准 GR 背景对照与既有拟合的计算式。** 这一组方程采用恒定 $G$。$\rho_i$ 是质量密度或质量当量密度，$\varepsilon_i=\rho_i c^2$ 是能量密度。下式总量包含所有引力源，真空项只计一次，曲率项独立列出。
 
 $$
 \begin{gathered}
@@ -39,7 +97,7 @@ p_\Lambda=-\varepsilon_\Lambda,\quad
 \end{gathered}
 $$
 
-物质和理想辐射的幂律适用于各自单独守恒。$\Omega_{k,0}<0$ 对应正空间曲率。共用拟合表的 $X$ 列若用于常数 $\Lambda$ 行，该行的 $\Omega_{X,0}$ 即 $\Omega_{\Lambda,0}$。
+以上物质和辐射的独立幂律用于标准背景对照，各自遵循单独守恒。$\Omega_{k,0}<0$ 对应正空间曲率。共用拟合表的 $X$ 列若用于常数 $\Lambda$ 行，该行的 $\Omega_{X,0}$ 即 $\Omega_{\Lambda,0}$。
 
 **单独守恒的均匀储能。** 向外的背景贡献要求 $\varepsilon_X+3p_X<0$。
 
@@ -48,39 +106,25 @@ $$
 w_X=p_X/\varepsilon_X=-\eta_X=-1-\alpha_X,\qquad d\ln\varepsilon_X/dx=-3(1+w_X).
 $$
 
-## 有界剩余强度与密度峰
-
-
-项目定义 $K$ 为无量纲剩余强度。相同额外驱动下，$K$ 越大，空间越难被推动。$a_K$ 是半强度尺度，$n_K>0$ 是演化指数。
+平直时上面的密度方程写为
 
 $$
-\begin{gathered}
-\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},\qquad
-\frac{K}{1-K}=\left(\frac{a_K}{a}\right)^{n_K},\qquad K(a)=\frac{1}{1+(a/a_K)^{n_K}},\\
-z_K=a_K^{-1}-1,\qquad x_K=\ln a_K,\qquad
-K(\lambda a_K)+K(a_K/\lambda)=1\quad(\lambda>0),\\
-\eta_X=2K,\qquad p_X=-2K\varepsilon_X,\qquad
-\frac{\varepsilon_X(a)}{\varepsilon_{X,0}}=
-\left[\frac{\cosh(n_Kx_K/2)}{\cosh(n_K(x-x_K)/2)}\right]^{6/n_K}.
-\end{gathered}
+H^2(a)=\frac{8\pi G}{3c^2}\varepsilon_{\rm tot}(a).
 $$
 
-$\eta_X=2K$ 是本次拟合采用的储能刻度。密度峰满足 $\eta_X=1$，在此模型下位于 $z_K$，且峰顶 $d\eta_X/d\ln(1+z)=n_K/2$。拟合采用平直、恒定 $G$ 与标准早期刻度；局部成洞需另给非均匀方程。[有界模型数值结果](2026-12-06-bounded-k.md)
+这是均匀宇宙的 GR 背景方程。原始引力能量积分用于局域弱场。中间的联系由背景动力学给出。局域换算 $G(a)=c^2\gamma_g(a)$ 保留同一历元的引力响应。[GR 背景与共动能量账](2026-12-04-space-field.md)
 
-## 弱场引力定标
+## 哈勃张力的计算入口
 
+| 要算的量 | 计算式 | 代入时采用的量 |
+|---|---|---|
+| 今天的哈勃常数 | $H_0=H(1)$。用平直 GR 背景时，$H_0=\sqrt{8\pi G_0\varepsilon_{\rm tot}(1)/(3c^2)}$ | 今天实测的 $G_0$、该背景今天的总能量密度 |
+| 模型的拖曳声视界 | $r_d=\displaystyle\int_{z_d}^{\infty}c_s(z)/H(z)\,dz$ | 同一模型的早期膨胀率、声速和拖曳红移 |
+| 两个红移的膨胀率比 | $H(z_2)/H(z_1)=(D_H/r_d)(z_1)/(D_H/r_d)(z_2)$ | 同一套径向 BAO 数据，共同的 $r_d$ 在比值里约掉 |
 
-**引力加速度大小＝引力响应系数 × 源多出来的总能量 ÷ 距离平方。** 对静态近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码主要贡献静质量能，因此**引力常数＝引力响应系数 × 光速平方**。
+**核对今天的绝对量。** 常数 $\Lambda$ 对照里，$\varepsilon_\Lambda=\Lambda c^4/(8\pi G)$。原记录的 $\varepsilon_\Lambda\simeq5.69\times10^{-10}\ {\rm J/m^3}$ 与 $\Omega_{\Lambda,0}=0.62506$ 来自同一次含 SH0ES 标定的拟合。两者相除得到当时的临界能量密度约 $9.10\times10^{-10}\ {\rm J/m^3}$，代回得到约 $73.43\ {\rm km\,s^{-1}\,Mpc^{-1}}$。这一步复核原拟合的换算。[原定标记录](2026-12-04-handoff.md#已算到哪里)
 
-$$
-\begin{gathered}
-\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm vac},\quad \Delta E=\int_{\rm source}\delta\varepsilon\,d^3y,\quad
-\mathbf g_{\rm lin}(\mathbf x)=\gamma_g\int\delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y,\\
-|\mathbf g|\simeq\gamma_g\Delta E/r^2,\quad \Delta E\simeq Mc^2,\quad G=\gamma_gc^2,\quad \gamma_g\simeq7.43\times10^{-28}\ {\rm m/kg}.
-\end{gathered}
-$$
-
-此处使用静态弱场的一阶定标。原始指数衰减假设与双圆盘检验见[历史附录](#视线指数衰减与双圆盘)。
+**仓库既有拟合。** DES-Dovekie 储能背景的 $H_0=67.57\ {\rm km\,s^{-1}\,Mpc^{-1}}$ 与 $r_d=147.075\ {\rm Mpc}$ 来自同一套采用标准早期刻度的拟合。用项目模型自己计算声学标尺时，按上表用该模型的早期 $H(z)$、$c_s(z)$ 和 $z_d$ 积分。[第 1 题的既有结果](2026-12-06-nine-questions.md#第一题的数值结果)
 
 ## 距离、声学尺度与拟合
 
@@ -119,8 +163,6 @@ $$
 **似然与对比。** 残差向量 $\Delta\mathbf d$、协方差 $\mathbf C$ 给出 $\chi^2=\Delta\mathbf d^{\mathsf T}\mathbf C^{-1}\Delta\mathbf d$。令 $\mathbf C=\mathbf L\mathbf L^{\mathsf T}$，对超新星共同零点用 $\mathbf u=\mathbf L^{-1}\Delta\mathbf d$、$\mathbf v=\mathbf L^{-1}\mathbf 1$ 后，剖面 $\chi^2=\mathbf u^{\mathsf T}\mathbf u-(\mathbf u^{\mathsf T}\mathbf v)^2/(\mathbf v^{\mathsf T}\mathbf v)$。忽略数据集间交叉协方差时总 $\chi^2$ 为分项和，$\Delta\chi^2=\chi^2_{\rm model}-\chi^2_{\rm ref}$。超新星与 BAO 的共用参数代价为 $\chi^2_{\rm joint,min}-\chi^2_{\rm SN,min}-\chi^2_{\rm BAO,min}$。独立高斯近似下，两项哈勃率估计之差以 $|H_{0,1}-H_{0,2}|/\sqrt{\sigma_{H_0,1}^2+\sigma_{H_0,2}^2}$ 换算为合并标准差。
 
 [Hogg 距离定义](https://arxiv.org/abs/astro-ph/9905116) · [Planck 距离先验](https://arxiv.org/abs/1808.05724) · [本仓库的拟合口径](2026-12-05-relaxation.md) · [哈勃常数比较](2026-12-06-nine-questions.md)
-
-仓库所记 DES 有界储能最佳点的 $r_d=147.075\ \mathrm{Mpc}$、$H_0=67.57\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ 来自同一套拟合，沿用标准早期冷暗物质及恒定 $G$。若用项目的方向推力重算早期响应，需要给出当时的 $\gamma_g$、独立定标和自由态与束缚态的能量账，再重算 $H(z)$、声学尺度和 $H_0$。
 
 ## 线性结构增长
 
@@ -193,6 +235,7 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 | $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃常数、无量纲哈勃率、减速参数。$H$ 的量纲为 s⁻¹，常以 km/s/Mpc 报告 | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$ |
 | $G,c,\Lambda$ | 牛顿引力常数（m³/kg/s²）、光速（m/s）、宇宙学常数（m⁻²） | $\Lambda_0$ 原指常数 $\Lambda$；讨论变 $G$ 时 $G_0$ 专指今天 |
 | $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度（J/m³）、质量密度或质量当量密度（kg/m³）、压强（Pa）、状态方程参数 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
+| $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度（J/m³）、源的超额总能量（J） | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
 | $\varepsilon_X,U,U_{\max},V,M_X$ | 储能密度（J/m³）、实际储能和容量（J）、同一共动区域的物理体积（m³）、储能质量当量（kg） | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$ |
 | $\varepsilon_{\rm vac},\varepsilon_\Lambda$ | 局部推力假设的背景真空能密度、GR 常数项的等效能量密度（J/m³） | $u_0$；两者相等需要额外引力化条件 |
 | $\Omega_i(a),\Omega_{i,0},\omega_i,h$ | 历元密度占比、当前占比、物理密度参数、无量纲哈勃常数 | $\Omega_m,\Omega_{m0},\Omega_{X0},\Omega_k$ 在拟合表常写作今值 |
