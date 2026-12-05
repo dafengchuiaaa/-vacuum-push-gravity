@@ -20,11 +20,68 @@
 
 ### 哈勃张力的计算入口
 
-| 要算的量 | 计算式 | 代入时采用的量 |
-|---|---|---|
-| 今天的哈勃常数 | $H_0=H(1)$。用平直 GR 背景时，$H_0=\sqrt{8\pi G_0\varepsilon_{\rm tot}(1)/(3c^2)}$ | 今天实测的 $G_0$、该背景今天的总能量密度 |
-| 模型的拖曳声视界 | $r_d=\displaystyle\int_{z_d}^{\infty}c_s(z)/H(z)\,dz$ | 同一模型的早期膨胀率、声速和拖曳红移 |
-| 两个红移的膨胀率比 | $H(z_2)/H(z_1)=(D_H/r_d)(z_1)/(D_H/r_d)(z_2)$ | 同一套径向 BAO 数据，共同的 $r_d$ 在比值里约掉 |
+#### 尺度、体积、储能与增长率
+
+$a$ 是尺度因子，今天 $a=1$。$K$ 是随 $a$ 变化的无量纲剩余强度系数。$V$ 是同一共动区域的物理体积，$U$ 是该区域的自由态储能。下标 $0$ 表示今天。
+
+$$
+\begin{aligned}
+a&=(1+z)^{-1}, &
+H&=\frac{\dot a}{a}=-\frac{1}{1+z}\frac{dz}{dt}, &
+V&=V_0a^3, &
+\frac{\dot V}{V}&=3H,\\
+K(a)&=\frac{1}{1+(a/a_K)^{n_K}}, &
+\varepsilon_X&=\frac{U}{V}, &
+\frac{d\ln U}{d\ln V}&=2K,\\
+\frac{U(a)}{U_0}&=a^3\frac{\varepsilon_X(a)}{\varepsilon_{X,0}}, &
+\frac{\dot U}{U}&=6KH, &
+\frac{\dot\varepsilon_X}{\varepsilon_X}&=3(2K-1)H .
+\end{aligned}
+$$
+
+给定曲线参数后，密度倍数用下面的式子。给定今天的储能密度 $\varepsilon_{X,0}=U_0/V_0$ 后，乘以这个倍数就得到任一时刻的绝对储能密度。
+
+$$
+\frac{\varepsilon_X(a)}{\varepsilon_{X,0}}
+=\left[\frac{\cosh(n_Kx_K/2)}{\cosh(n_K(x-x_K)/2)}\right]^{6/n_K},
+\qquad x=\ln a,\quad x_K=\ln a_K.
+$$
+
+**今天的增长率复算。** 现有两组拟合的 $H_0$ 分别为 67.57、67.69 km/s/Mpc。用同一拟合的 $K(1)$ 代入 $6K(1)H_0$，得到 $(\dot U/U)_0$ 分别为 $5.57\times10^{-18}$、$5.73\times10^{-18}$ s⁻¹。两项增长率都已使用各自的 $H_0$，除回 $6K(1)$ 就复现原值。[储能刻度、密度公式与参数](2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+
+#### 引力原式与均匀背景
+
+局域弱场原式先取源比背景多出的能量密度 $\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm vac}$。用这个能量密度积分，点源近似再简化为超额能量 $\Delta E$。同一历元的引力系数换算是 $G(a)=c^2\gamma_g(a)$。
+
+$$
+\begin{aligned}
+\mathbf g_{\rm lin}(\mathbf x)
+&=\frac{G}{c^2}\int \delta\varepsilon(\mathbf y)
+\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y,\\
+\Delta E&=\int_{\rm source}\delta\varepsilon\,d^3y,\qquad
+|\mathbf g|\simeq\frac{G\,\Delta E}{c^2r^2},\qquad
+G\simeq\frac{c^2|\mathbf g|r^2}{\Delta E}.
+\end{aligned}
+$$
+
+均匀背景的总能量密度是 $\varepsilon_{\rm tot}=U_{\rm tot}/V$。给出总密度即可直接代入，组成项只记一次。$\varepsilon_X=U/V$ 是上面定义的自由态储能密度。采用仓库的平直背景对照时，今天的计算是
+
+$$
+H_0^2=\frac{8\pi G_0}{3c^2}\,\varepsilon_{\rm tot}(1)
+=\frac{8\pi}{3}\,\gamma_g(1)\,\frac{U_{\rm tot}(1)}{V_0}.
+$$
+
+这一步的两个输入是今天的引力系数和均匀背景今天的总能量密度。弱场积分给出局域加速度，平直背景方程另有其适用前提。[原始引力式](model-symbols.md#弱场引力定标) · [背景方程与能量账](model-symbols.md#背景膨胀与共动能量账)
+
+#### 声视界、径向 BAO 与结果比较
+
+$$
+r_d=r_s(z_d)=\int_{z_d}^{\infty}\frac{c_s(z)}{H(z)}\,dz,\qquad
+H(z)r_d=\frac{c}{(D_H/r_d)(z)},\qquad
+\frac{H(z_2)}{H(z_1)}=\frac{(D_H/r_d)(z_1)}{(D_H/r_d)(z_2)} .
+$$
+
+声视界使用同一模型的早期 $H(z)$、声速 $c_s(z)$ 和拖曳红移 $z_d$。同一套径向 BAO 在取比值时约去 $r_d$，只保留相对膨胀率。要用径向 BAO 的单个数据点恢复绝对 $H(z)$，则需要已计算或已独立定标的 $r_d$。[距离与声学尺度](model-symbols.md#距离声学尺度与拟合)
 
 **核对今天的绝对量。** 常数 $\Lambda$ 对照里，$\varepsilon_\Lambda=\Lambda c^4/(8\pi G)$。原记录的 $\varepsilon_\Lambda\simeq5.69\times10^{-10}\ {\rm J/m^3}$ 与 $\Omega_{\Lambda,0}=0.62506$ 来自同一次含 SH0ES 标定的拟合。两者相除得到当时的临界能量密度约 $9.10\times10^{-10}\ {\rm J/m^3}$，代回得到约 $73.43\ {\rm km\,s^{-1}\,Mpc^{-1}}$。这一步复核原拟合的换算。[原定标记录](2026-12-04-handoff.md#已算到哪里)
 
