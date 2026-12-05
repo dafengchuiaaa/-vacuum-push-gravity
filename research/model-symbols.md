@@ -1,8 +1,13 @@
 # 物理公式与统一符号总表
 
-[背景与能量账](#背景膨胀与共动能量账) · [有界剩余强度](#有界剩余强度与密度峰) · [历史背景模型](#历史背景模型) · [弱场引力与圆盘](#弱场引力方向衰减与圆盘) · [距离与拟合](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [黑洞](#球对称黑洞临界面与边界张力) · [标量强场](#标量强场与环境屏蔽) · [符号与单位](#符号单位与原稿对照)
+**当前计算** · [背景与能量账](#背景膨胀与共动能量账) · [有界剩余强度](#有界剩余强度与密度峰) · [弱场引力定标](#弱场引力定标) · [距离与拟合](#距离声学尺度与拟合) · [结构增长](#线性结构增长)
+
+[局域黑洞的 GR 对照](#球对称黑洞临界面) · [中子星强场支线](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [附录：历史模型与文献对照](#附录历史模型与文献对照)
+
+当前宇宙学计算采用平直、恒定 $G$ 与标准早期刻度。常数 $\Lambda$ 是标准对照，有界 $K$ 是正在研究的储能背景。
 
 ## 背景膨胀与共动能量账
+
 
 点表示对共动固有时间 $t$ 求导，下标 $0$ 表示今天，$x=\ln a$。$V$ 是同一共动区域的物理体积，$U$ 是其中的自由态储能，$U_{\max}$ 是其容量上限。
 
@@ -43,9 +48,8 @@ $$
 w_X=p_X/\varepsilon_X=-\eta_X=-1-\alpha_X,\qquad d\ln\varepsilon_X/dx=-3(1+w_X).
 $$
 
-若能量净流入该区域，区域方程右侧增加对应的功率 $QV$。首页另列的交换模型以 $Q>0$ 表示能量从暗能量流向冷暗物质，有 $\dot\varepsilon_c+3H\varepsilon_c=Q$、$\dot\varepsilon_{\rm DE}+3H(1+w_{\rm DE})\varepsilon_{\rm DE}=-Q$。束缚相猜想给出 $U_{\rm bound}=N_bE_b$、$\varepsilon_{\rm bound}=U_{\rm bound}/V$；若单元数 $N_b$ 与单元能量 $E_b$ 恒定，则 $\varepsilon_{\rm bound}\propto a^{-3}$。[空间场与能量账](2026-12-04-space-field.md) · [暗成分交换模型](../README.md)
-
 ## 有界剩余强度与密度峰
+
 
 项目定义 $K$ 为无量纲剩余强度。相同额外驱动下，$K$ 越大，空间越难被推动。$a_K$ 是半强度尺度，$n_K>0$ 是演化指数。
 
@@ -63,7 +67,156 @@ $$
 
 $\eta_X=2K$ 是本次拟合采用的储能刻度。密度峰满足 $\eta_X=1$，在此模型下位于 $z_K$，且峰顶 $d\eta_X/d\ln(1+z)=n_K/2$。拟合采用平直、恒定 $G$ 与标准早期刻度；局部成洞需另给非均匀方程。[有界模型数值结果](2026-12-06-bounded-k.md)
 
-**自由峰位对照。** $g_{\rm pk}$ 和 $b_{\rm pk}$ 分别为零点偏移与对数红移斜率。若 $b_{\rm pk}>0$，则
+## 弱场引力定标
+
+
+**引力加速度大小＝引力响应系数 × 源多出来的总能量 ÷ 距离平方。** 对静态近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码主要贡献静质量能，因此**引力常数＝引力响应系数 × 光速平方**。
+
+$$
+\begin{gathered}
+\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm vac},\quad \Delta E=\int_{\rm source}\delta\varepsilon\,d^3y,\quad
+\mathbf g_{\rm lin}(\mathbf x)=\gamma_g\int\delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y,\\
+|\mathbf g|\simeq\gamma_g\Delta E/r^2,\quad \Delta E\simeq Mc^2,\quad G=\gamma_gc^2,\quad \gamma_g\simeq7.43\times10^{-28}\ {\rm m/kg}.
+\end{gathered}
+$$
+
+此处使用静态弱场的一阶定标。原始指数衰减假设与双圆盘检验见[历史附录](#视线指数衰减与双圆盘)。
+
+## 距离、声学尺度与拟合
+
+
+**距离与回望时间。** 视线共动距离 $D_C=(c/H_0)I$，其中 $I(z)=\int_0^z dz'/E(z')$。平直时 $D_M=D_C$；$\Omega_{k,0}>0$ 时 $S_k=\sinh$，$\Omega_{k,0}<0$ 时 $S_k=\sin$。
+
+$$
+\begin{gathered}
+D_H(z)=c/H(z),\quad
+D_M(z)=\frac{c}{H_0}\frac{S_k(\sqrt{|\Omega_{k,0}|}\,I)}{\sqrt{|\Omega_{k,0}|}}\quad(\Omega_{k,0}\ne0),\\
+D_A=D_M/(1+z),\quad D_L=(1+z)D_M,\quad D_V=(zD_M^2D_H)^{1/3},\quad
+\mu_{\rm SN}=5\log_{10}(D_L/{\rm Mpc})+25,\quad
+t_{\rm LB}(z)=\int_0^z\frac{dz'}{(1+z')H(z')} .
+\end{gathered}
+$$
+
+哈勃半径用 $R_H=c/H$，数值等于径向 BAO 用的哈勃距离 $D_H$。Pantheon+ 非标定超新星用 $D_L=(1+z_{\rm HEL})D_M(z_{\rm HD})$，造父星标定条目改用标定距离。BAO 使用 $D_M/r_d$、$D_H/r_d$、$D_V/r_d$。两个红移间的体积增长率之比为
+
+$$
+\frac{\dot V(z_{\rm late})}{\dot V(z_{\rm early})}=
+\frac{(D_H/r_d)(z_{\rm early})}{(D_H/r_d)(z_{\rm late})}
+\left(\frac{1+z_{\rm early}}{1+z_{\rm late}}\right)^3 .
+$$
+
+**标准早期声学刻度。** $c_s$ 为光子—重子流体声速。$r_s(z)$ 为声视界，$r_d$ 取拖曳红移 $z_d$，CMB 角尺度取复合红移 $z_{\rm rec}$。
+
+$$
+\begin{gathered}
+r_s(z)=\int_z^\infty\frac{c_s(z')}{H(z')}\,dz',\quad r_d=r_s(z_d),\qquad
+h=\frac{H_0}{100\ {\rm km\,s^{-1}\,Mpc^{-1}}},\quad \omega_i=\Omega_{i,0}h^2,\\
+R_{\rm CMB}=\sqrt{\Omega_{m,0}}\,H_0D_M(z_{\rm rec})/c,\quad
+\ell_A=\pi D_M(z_{\rm rec})/r_s(z_{\rm rec}),\quad \omega_b=\Omega_{b,0}h^2 .
+\end{gathered}
+$$
+
+**似然与对比。** 残差向量 $\Delta\mathbf d$、协方差 $\mathbf C$ 给出 $\chi^2=\Delta\mathbf d^{\mathsf T}\mathbf C^{-1}\Delta\mathbf d$。令 $\mathbf C=\mathbf L\mathbf L^{\mathsf T}$，对超新星共同零点用 $\mathbf u=\mathbf L^{-1}\Delta\mathbf d$、$\mathbf v=\mathbf L^{-1}\mathbf 1$ 后，剖面 $\chi^2=\mathbf u^{\mathsf T}\mathbf u-(\mathbf u^{\mathsf T}\mathbf v)^2/(\mathbf v^{\mathsf T}\mathbf v)$。忽略数据集间交叉协方差时总 $\chi^2$ 为分项和，$\Delta\chi^2=\chi^2_{\rm model}-\chi^2_{\rm ref}$。超新星与 BAO 的共用参数代价为 $\chi^2_{\rm joint,min}-\chi^2_{\rm SN,min}-\chi^2_{\rm BAO,min}$。独立高斯近似下，两项哈勃率估计之差以 $|H_{0,1}-H_{0,2}|/\sqrt{\sigma_{H_0,1}^2+\sigma_{H_0,2}^2}$ 换算为合并标准差。
+
+[Hogg 距离定义](https://arxiv.org/abs/astro-ph/9905116) · [Planck 距离先验](https://arxiv.org/abs/1808.05724) · [本仓库的拟合口径](2026-12-05-relaxation.md) · [哈勃常数比较](2026-12-06-nine-questions.md)
+
+仓库所记 DES 有界储能最佳点的 $r_d=147.075\ \mathrm{Mpc}$、$H_0=67.57\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ 来自同一套拟合，沿用标准早期冷暗物质及恒定 $G$。若用项目的方向推力重算早期响应，需要给出当时的 $\gamma_g$、独立定标和自由态与束缚态的能量账，再重算 $H(z)$、声学尺度和 $H_0$。
+
+## 线性结构增长
+
+
+恒定 $G$、无压单流体、亚视界且储能平滑时，$D$ 为线性增长因子，撇号是 $d/dx$。$\sigma_8$ 是半径 $8h^{-1}\mathrm{Mpc}$ 的球形平滑尺度上线性物质涨落的均方根。
+
+$$
+D''+(2+d\ln H/dx)D'=\tfrac32\Omega_m(a)D,\quad f=D'/D,\quad
+\sigma_8(a)=\sigma_{8,\rm ini}\frac{D(a)}{D(a_{\rm ini})},\quad
+f\sigma_8=f(a)\sigma_8(a),\quad S_8=\sigma_{8,0}\sqrt{\Omega_{m,0}/0.3}.
+$$
+
+记录中的相对增长比较以相同 $D=D'=a$ 和同一初始振幅起步。[有界曲线增长](2026-12-06-bounded-k.md#平滑储能近似下的增长)
+
+## 球对称黑洞临界面
+
+
+**球面与光束。** $R$ 是面积半径，$M_{\rm MS}$ 是球内总 Misner–Sharp 质量，$\tau$ 为球壳固有时间，$\ell$ 为径向固有距离。
+
+$$
+\mathcal C=\frac{2GM_{\rm MS}}{c^2R},\qquad v_R=\frac{dR}{d\tau},\qquad
+B_R=\frac{\partial R}{\partial\ell},\qquad B_R^2=1+v_R^2/c^2-\mathcal C .
+$$
+
+在 $B_R>0$ 的区域，未来向外及向内的两束光的面积变化符号分别由 $v_R+cB_R$、$v_R-cB_R$ 决定。$\mathcal C=1$ 时 $cB_R=|v_R|$，其中 $v_R<0$ 对应外向临界而内向仍收缩。恒定 $G$ 时 $d\ln\mathcal C/d\tau=d\ln M_{\rm MS}/d\tau-d\ln R/d\tau$。沿球对称边缘面有 $R_{\rm h}=2GM_{\rm MS,h}/c^2$。[球壳检验及其范围](2026-12-05-relaxation.md)
+
+**Schwarzschild 尺度换算。** 取 $R=2GM/c^2$、辅助几何体积 $V_{\rm geom}=4\pi R^3/3$。
+
+$$
+\frac{d(Mc^2)}{dR}=\frac{c^4}{2G},\quad
+\varepsilon_{\rm BH,inc}=\frac{d(Mc^2)}{dV_{\rm geom}}=\frac{c^4}{8\pi GR^2},\quad
+\frac{Mc^2}{V_{\rm geom}}=3\varepsilon_{\rm BH,inc},\quad
+\varepsilon_{\rm BH,inc}(R_H)=\varepsilon_{\rm crit}/3 .
+$$
+
+因此 $\varepsilon_\Lambda/\varepsilon_{\rm BH,inc}(R_H)=3\Omega_\Lambda(a)$。也可代入年龄尺度 $R=ct_0$ 或由目标微商反解 $R=c^2/\sqrt{8\pi G\varepsilon_{\rm BH,inc}}$。若另取 $R\propto a$，则尺度量按 $a^{-2}$ 演化，解释为单独守恒流体时对应 $w_X=-1/3$。此计算给出临界能量的体积微商。[尺度比较和前提](2026-12-04-handoff.md)
+
+## 中子星强场支线
+
+
+**v2.2 有质量 DEF。** 自然单位 $c=\hbar=1$，度规号差为 $(-,+,+,+)$。$g_{\mu\nu}$ 是爱因斯坦表象度规，$\tilde g_{\mu\nu}$ 是物理度规，$g$ 是前者的行列式。$\mathcal R$ 为 Ricci 标量，$G_*$ 为裸引力耦合，$\psi$ 泛指物质场。
+
+$$
+\begin{aligned}
+S={}&\frac{1}{16\pi G_*}\int d^4x\,\sqrt{-g}
+\left[\mathcal R-2\Lambda-2g^{\mu\nu}\partial_\mu\chi\,\partial_\nu\chi-2m_\chi^2\chi^2\right]+S_{\rm matter}[\psi,\tilde g_{\mu\nu}],\\
+\tilde g_{\mu\nu}={}&\mathcal A^2(\chi)g_{\mu\nu},\quad
+\mathcal A(\chi)=e^{\beta_s\chi^2/2},\quad \chi_\infty=0,\quad
+\Box_g\chi=(m_\chi^2-4\pi G_*\beta_s T_*)\chi,\\
+T_*={}&\mathcal A^4(-\tilde\varepsilon+3\tilde p),\quad
+\tilde R=\mathcal A(\chi_s)R_E,\quad
+\bar\lambda_\chi=\hbar/(m_\chi c),\quad \nu_{\rm th}=m_\chi c^2/(2\pi\hbar).
+\end{aligned}
+$$
+
+$\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\beta_s$ 为物质耦合，$T_*$ 为爱因斯坦表象物质应力张量迹。$\tilde\varepsilon,\tilde p$ 为物理表象能量密度、压强，$R_E,\tilde R$ 为两表象的恒星半径。均匀零场分支上 $\mathcal A(0)=1$、$\mathcal A'(0)=0$，弱场一阶 $\Phi=\Psi$ 且张量波速 $c_T=c$；最后两项为恢复单位后的约化康普顿长度和传播频率阈值。[强场算例及观测约束](../README.md)
+
+## 待验证的能量交换与边界猜想
+
+若能量净流入该区域，区域方程右侧增加对应的功率 $QV$。首页另列的交换模型以 $Q>0$ 表示能量从暗能量流向冷暗物质，有 $\dot\varepsilon_c+3H\varepsilon_c=Q$、$\dot\varepsilon_{\rm DE}+3H(1+w_{\rm DE})\varepsilon_{\rm DE}=-Q$。束缚相猜想给出 $U_{\rm bound}=N_bE_b$、$\varepsilon_{\rm bound}=U_{\rm bound}/V$；若单元数 $N_b$ 与单元能量 $E_b$ 恒定，则 $\varepsilon_{\rm bound}\propto a^{-3}$。[空间场与能量账](2026-12-04-space-field.md) · [暗成分交换模型](../README.md)
+
+**球形薄界面猜想。** $A_{\rm surf}=4\pi R^2$、$dW=\sigma_{\rm surf}\,dA_{\rm surf}$，故 $dW/dV_{\rm geom}=2\sigma_{\rm surf}/R$。准静态压平衡满足 $(p_{\rm in}-p_{\rm out})R_{\rm crit}=2\sigma_{\rm surf}$。$\sigma_{\rm surf}$ 是界面张力，$\sigma_{\rm crit}$ 是构想中成洞前的临界压缩载荷。[薄界面和定标条件](2026-12-04-space-field.md)
+
+## 符号、单位与原稿对照
+
+公认物理量采用宇宙学、引力与观测常用写法。项目自定义量统一按下表及所在公式的定义使用。旧记号保留供查档。外部数据字段继续沿用发布名称。[历史模型专用符号](#附录专用符号)
+
+| 统一符号 | 定义与单位 | 旧稿查档 |
+|---|---|---|
+| $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃常数、无量纲哈勃率、减速参数。$H$ 的量纲为 s⁻¹，常以 km/s/Mpc 报告 | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$ |
+| $G,c,\Lambda$ | 牛顿引力常数（m³/kg/s²）、光速（m/s）、宇宙学常数（m⁻²） | $\Lambda_0$ 原指常数 $\Lambda$；讨论变 $G$ 时 $G_0$ 专指今天 |
+| $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度（J/m³）、质量密度或质量当量密度（kg/m³）、压强（Pa）、状态方程参数 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
+| $\varepsilon_X,U,U_{\max},V,M_X$ | 储能密度（J/m³）、实际储能和容量（J）、同一共动区域的物理体积（m³）、储能质量当量（kg） | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$ |
+| $\varepsilon_{\rm vac},\varepsilon_\Lambda$ | 局部推力假设的背景真空能密度、GR 常数项的等效能量密度（J/m³） | $u_0$；两者相等需要额外引力化条件 |
+| $\Omega_i(a),\Omega_{i,0},\omega_i,h$ | 历元密度占比、当前占比、物理密度参数、无量纲哈勃常数 | $\Omega_m,\Omega_{m0},\Omega_{X0},\Omega_k$ 在拟合表常写作今值 |
+| $\mathcal A_{\rm bg},\mathcal A_{\rm loc},\mathcal A_\Lambda$ | 平均净相对加速度、局部相对加速度、宇宙学常数贡献（均为 s⁻²） | $A,A_{\rm net},k_0$ |
+| $K,\eta_X,\alpha_X,a_K,z_K,n_K$ | 有界剩余强度、储能和密度的对数体积斜率、半强度尺度及红移、有界演化指数 | $K,r,\alpha,a_*,z_*,n$；固定体积注能试验曾用 $K$ 表示有量纲响应比值 |
+| $\sigma_{\rm drive},\sigma_{\rm surf},\sigma_{\rm crit}$ | 体积驱动系数（J/m³）、界面张力（J/m²）、临界压缩载荷（Pa） | 张力曾用 $\gamma$，与引力响应各有独立定义 |
+| $\mathbf g,\gamma_g$ | 局部引力加速度（m/s²）、引力响应（m/kg） | $\mathbf a,\gamma$ |
+| $D_C,D_M,D_A,D_L,D_H,D_V,r_d,r_s,R_H$ | 视线、横向、角直径、光度、哈勃、体积平均距离、拖曳声视界、声视界、物理哈勃半径（常用 Mpc） | $D_H$ 用于 BAO，$R_H$ 用于物理哈勃半径，均为 $c/H$ |
+| $R_{\rm CMB},\ell_A,\omega_b$ | CMB 距离移位参数、声学多极尺度、重子物理密度参数 | 距离先验原写 $R$；球面计算的 $R$ 是面积半径 |
+| $D,f,\sigma_8,S_8$ | 线性增长因子、对数增长率、聚集振幅、按物质密度缩放的聚集振幅 | $D$ 在旧稿另有其他含义 |
+| $R,R_{\rm h},\mathcal C,M_{\rm MS},v_R,B_R,V_{\rm geom},\varepsilon_{\rm BH,inc}$ | 面积半径及边缘面半径（m）、紧致度、球内质量（kg）、径向速度（m/s）、径向导数、几何体积（m³）、临界能量微商（J/m³） | 球壳原用 $R,R_h,C,M,v,B$；能量微商原为 $\varepsilon_{\rm 尺度}$ |
+| $\mathcal R,\mathcal A$ | Ricci 标量、共形因子 | $R,A$ |
+
+[PDG 天体物理常数与参数](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-astrophysical-constants.pdf) · [Planck 2018 参数论文](https://doi.org/10.1051/0004-6361/201833910)
+
+## 附录：历史模型与文献对照
+
+这里保留旧模型的公式、数值记录和适用条件。归档、弃用、搁置及文献对照分别标在各节开头。
+
+[常数与载荷弛豫](#驱动与弛豫) · [自由峰位](#自由峰位储能) · [体积增长幂律](#体积增长幂律) · [动态推力与方案 A](#动态推力与方案-a) · [指数衰减与双圆盘](#视线指数衰减与双圆盘) · [附录专用符号](#附录专用符号)
+
+### 自由峰位储能
+
+**历史拟合对照。** $g_{\rm pk}$ 和 $b_{\rm pk}$ 分别为零点偏移与对数红移斜率。若 $b_{\rm pk}>0$，则
 
 $$
 \eta_X(z)=1-g_{\rm pk}+b_{\rm pk}\ln(1+z),\qquad
@@ -72,11 +225,13 @@ $$
 
 [峰位和减速转加速结果](2026-12-05-storage-peak.md)
 
-## 历史背景模型
+### 恒定密度斜率与无暗物质试算
 
-**恒定密度斜率。** 常数 $\alpha_X$ 给出 $\varepsilon_X/\varepsilon_{X,0}=a^{3\alpha_X}$、$w_X=-1-\alpha_X$。无独立冷暗物质的距离退化算例取 $E^2=0.05a^{-3}+\Omega_{k,0}a^{-2}+\Omega_{X,0}a^{3\alpha_X}$、$\Omega_{k,0}=1-0.05-\Omega_{X,0}$。[数值记录](2026-12-04-space-field.md)
+**历史试算。** 常数 $\alpha_X$ 给出 $\varepsilon_X/\varepsilon_{X,0}=a^{3\alpha_X}$、$w_X=-1-\alpha_X$。无独立冷暗物质的距离退化算例取 $E^2=0.05a^{-3}+\Omega_{k,0}a^{-2}+\Omega_{X,0}a^{3\alpha_X}$、$\Omega_{k,0}=1-0.05-\Omega_{X,0}$。[数值记录](2026-12-04-space-field.md)
 
-**体积增长幂律。** $n_{\dot V}$ 为沿背景的拟合指数，$n_{\rm resp}$ 为同驱动条件下的储能响应指数。$F_\sigma$ 是未定的驱动张力依赖函数。
+### 体积增长幂律
+
+**历史拟合对照。** $n_{\dot V}$ 为沿背景的拟合指数，$n_{\rm resp}$ 为同驱动条件下的储能响应指数。$F_\sigma$ 是未定的驱动张力依赖函数。
 
 $$
 \begin{gathered}
@@ -91,7 +246,11 @@ $$
 
 [幂律拟合记录](2026-12-05-background-fit.md)
 
-**驱动与弛豫。** 常数模型取 $\Gamma_{\rm eff}=\Gamma$，载荷模型取 $\Gamma_{\rm eff}=\Gamma_0 f_{\rm load}$。载荷分母只含储能与按 $a^{-3}$ 稀释的物质，$\Omega_X(a)$ 则以全临界密度归一化。$\Theta=3H$ 是背景膨胀标量。
+### 驱动与弛豫
+
+**已归档。** 常数弛豫和物质载荷弛豫均保留作历史数值及算法对照。有界储能主线采用前文的储能刻度。
+
+常数模型取 $\Gamma_{\rm eff}=\Gamma$，载荷模型取 $\Gamma_{\rm eff}=\Gamma_0 f_{\rm load}$。载荷分母只含储能与按 $a^{-3}$ 稀释的物质，$\Omega_X(a)$ 则以全临界密度归一化。$\Theta=3H$ 是背景膨胀标量。
 
 $$
 \begin{gathered}
@@ -106,9 +265,15 @@ $$
 
 上式归一化常数模型的无辐射背景有 $E^2=\Omega_{m,0}a^{-3}+\Omega_{k,0}a^{-2}+y$、早期有限分支 $y\to s$，去除 $H\gg\Gamma$ 时的近似齐次分量 $C_Xa^{-3}$。恒定 $\Gamma$ 时的弛豫时间为 $\Gamma^{-1}$，累积贡献乘 $e^{-\Gamma\Delta t}$。从红移 $2.33$ 到今天的密度降幅为 $\delta_X=1-\varepsilon_X(z=0)/\varepsilon_X(z=2.33)$。
 
-**单参数解冻与 Mirage。** Linder 对照使用 $1+w_X(a)=(1+w_{X,0})a^3[3/(1+2a^3)]^{2/3}$、$w_{X,0}\ge-1$。Mirage 的文献定义为 $w_X(a)=w_{X,0}+w_a(1-a)$、$w_a=-3.66(1+w_{X,0})$。两者的密度由流体守恒式求出。[常数、载荷和解冻记录](2026-12-05-relaxation.md) · [Mirage 定义](https://doi.org/10.1103/PhysRevD.111.023532)
+[历史拟合、换样本与常数弛豫增长对照](2026-12-05-relaxation.md)
 
-**动态推力。** 独立守恒密度正比于 $H^2$ 的写法，在平直、无辐射、无压物质单独守恒下给出 $E^2=a^{-3}$。直接向加速度方程加项的归档写法为
+### 单参数解冻与 Mirage
+
+**文献对照。** Linder 对照使用 $1+w_X(a)=(1+w_{X,0})a^3[3/(1+2a^3)]^{2/3}$、$w_{X,0}\ge-1$。Mirage 的文献定义为 $w_X(a)=w_{X,0}+w_a(1-a)$、$w_a=-3.66(1+w_{X,0})$。两者的密度由流体守恒式求出。[常数、载荷和解冻记录](2026-12-05-relaxation.md) · [Mirage 定义](https://doi.org/10.1103/PhysRevD.111.023532)
+
+### 动态推力与方案 A
+
+**动态推力已停止推进。** 独立守恒密度正比于 $H^2$ 的写法，在平直、无辐射、无压物质单独守恒下给出 $E^2=a^{-3}$。该独立守恒写法已在上述假设下排除。直接向加速度方程加项的历史模型已搁置，归档公式为
 
 $$
 \mathcal A_{\rm bg}=-4\pi G\rho_m/3+\mathcal A_{\rm push,0}E^2,\quad
@@ -117,7 +282,7 @@ C_m=\frac{\Omega_{m,0}}{1+2\beta_{\rm push}},\quad
 E^2=C_m a^{-3}+(1-C_m)a^{-2(1-\beta_{\rm push})}.
 $$
 
-方案 A 取平直距离几何，积分齐次项 $C_{\rm push}/a^2$ 为零，半幅红移 $z_{\rm on}=a_{\rm on}^{-1}-1$。
+方案 A 已归档，近期才开启的主张已放弃，较早饱和仍与原拟合相容。计算取平直距离几何，积分齐次项 $C_{\rm push}/a^2$ 为零，半幅红移 $z_{\rm on}=a_{\rm on}^{-1}-1$。
 
 $$
 \begin{gathered}
@@ -129,19 +294,9 @@ $$
 
 [动态推力与方案 A 的数值记录](../README.md)
 
-## 弱场引力、方向衰减与圆盘
+### 视线指数衰减与双圆盘
 
-**引力加速度大小＝引力响应系数 × 源多出来的总能量 ÷ 距离平方。** 对静态近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码主要贡献静质量能，因此**引力常数＝引力响应系数 × 光速平方**。
-
-$$
-\begin{gathered}
-\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm vac},\quad \Delta E=\int_{\rm source}\delta\varepsilon\,d^3y,\quad
-\mathbf g_{\rm lin}(\mathbf x)=\gamma_g\int\delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y,\\
-|\mathbf g|\simeq\gamma_g\Delta E/r^2,\quad \Delta E\simeq Mc^2,\quad G=\gamma_gc^2,\quad \gamma_g\simeq7.43\times10^{-28}\ {\rm m/kg}.
-\end{gathered}
-$$
-
-**历史指数衰减律。** $\hat{\mathbf n}$ 从探测器指向源，$s$ 是局部射线距离，$d\Omega$ 是立体角微元，$d^3y=s^2ds\,d\Omega$。$a_{\rm dir}$ 是单位惯性质量、单位立体角的方向推力，向量指向 $-\hat{\mathbf n}$。
+**指数衰减律已弃用。** $\hat{\mathbf n}$ 从探测器指向源，$s$ 是局部射线距离，$d\Omega$ 是立体角微元，$d^3y=s^2ds\,d\Omega$。$a_{\rm dir}$ 是单位惯性质量、单位立体角的方向推力，向量指向 $-\hat{\mathbf n}$。
 
 $$
 \begin{gathered}
@@ -184,127 +339,22 @@ $$
 
 脚本以 $\mu=d_{i,\pm}/\sqrt{d_{i,\pm}^2+R_i^2}$ 分割积分区间，在 $\Sigma_{m,b}=0$ 下计算精确交叉项的幅值。两盘均在正轴方向时，由 $1-e^{-x}\le\min(1,x)$ 得 $|\Delta g_z|\le G\int\min(\Sigma_{m,1},\Sigma_{m,2})(\hat{\mathbf n}\cdot\hat{\mathbf z})\,d\Omega\le g_{\rm far,lin}$。日食类比用 $d\mathbf g_\odot=G\Sigma_{m,\odot}\hat{\mathbf n}\,d\Omega$、$d\mathbf g_{\rm cross}\simeq-\kappa_m\Sigma_{m,\rm Moon}d\mathbf g_\odot$。在原实验响应和潮汐处理可移用的条件下，$\kappa_m\lesssim2.6\times10^{-16}\ \mathrm{m^2/kg}$、$\kappa_E\lesssim2.9\times10^{-33}\ \mathrm{m^2/J}$、$|\Delta g_z|\lesssim1.23\times10^{-22}\ \mathrm{m/s^2}$。[弱场、日食与双盘记录](../weak-field-superposition.md) · [脚本](../dual_disk.py) · [信号曲线](../dual-disk-constraints.svg)
 
-## 距离、声学尺度与拟合
+### v2.3 标量–高斯–博内
 
-**距离与回望时间。** 视线共动距离 $D_C=(c/H_0)I$，其中 $I(z)=\int_0^z dz'/E(z')$。平直时 $D_M=D_C$；$\Omega_{k,0}>0$ 时 $S_k=\sinh$，$\Omega_{k,0}<0$ 时 $S_k=\sin$。
+**已搁置。** 自然单位下 $m_{\rm eff}^2=m_\chi^2+\xi\mathcal R-\alpha_{\rm GB}\mathcal G$。$\xi$ 是 Ricci 耦合，$\alpha_{\rm GB}$ 是 GB 耦合，$\mathcal G$ 是 GB 不变量。近 de Sitter 取 $\mathcal R\simeq12H^2$、$\mathcal G\simeq24H^4$；平直辐射主导有 $\mathcal G=-24H^4$。忽略宇宙学背景的 Schwarzschild 无质量极限给出线性起点 $\sqrt{\alpha_{\rm GB,crit}}\simeq0.852\,GM/c^2$。[参数限制与适用前提](../README.md)
 
-$$
-\begin{gathered}
-D_H(z)=c/H(z),\quad
-D_M(z)=\frac{c}{H_0}\frac{S_k(\sqrt{|\Omega_{k,0}|}\,I)}{\sqrt{|\Omega_{k,0}|}}\quad(\Omega_{k,0}\ne0),\\
-D_A=D_M/(1+z),\quad D_L=(1+z)D_M,\quad D_V=(zD_M^2D_H)^{1/3},\quad
-\mu_{\rm SN}=5\log_{10}(D_L/{\rm Mpc})+25,\quad
-t_{\rm LB}(z)=\int_0^z\frac{dz'}{(1+z')H(z')} .
-\end{gathered}
-$$
+### v3.0 环境屏蔽
 
-哈勃半径用 $R_H=c/H$，数值等于径向 BAO 用的哈勃距离 $D_H$。Pantheon+ 非标定超新星用 $D_L=(1+z_{\rm HEL})D_M(z_{\rm HD})$，造父星标定条目改用标定距离。BAO 使用 $D_M/r_d$、$D_H/r_d$、$D_V/r_d$。两个红移间的体积增长率之比为
+**已搁置此标准屏蔽与近期百分比级变引力的组合。** Jordan 表象用 $F_{\rm J}=1-s_{\rm J}a^{n_{\rm J}}$，$s_{\rm J}$ 和 $n_{\rm J}$ 分别是振幅和形状指数。$\mathcal A=F_{\rm J}^{-1/2}$ 为共形因子，$G/F_{\rm J}$ 为背景有效引力耦合。在归档的环境屏蔽条件下，$|\Delta\ln\mathcal A|\lesssim10^{-6}$ 对应 $|\Delta G/G|\lesssim2\times10^{-6}$ 的典型量级。[拟合与适用条件](../README.md)
 
-$$
-\frac{\dot V(z_{\rm late})}{\dot V(z_{\rm early})}=
-\frac{(D_H/r_d)(z_{\rm early})}{(D_H/r_d)(z_{\rm late})}
-\left(\frac{1+z_{\rm early}}{1+z_{\rm late}}\right)^3 .
-$$
-
-**标准早期声学刻度。** $c_s$ 为光子—重子流体声速。$r_s(z)$ 为声视界，$r_d$ 取拖曳红移 $z_d$，CMB 角尺度取复合红移 $z_{\rm rec}$。
-
-$$
-\begin{gathered}
-r_s(z)=\int_z^\infty\frac{c_s(z')}{H(z')}\,dz',\quad r_d=r_s(z_d),\qquad
-h=\frac{H_0}{100\ {\rm km\,s^{-1}\,Mpc^{-1}}},\quad \omega_i=\Omega_{i,0}h^2,\\
-R_{\rm CMB}=\sqrt{\Omega_{m,0}}\,H_0D_M(z_{\rm rec})/c,\quad
-\ell_A=\pi D_M(z_{\rm rec})/r_s(z_{\rm rec}),\quad \omega_b=\Omega_{b,0}h^2 .
-\end{gathered}
-$$
-
-**似然与对比。** 残差向量 $\Delta\mathbf d$、协方差 $\mathbf C$ 给出 $\chi^2=\Delta\mathbf d^{\mathsf T}\mathbf C^{-1}\Delta\mathbf d$。令 $\mathbf C=\mathbf L\mathbf L^{\mathsf T}$，对超新星共同零点用 $\mathbf u=\mathbf L^{-1}\Delta\mathbf d$、$\mathbf v=\mathbf L^{-1}\mathbf 1$ 后，剖面 $\chi^2=\mathbf u^{\mathsf T}\mathbf u-(\mathbf u^{\mathsf T}\mathbf v)^2/(\mathbf v^{\mathsf T}\mathbf v)$。忽略数据集间交叉协方差时总 $\chi^2$ 为分项和，$\Delta\chi^2=\chi^2_{\rm model}-\chi^2_{\rm ref}$。超新星与 BAO 的共用参数代价为 $\chi^2_{\rm joint,min}-\chi^2_{\rm SN,min}-\chi^2_{\rm BAO,min}$。独立高斯近似下，两项哈勃率估计之差以 $|H_{0,1}-H_{0,2}|/\sqrt{\sigma_{H_0,1}^2+\sigma_{H_0,2}^2}$ 换算为合并标准差。
-
-[Hogg 距离定义](https://arxiv.org/abs/astro-ph/9905116) · [Planck 距离先验](https://arxiv.org/abs/1808.05724) · [本仓库的拟合口径](2026-12-05-relaxation.md) · [哈勃常数比较](2026-12-06-nine-questions.md)
-
-仓库所记 DES 有界储能最佳点的 $r_d=147.075\ \mathrm{Mpc}$、$H_0=67.57\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ 来自同一套拟合，沿用标准早期冷暗物质及恒定 $G$。若用项目的方向推力重算早期响应，需要给出当时的 $\gamma_g$、独立定标和自由态与束缚态的能量账，再重算 $H(z)$、声学尺度和 $H_0$。
-
-## 线性结构增长
-
-恒定 $G$、无压单流体、亚视界且储能平滑时，$D$ 为线性增长因子，撇号是 $d/dx$。$\sigma_8$ 是半径 $8h^{-1}\mathrm{Mpc}$ 的球形平滑尺度上线性物质涨落的均方根。
-
-$$
-D''+(2+d\ln H/dx)D'=\tfrac32\Omega_m(a)D,\quad f=D'/D,\quad
-\sigma_8(a)=\sigma_{8,\rm ini}\frac{D(a)}{D(a_{\rm ini})},\quad
-f\sigma_8=f(a)\sigma_8(a),\quad S_8=\sigma_{8,0}\sqrt{\Omega_{m,0}/0.3}.
-$$
-
-记录中的相对增长比较以相同 $D=D'=a$ 和同一初始振幅起步。[常数弛豫增长](2026-12-05-relaxation.md) · [有界曲线增长](2026-12-06-bounded-k.md#平滑储能近似下的增长)
-
-## 球对称黑洞临界面与边界张力
-
-**球面与光束。** $R$ 是面积半径，$M_{\rm MS}$ 是球内总 Misner–Sharp 质量，$\tau$ 为球壳固有时间，$\ell$ 为径向固有距离。
-
-$$
-\mathcal C=\frac{2GM_{\rm MS}}{c^2R},\qquad v_R=\frac{dR}{d\tau},\qquad
-B_R=\frac{\partial R}{\partial\ell},\qquad B_R^2=1+v_R^2/c^2-\mathcal C .
-$$
-
-在 $B_R>0$ 的区域，未来向外及向内的两束光的面积变化符号分别由 $v_R+cB_R$、$v_R-cB_R$ 决定。$\mathcal C=1$ 时 $cB_R=|v_R|$，其中 $v_R<0$ 对应外向临界而内向仍收缩。恒定 $G$ 时 $d\ln\mathcal C/d\tau=d\ln M_{\rm MS}/d\tau-d\ln R/d\tau$。沿球对称边缘面有 $R_{\rm h}=2GM_{\rm MS,h}/c^2$。[球壳检验及其范围](2026-12-05-relaxation.md)
-
-**Schwarzschild 尺度换算。** 取 $R=2GM/c^2$、辅助几何体积 $V_{\rm geom}=4\pi R^3/3$。
-
-$$
-\frac{d(Mc^2)}{dR}=\frac{c^4}{2G},\quad
-\varepsilon_{\rm BH,inc}=\frac{d(Mc^2)}{dV_{\rm geom}}=\frac{c^4}{8\pi GR^2},\quad
-\frac{Mc^2}{V_{\rm geom}}=3\varepsilon_{\rm BH,inc},\quad
-\varepsilon_{\rm BH,inc}(R_H)=\varepsilon_{\rm crit}/3 .
-$$
-
-因此 $\varepsilon_\Lambda/\varepsilon_{\rm BH,inc}(R_H)=3\Omega_\Lambda(a)$。也可代入年龄尺度 $R=ct_0$ 或由目标微商反解 $R=c^2/\sqrt{8\pi G\varepsilon_{\rm BH,inc}}$。若另取 $R\propto a$，则尺度量按 $a^{-2}$ 演化，解释为单独守恒流体时对应 $w_X=-1/3$。此计算给出临界能量的体积微商。[尺度比较和前提](2026-12-04-handoff.md)
-
-**球形薄界面猜想。** $A_{\rm surf}=4\pi R^2$、$dW=\sigma_{\rm surf}\,dA_{\rm surf}$，故 $dW/dV_{\rm geom}=2\sigma_{\rm surf}/R$。准静态压平衡满足 $(p_{\rm in}-p_{\rm out})R_{\rm crit}=2\sigma_{\rm surf}$。$\sigma_{\rm surf}$ 是界面张力，$\sigma_{\rm crit}$ 是构想中成洞前的临界压缩载荷。[薄界面和定标条件](2026-12-04-space-field.md)
-
-## 标量强场与环境屏蔽
-
-**v2.2 有质量 DEF。** 自然单位 $c=\hbar=1$，度规号差为 $(-,+,+,+)$。$g_{\mu\nu}$ 是爱因斯坦表象度规，$\tilde g_{\mu\nu}$ 是物理度规，$g$ 是前者的行列式。$\mathcal R$ 为 Ricci 标量，$G_*$ 为裸引力耦合，$\psi$ 泛指物质场。
-
-$$
-\begin{aligned}
-S={}&\frac{1}{16\pi G_*}\int d^4x\,\sqrt{-g}
-\left[\mathcal R-2\Lambda-2g^{\mu\nu}\partial_\mu\chi\,\partial_\nu\chi-2m_\chi^2\chi^2\right]+S_{\rm matter}[\psi,\tilde g_{\mu\nu}],\\
-\tilde g_{\mu\nu}={}&\mathcal A^2(\chi)g_{\mu\nu},\quad
-\mathcal A(\chi)=e^{\beta_s\chi^2/2},\quad \chi_\infty=0,\quad
-\Box_g\chi=(m_\chi^2-4\pi G_*\beta_s T_*)\chi,\\
-T_*={}&\mathcal A^4(-\tilde\varepsilon+3\tilde p),\quad
-\tilde R=\mathcal A(\chi_s)R_E,\quad
-\bar\lambda_\chi=\hbar/(m_\chi c),\quad \nu_{\rm th}=m_\chi c^2/(2\pi\hbar).
-\end{aligned}
-$$
-
-$\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\beta_s$ 为物质耦合，$T_*$ 为爱因斯坦表象物质应力张量迹。$\tilde\varepsilon,\tilde p$ 为物理表象能量密度、压强，$R_E,\tilde R$ 为两表象的恒星半径。均匀零场分支上 $\mathcal A(0)=1$、$\mathcal A'(0)=0$，弱场一阶 $\Phi=\Psi$ 且张量波速 $c_T=c$；最后两项为恢复单位后的约化康普顿长度和传播频率阈值。[强场算例及观测约束](../README.md)
-
-**v2.3 标量–高斯–博内。** 自然单位下 $m_{\rm eff}^2=m_\chi^2+\xi\mathcal R-\alpha_{\rm GB}\mathcal G$。$\xi$ 是 Ricci 耦合，$\alpha_{\rm GB}$ 是 GB 耦合，$\mathcal G$ 是 GB 不变量。近 de Sitter 取 $\mathcal R\simeq12H^2$、$\mathcal G\simeq24H^4$；平直辐射主导有 $\mathcal G=-24H^4$。忽略宇宙学背景的 Schwarzschild 无质量极限给出线性起点 $\sqrt{\alpha_{\rm GB,crit}}\simeq0.852\,GM/c^2$。[参数限制与适用前提](../README.md)
-
-**v3.0 环境屏蔽。** Jordan 表象用 $F_{\rm J}=1-s_{\rm J}a^{n_{\rm J}}$，$s_{\rm J}$ 和 $n_{\rm J}$ 分别是振幅和形状指数。$\mathcal A=F_{\rm J}^{-1/2}$ 为共形因子，$G/F_{\rm J}$ 为背景有效引力耦合。在归档的环境屏蔽条件下，$|\Delta\ln\mathcal A|\lesssim10^{-6}$ 对应 $|\Delta G/G|\lesssim2\times10^{-6}$ 的典型量级。[拟合与适用条件](../README.md)
-
-## 符号、单位与原稿对照
-
-公认物理量采用宇宙学、引力与观测常用写法。项目自定义量统一按下表及所在公式的定义使用。旧记号仅保留在本表的查档栏。外部数据字段继续沿用发布名称。
+### 附录专用符号
 
 | 统一符号 | 定义与单位 | 旧稿查档 |
 |---|---|---|
-| $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃常数、无量纲哈勃率、减速参数。$H$ 的量纲为 s⁻¹，常以 km/s/Mpc 报告 | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$ |
-| $G,c,\Lambda$ | 牛顿引力常数（m³/kg/s²）、光速（m/s）、宇宙学常数（m⁻²） | $\Lambda_0$ 原指常数 $\Lambda$；讨论变 $G$ 时 $G_0$ 专指今天 |
-| $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度（J/m³）、质量密度或质量当量密度（kg/m³）、压强（Pa）、状态方程参数 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
-| $\varepsilon_X,U,U_{\max},V,M_X$ | 储能密度（J/m³）、实际储能和容量（J）、同一共动区域的物理体积（m³）、储能质量当量（kg） | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$ |
-| $\varepsilon_{\rm vac},\varepsilon_\Lambda$ | 局部推力假设的背景真空能密度、GR 常数项的等效能量密度（J/m³） | $u_0$；两者相等需要额外引力化条件 |
-| $\Omega_i(a),\Omega_{i,0},\omega_i,h$ | 历元密度占比、当前占比、物理密度参数、无量纲哈勃常数 | $\Omega_m,\Omega_{m0},\Omega_{X0},\Omega_k$ 在拟合表常写作今值 |
-| $\mathcal A_{\rm bg},\mathcal A_{\rm loc},\mathcal A_\Lambda,\mathcal A_{\rm push}$ | 平均净相对加速度、局部相对加速度、宇宙学常数贡献、历史动态推力贡献（均为 s⁻²） | $A,A_{\rm net},k_0,k$ |
-| $K,\eta_X,\alpha_X,a_K,z_K,n_K$ | 有界剩余强度、储能和密度的对数体积斜率、半强度尺度及红移、有界演化指数 | $K,r,\alpha,a_*,z_*,n$；固定体积注能试验曾用 $K$ 表示有量纲响应比值 |
+| $\mathcal A_{\rm push},F_{\rm push},a_{\rm on},z_{\rm on},n_{\rm on}$ | 历史动态推力贡献和积分项（s⁻²）、方案 A 的半幅尺度及红移、开启指数 | $k,F,a_*,z_*,n$ |
 | $n_{\dot V},n_{\rm resp},g_{\rm pk},b_{\rm pk},z_{\rm pk}$ | 背景幂指数、固定驱动下的响应指数、自由峰位的偏移和斜率、自由峰位 | 幂律原用 $n,m$，自由峰位原用 $g,b$ |
 | $\Gamma,\Gamma_0,\Gamma_{\rm eff},\gamma_{\rm rel},f_{\rm load},\Theta$ | 常数弛豫率、载荷率尺度、有效率（s⁻¹）、无量纲率、储能载荷比例、膨胀标量（s⁻¹） | 载荷 $F$ 改为 $f_{\rm load}$。今天有效率为 $\Gamma_0 f_{\rm load}(0)$ |
-| $\sigma_{\rm drive},\sigma_{\rm surf},\sigma_{\rm crit}$ | 体积驱动系数（J/m³）、界面张力（J/m²）、临界压缩载荷（Pa） | 张力曾用 $\gamma$，与引力响应各有独立定义 |
-| $\mathbf g,\gamma_g,a_{\rm dir},a_{\rm dir,0},b_{\rm vac}$ | 局部引力加速度（m/s²）、引力响应（m/kg）、方向推力和其背景值（单位质量、单位立体角）、背景推力与能量密度的比例（m²/kg） | $\mathbf a,\gamma,A,A_0,b$ |
+| $a_{\rm dir},a_{\rm dir,0},b_{\rm vac}$ | 方向推力和其背景值（单位惯性质量、单位立体角）、背景推力与能量密度的比例（m²/kg） | $A,A_0,b$ |
 | $\Sigma_E,\Sigma_m,\Sigma_\perp,\kappa_E,\kappa_m,\Delta g_z$ | 能量柱密度（J/m²）、质量柱密度和薄盘面密度（kg/m²）、衰减系数（m²/J 及 m²/kg）、四状态轴向交叉加速度（m/s²） | $\Sigma,C,\sigma_i,\kappa,h,D_z$ |
-| $D_C,D_M,D_A,D_L,D_H,D_V,r_d,r_s,R_H$ | 视线、横向、角直径、光度、哈勃、体积平均距离、拖曳声视界、声视界、物理哈勃半径（常用 Mpc） | $D_H$ 用于 BAO，$R_H$ 用于物理哈勃半径，均为 $c/H$ |
-| $R_{\rm CMB},\ell_A,\omega_b$ | CMB 距离移位参数、声学多极尺度、重子物理密度参数 | 距离先验原写 $R$；球面计算的 $R$ 是面积半径 |
-| $D,f,\sigma_8,S_8,\delta_X$ | 线性增长因子、对数增长率、聚集振幅、按物质密度缩放的聚集振幅、指定红移间的储能密度降幅 | 降幅原也写 $D$ |
-| $R,R_{\rm h},\mathcal C,M_{\rm MS},v_R,B_R,V_{\rm geom},\varepsilon_{\rm BH,inc}$ | 面积半径及边缘面半径（m）、紧致度、球内质量（kg）、径向速度（m/s）、径向导数、几何体积（m³）、临界能量微商（J/m³） | 球壳原用 $R,R_h,C,M,v,B$；能量微商原为 $\varepsilon_{\rm 尺度}$ |
-| $\mathcal R,\mathcal G,\mathcal A,F_{\rm J},F_{\rm push}$ | Ricci 标量、GB 不变量、共形因子、Jordan 引力调制、推力积分项 | 原稿 $R,A,F$ 随分支有不同含义。$a_{\rm on},z_{\rm on},n_{\rm on}$ 用于方案 A |
-
-[PDG 天体物理常数与参数](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-astrophysical-constants.pdf) · [Planck 2018 参数论文](https://doi.org/10.1051/0004-6361/201833910)
+| $\delta_X$ | 指定红移间的储能密度降幅 | $D$ |
+| $\mathcal G,F_{\rm J}$ | GB 不变量、Jordan 引力调制 | Jordan 引力调制曾写作 $F$ |
