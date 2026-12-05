@@ -14,6 +14,8 @@
 
 [自由峰位储能拟合与减速转加速的时刻](research/2026-12-05-storage-peak.md) 记录两组数据的分项 χ²、峰位区间和宇宙时钟对照。
 
+[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md)
+
 ## 一、已证伪或搁置的路线
 
 **拟合口径。** 超新星拟合使用 Pantheon+SH0ES 的 1,657 条光变曲线记录（含 77 条造父变星标定记录）和完整统计、系统协方差。联合拟合加入 DESI DR2 的 13 个 BAO 距离测量及其协方差，声视界 $r_d$ 自由，忽略两组数据间的交叉协方差。没有加入 CMB 距离先验。定义 $\Delta\chi^2=\chi^2_{\rm 模型}-\chi^2_{\rm 同数据基线}$，正值表示拟合变差。平直常数 $\Lambda$ 的基线分别为 **1452.02**（超新星）和 **1465.32**（超新星 + BAO）。[超新星数据和官方似然](https://github.com/PantheonPlusSH0ES/DataRelease) · [DESI DR2 距离与协方差](https://github.com/CobayaSampler/bao_data/tree/master/desi_bao_dr2)
