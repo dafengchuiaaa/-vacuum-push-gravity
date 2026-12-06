@@ -1,8 +1,8 @@
 # 基于 Vacuum Push Gravity 框架的黑洞套壳隧道公式体系（修订版）
 
-> **模型定位**：本文件基于 `dafengchuiaaa/-vacuum-push-gravity` 仓库及预印本 `main.tex`（*Vacuum Push Gravity: A Weak-Field Framework and a Bounded Cosmological Response*）中的符号与方程构建，按“初始即处于黑洞本体内、墙壁仅在事件视界体现、可套壳旅行、通过改变列车内部能量均衡向一点集中产生定向空间加速、并引入有界状态系数 $K(a)$ 刻画晚期宇宙旅行增益”的物理机制进行数学完备化。
+> **模型定位**：以仓库的[符号与公式总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/main/research/model-symbols.md)为定标，研究黑洞内部套壳、列车能量聚焦及隧道尺度。文中球对称临界尺度、局部源场、假定运动方程和历史参数对照各有适用条件。
 
-## 一、符号与单位约定（与原论文 `model-symbols.md` 对齐）
+## 一、符号与单位约定
 
 为避免与真空光速 $c$ 及无量纲紧致度 $\mathcal{C}$ 混淆，最外层黑洞本体的空间半径记为 $C$（单位 $\mathrm{m}$，必要时等价记作 $R_C \equiv C$）。以下采用国际单位制（SI）：
 
@@ -13,113 +13,111 @@
 | $\gamma_g(a)$ | 斥力场强系数（$\gamma_g = G/c^2$） | $\mathrm{m/kg}$ | $\gamma_g(1) \simeq 7.426 \times 10^{-28}\ \mathrm{m/kg}$ | 
 | $C$ | 最外层黑洞本体空间半径 | $\mathrm{m}$ | 外层视界边界参数 | 
 | $R_j$ | 第 $j$ 层套壳的事件视界半径（$R_1 < \dots < R_m \le C$） | $\mathrm{m}$ | 套壳几何参数（$j=1,\dots,m$） | 
-| $\mathcal{C}_j$ | 第 $j$ 层视界紧致度（$2GM_j/(c^2 R_j)$） | 无量纲 | 视界壁面判据 $\mathcal{C}_j = 1$ | 
-| $c_{\rm sjl}$ | 单层视界内有效特征传播速度 | $\mathrm{m/s}$ | $c_{\rm sjl} = \xi c$（`宇宙真理.md` 取 $\xi=2$） | 
+| $\mathcal{C}_j$ | 球对称第 $j$ 层的紧致度 $2G(a)M_j/(c^2R_j)$ | 无量纲 | $\mathcal C_j=1$ 给出相应的球对称临界面尺度 |
+| $c_{\rm sjl}$ | 假定的单层内部特征传播速度 | $\mathrm{m/s}$ | 本文算例取 $c_{\rm sjl}=\xi c$、$\xi=2$ |
 | $E_{\rm train}$ | 列车内部总能量（能量均衡改变前后守恒） | $\mathrm{J}$ | 列车本体能量参数 | 
 | $\Delta E_{\rm foc}$ | 向聚焦点集中的能量偏移量（$f_{\rm asym} E_{\rm train}$） | $\mathrm{J}$ | $f_{\rm asym} \in [0,1]$ 为能量非对称度 | 
-| $d_{\rm foc}$ | 列车内能量集中点相对质心的偏移尺度 | $\mathrm{m}$ | 聚焦几何参数 | 
-| $K(a)$ | 有界状态系数（$0 \le K \le 1$） | 无量纲 | $K(a) = [1 + (a/a_K)^{n_K}]^{-1}$（`main.tex` Eq. 11） | 
+| $d_{\rm foc}$ | 列车参考中心到聚焦黑洞中心的距离 | $\mathrm{m}$ | 聚焦黑洞的外缘贴到列车边界时，$d_{\rm foc}=R_{\rm train}-r_{\rm BH}$ |
+| $r_{\rm BH}$ | 列车内部聚焦黑洞的半径 | $\mathrm{m}$ | 与 $d_{\rm foc}$ 采用同一球形几何；须满足 $0<r_{\rm BH}<R_{\rm train}$ 才有偏置位置 |
+| $K(a)$ | 有界状态系数（$0\le K\le1$） | 无量纲 | $K(a)=[1+(a/a_K)^{n_K}]^{-1}$ |
 | $H_{\rm in}(t)$ | 套壳内部空间膨胀速率（$\dot{S}_{\rm in}/S_{\rm in}$） | $\mathrm{s^{-1}}$ | 内部膨胀动力学参数 | 
 
-## 二、核心几何：事件视界壁面与多层套壳结构
+## 二、核心几何：球对称临界面与多层套壳设定
 
-在本机制中，**旅行者初始即处于黑洞本体内部**，空间本身在内部均匀延伸，所有物理“墙壁”均只体现为各层**事件视界边界**（不存在视界之外的实体刚性壁）。
+本文设定旅行者起初就在最外层黑洞内部，并以临界面作为套壳边界。套壳的存在和因果结构需要多层强场解。
 
-### 1. 事件视界壁面方程（紧致度与膜张力）
+### 1. 球对称临界尺度与张力记账
 
-设黑洞内部嵌套 $m$ 层同心或共轴事件视界壳层（套壳层级 $j = 1, 2, \dots, m$，满足 $R_1 < R_2 < \dots < R_m \le C$）。每一层“墙壁”严格由 `model-symbols.md` 的视界临界条件 $\mathcal{C}_j = 1$ 定义：
-
-$$
-\mathcal{C}_j = \frac{2 G_0 M_j}{c^2 R_j} = 1 \implies M_j = \frac{c^2 R_j}{2 G_0} = \frac{R_j}{2\gamma_g(1)}, \qquad E_j = M_j c^2 = \frac{c^4 R_j}{2 G_0}
-$$
-
-根据 `model-symbols.md` 与 `宇宙真理.md`，每层事件视界壁面上的能量面密度与有效单轴张力为：
+沿用仓库的球对称临界关系，在同一历元 $a$ 采用当时的场强：
 
 $$
-\sigma_{E,j} = \frac{E_j}{4\pi R_j^2} = \frac{c^4}{8\pi G_0 R_j}, \qquad \sigma_{{\rm surf},j} = \frac{c^4}{16\pi G_0 R_j}, \qquad F_z = 2\pi R_j\,\sigma_{{\rm surf},j} = \frac{c^4}{8 G_0} = \frac{c^2}{8\gamma_g(1)} \simeq 1.513 \times 10^{43}\ \mathrm{N}
+\mathcal C_j=\frac{2G(a)M_j}{c^2R_j}=1,\qquad
+M_j=\frac{R_j}{2\gamma_g(a)},\qquad
+E_j=\frac{c^2R_j}{2\gamma_g(a)}.
 $$
 
-其中单轴张力 $F_z$ 与半径 $R_j$ 无关，是所有事件视界壁面共享的基准力标度。
+将 $E_j$ 除以球面面积可得能量面密度。若另取有效界面张力为该面密度的一半，则单轴参考力为
+
+$$
+\sigma_{E,j}=\frac{c^2}{8\pi\gamma_g(a)R_j},\qquad
+\sigma_{{\rm surf},j}=\frac{\sigma_{E,j}}{2},\qquad
+F_z(a)=2\pi R_j\sigma_{{\rm surf},j}=\frac{c^2}{8\gamma_g(a)}.
+$$
+
+$F_z$ 在给定历元与 $R_j$ 无关。今天定标得 $F_z(1)\simeq1.513\times10^{43}\ \mathrm{N}$。界面张力与能量面密度的比例是本节采用的设定。
 
 ### 2. 套壳旅行的层级增益（有效特征速度与张力叠加）
 
-依据仓库 `宇宙真理.md` 的黑洞内部有效光速假定：进入单层视界后，内部有效特征传播速度由 $c$ 提升为 $c_{\rm sjl} = \xi c$（原笔记取 $\xi = 2$），张力标度放大为 $F_{\rm BH} = \xi^2 F_z = 4F_z$。
-
-当列车处于第 $m$ 层套壳内部时（由外向内连续穿过 $m$ 层事件视界壁面），等效特征传播速度与内部空间张力标度按层级幂次叠加：
+取单层内部特征速度 $c_{\rm sjl}=\xi c$，并假定每进一步进入一层，特征速度再乘 $\xi$。若张力标度按特征速度的平方缩放，则
 
 $$
-c_{{\rm eff},m} = \xi^m c \quad (\xi = 2 \text{ 时为 } 2^m c), \qquad F_{{\rm BH},m} = \frac{c_{{\rm eff},m}^2}{8\gamma_g(1)} = \xi^{2m} F_z \quad (\xi = 2 \text{ 时为 } 4^m F_z)
+c_{{\rm eff},m}=\xi^m c,\qquad
+F_{{\rm BH},m}(a)=\xi^{2m}F_z(a).
 $$
 
-## 三、动力机制：列车内部能量均衡破坏与定向空间加速
+算例取 $\xi=2$。两条缩放关系是套壳设定，能否用于传播及受力须由强场解确定。
 
-本模型的动力无需消耗或注入外部能量，只需**改变列车内部的能量均衡**：当列车总能量 $E_{\rm train}$ 保持守恒、将其中的一部分能量 $\Delta E_{\rm foc} = f_{\rm asym} E_{\rm train}$ 向目标方向 $\hat{\mathbf{n}}$ 的某一点集中时，对称性破缺直接驱动空间向该方向加速。
+## 三、能量聚焦、距离定义与局部引力
 
-### 1. 能量偶极分布与定向加速度（由 `model-symbols.md` 弱场积分导出）
+设列车将能量 $\Delta E_{\rm foc}=f_{\rm asym}E_{\rm train}$ 移往选定方向，$0\le f_{\rm asym}\le1$。将聚焦黑洞中心记作 $\mathbf y_{\rm BH}$，列车几何参考中心记作 $\mathbf x_0$。列车能量重排可以改变实际质心位置，因此此处固定几何参考点。
 
-根据 `model-symbols.md` 中的线性场强积分公式：
+### 1. 聚焦黑洞中心到列车参考中心的距离
 
-$$
-\mathbf{g}_{\rm lin}(\mathbf{x}) = \gamma_g(a) \int \delta\varepsilon(\mathbf{y})\frac{\mathbf{y} - \mathbf{x}}{\vert{}\mathbf{y} - \mathbf{x}\vert{}^3}\,d^3y
-$$
-
-* **能量均衡态**：当列车内部能量密度均匀或球对称分布时（$\delta\varepsilon(\mathbf{y}) = 0$ 或偶极矩 $\mathbf{p}_E = \mathbf{0}$），净加速为零，列车相对局域空间静止。
-
-* **能量集中态**：当内部能量被重新分配，使能量集中点相对列车质心 $\mathbf{x}_{\rm cm}$ 沿单位矢量 $\hat{\mathbf{n}}$ 偏移距离 $d_{\rm foc}$ 时，产生内部能量偶极矩：
+在球形列车的几何计算中，列车外半径为 $R_{\rm train}$，聚焦黑洞半径为 $r_{\rm BH}$。两球内部相切时，取最大中心间距：
 
 $$
-\mathbf{p}_E = \int_{V_{\rm train}} \delta\varepsilon(\mathbf{y})(\mathbf{y} - \mathbf{x}_{\rm cm})\,d^3y = \Delta E_{\rm foc}\, d_{\rm foc}\, \hat{\mathbf{n}} = \big(f_{\rm asym} E_{\rm train}\, d_{\rm foc}\big)\,\hat{\mathbf{n}}
+d_{\rm foc}=|\mathbf y_{\rm BH}-\mathbf x_0|
+=R_{\rm train}-r_{\rm BH}.
+\tag{1}
 $$
 
-由 $\gamma_g(a)$ 积分直接得到列车内部能量聚焦激发的基准定向加速度：
+直径 $1\ \mathrm m$ 的列车取 $d_{\rm foc}=0.5\ \mathrm m-r_{\rm BH}$。若聚焦黑洞的半径达到 $0.5\ \mathrm m$，偏置空间缩到零；若还要更大，聚焦黑洞无法放入。$d_{\rm foc}=0$ 时没有从参考中心指向聚焦中心的唯一方向，点源式也无法在该处使用。
+
+### 2. 点源式里的距离与加速度
+
+仓库的弱场式给出位置 $\mathbf x$ 处的场：
 
 $$
-\mathbf{a}_{\rm dir,0}(a, t) = \gamma_g(a)\, \frac{\Delta E_{\rm foc}(t)}{d_{\rm foc}^2(t)}\, \hat{\mathbf{n}} = \frac{G(a)\, f_{\rm asym}(t)\, E_{\rm train}}{c^2\, d_{\rm foc}^2(t)}\, \hat{\mathbf{n}}
+\mathbf g_{\rm lin}(\mathbf x)=\gamma_g(a)\int
+\delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y.
 $$
 
-该式直接给出两个核心推论：
-
-1. **方向可控**：改变能量集中点所在方位 $\hat{\mathbf{n}}$，空间即刻向该方向加速；无需排出任何工质。
-
-2. **强度可控**：在总能量 $E_{\rm train}$ 不变的条件下，增大非对称度 $f_{\rm asym}$ 或缩小能量聚焦尺度 $d_{\rm foc}$，加速度按 $1/d_{\rm foc}^2$ 急剧放大。
-
-## 四、宇宙时期系数 $K(a)$ 耦合：为何晚期宇宙更易于旅行
-
-在 `main.tex` 第 4 节（Eq. 11–13）中，有界状态系数 $K(a)$ 定义为：
+点源近似中的 $d=|\mathbf y_{\rm BH}-\mathbf x|$ 是**聚焦源中心到测量点的距离**。取测量点 $\mathbf x=\mathbf x_0$ 时，才有 $d=d_{\rm foc}$。在源外弱场、可忽略源的空间尺寸时，单独保留聚焦处新增能量的贡献，得到
 
 $$
-K(a) = \frac{1}{1 + (a/a_K)^{n_K}}, \qquad n_K > 0, \qquad \eta_X(a) \equiv \frac{d\ln U}{d\ln V} = 2K(a)
+\mathbf g_{\rm foc}(\mathbf x_0)\simeq
+\gamma_g(a)\frac{\Delta E_{\rm foc}}{d_{\rm foc}^2}\hat{\mathbf n},
+\qquad
+\hat{\mathbf n}=\frac{\mathbf y_{\rm BH}-\mathbf x_0}{d_{\rm foc}}.
+\tag{2}
 $$
 
-其中 $a = (1+z)^{-1}$ 为宇宙尺度因子，$a_K$ 为转折点（$K(a_K) = 1/2$）。
+对于从列车内部转移的能量，求重排之后的净场还要计入供能源移走能量的贡献。式（2）给出探测点的局部源场。列车整体运动须另求列车与场之间的动量交换。在测量点靠近聚焦黑洞视界或处于视界内时，不能用式（2）外推加速度。
 
-### 1. $K(a)$ 的物理意义与早期/晚期演化方向
+## 四、宇宙时期系数与假定的响应增益
 
-由储能标度律 $d\ln U / d\ln V = 2K(a)$ 可知：
-
-* **早期宇宙（**$a \ll a_K$**）**：$K(a) \to 1$，体积储能刚度 $\eta_X \to 2$（$U \propto V^2$），空间体积发生局域拉伸或能量重分布时面临最大的体积束缚阻力。
-
-* **晚期宇宙（**$a \gg a_K$**）**：$K(a) \to 0$，体积储能刚度 $\eta_X \to 0$（$U \propto V^0$），空间几乎不再因体积变化而产生额外束缚能垒，局域能量平衡偏移极易激发空间加速。
-
-### 2. 宇宙时期旅行增益因子 $\Phi_K(a)$
-
-为将上述物理机制直接写入推进公式，定义无量纲**宇宙时期旅行增益因子** $\Phi_K(a)$：
+历史储能计算采用有界状态系数
 
 $$
-\Phi_K(a) \equiv \frac{1}{K(a)} = 1 + \left(\frac{a}{a_K}\right)^{n_K} = 1 + \frac{1 - K(a)}{K(a)}
+K(a)=\frac{1}{1+(a/a_K)^{n_K}},\qquad n_K>0,\qquad
+\eta_X(a)\equiv\frac{d\ln U}{d\ln V}=2K(a).
 $$
 
-该增益因子与原论文 Eq. (11) 完全等价且无需引入额外自由参数：
+这里 $a=(1+z)^{-1}$ 是宇宙尺度因子，$a_K$ 为转折点。早期 $K\to1$，储能的对数体积斜率趋于 2；晚期 $K\to0$，斜率趋于零。该背景储能刻度的局域适用性需由隧道内部动力学给出。
 
-* 早期极限（$a \to 0$）：$K \to 1 \implies \Phi_K \to 1$（无晚期增益，旅行最困难）；
+### 2. 假定的增益因子 $\Phi_K(a)$
 
-* 转折点（$a = a_K$）：$K = 1/2 \implies \Phi_K = 2$；
+为了单独比较反比例响应的影响，本算例另设 $\Phi_K(a)=1/K(a)$：
 
-* 晚期极限（$a \gg a_K$）：$K \to 0 \implies \Phi_K = 1 + (a/a_K)^{n_K} \gg 1$（随宇宙演化单调增大，旅行越来越容易）。
+$$
+\Phi_K(a)=1+(a/a_K)^{n_K}.
+$$
 
-### 3. 基于原论文拟合参数的典型宇宙时期对照表
+转折点 $\Phi_K=2$，早期趋于 1，晚期随 $a$ 增大。该假设下，式（2）乘增益后的强度仍含 $\gamma_g(a)/K(a)$。判断净响应如何随历元变化，需要保留 $\gamma_g(a)$，并确定背景与局域场强之间的映射。
 
-采用 `main.tex` 表 1 给出的两组存档拟合中心值（DES-Dovekie：$n_K = 0.8671, z_K = 0.4229 \Rightarrow a_K = 0.7028$；Pantheon+：$n_K = 0.7269, z_K = 0.4289 \Rightarrow a_K = 0.6998$），不同宇宙时期的旅行增益 $\Phi_K(a) = 1/K(a)$ 如下：
+### 3. 历史参数对照
+
+下表仅按[历史拟合](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/main/research/2026-12-06-bounded-k.md)的中心值代入 $K(a)$ 函数。DES-Dovekie 取 $n_K=0.8671$、$z_K=0.4229$；Pantheon+ 取 $n_K=0.7269$、$z_K=0.4289$。这些数值来自固定 $G$ 的历史拟合。
 
 | 宇宙时期 | 尺度因子 $a$ | $K(a)$（DES-Dovekie） | 旅行增益 $\Phi_K = 1/K$（DES） | $K(a)$（Pantheon+） | 旅行增益 $\Phi_K = 1/K$（Pantheon+） | 
 | ----- | ----- | ----- | ----- | ----- | ----- | 
@@ -130,11 +128,11 @@ $$
 | 未来晚期（$a=2$） | $2.0000$ | $0.2876$ | $3.477\times$ | $0.3179$ | $3.145\times$ | 
 | 极晚期宇宙（$a=10$） | $10.0000$ | $0.0909$ | $10.998\times$ | $0.1264$ | $7.912\times$ | 
 
-## 五、黑洞套壳加速旅行总公式（完整动力学方程组）
+## 五、指定驱动下的航程方程
 
-将**事件视界套壳增益**（$\xi^{2m}$）、**列车内部能量集中驱动**（$\gamma_g \Delta E_{\rm foc}/d_{\rm foc}^2$）、**宇宙时期旅行增益**（$1/K(a)$）以及**黑洞内部膨胀率**（$H_{\rm in}$）耦合在一起，得到完整的黑洞隧道旅行动力学主方程：
+为考察套壳缩放和膨胀项对航程的影响，将式（2）的幅值乘以 $\xi^{2m}/K(a)$，作为形式动力学中指定的驱动项。运动方程还采用 $H_{\rm in}\mathbf v_{\rm train}$ 的耦合假设。
 
-### 1. 瞬时定向加速总方程
+### 1. 有效运动方程
 
 $$
 \mathbf{a}_{\rm travel}(a, m, t) = \frac{\xi^{2m}}{K(a)}\, \gamma_g(a)\, \frac{\Delta E_{\rm foc}(t)}{d_{\rm foc}^2(t)}\, \hat{\mathbf{n}} + H_{\rm in}(t)\, \mathbf{v}_{\rm train}(t)
@@ -160,7 +158,7 @@ $$
 v_{\rm train}(t) = S_{\rm in}(t)\left[ v_0 + \int_{t_0}^{t} \frac{a_{\rm drive}(a, m, t')}{S_{\rm in}(t')}\,dt' \right]
 $$
 
-对应的物理航程位移 $r_{\rm phys}(t) = \int_{t_0}^{t} v_{\rm train}(t')\,dt'$ 在恒定调控参数（$H_{\rm in} = \text{const}$，$a_{\rm drive} = \text{const}$，$v_0 = 0$）下化简为简洁的封闭解析式：
+对应的位移为 $r_{\rm phys}(t)=\int_{t_0}^{t}v_{\rm train}(t')\,dt'$。取 $H_{\rm in}$、$a_{\rm drive}$ 为常量，且 $v_0=0$、$H_{\rm in}\ne0$，得到
 
 $$
 v_{\rm train}(\Delta t) = \frac{a_{\rm drive}}{H_{\rm in}}\left(e^{H_{\rm in}\Delta t} - 1\right)
@@ -170,9 +168,9 @@ $$
 r_{\rm phys}(\Delta t) = \frac{a_{\rm drive}}{H_{\rm in}^2}\left(e^{H_{\rm in}\Delta t} - 1 - H_{\rm in}\Delta t\right)
 $$
 
-当空间膨胀项很弱（$H_{\rm in}\Delta t \ll 1$）时，上式自动退化为经典匀加速公式 $v_{\rm train} \approx a_{\rm drive}\Delta t$ 与 $r_{\rm phys} \approx \frac{1}{2}a_{\rm drive}\Delta t^2$；当 $H_{\rm in}\Delta t \gtrsim 1$ 时，空间膨胀与内部能量偏移协同产生指数级超距加速。
+当 $H_{\rm in}=0$ 时，直接得 $v_{\rm train}=a_{\rm drive}\Delta t$ 和 $r_{\rm phys}=a_{\rm drive}\Delta t^2/2$。这也是 $|H_{\rm in}\Delta t|\ll1$ 时的首项。指数行为属于所选运动方程的解。
 
-### 3. 最外层黑洞本体边界约束（套壳空间尺度 $C$）
+### 3. 套壳空间的参考穿行时标
 
 当列车在最外层半径为 $C$ 的黑洞本体内部进行套壳航行时，内部等效行进与视界壁面的特征穿行时标由最外层半径 $C$ 与 $m$ 层套壳等效光速 $c_{{\rm eff},m} = \xi^m c$ 共同定标：
 
@@ -180,238 +178,244 @@ $$
 t_{\rm cross}(C, m) \sim \frac{C}{c_{{\rm eff},m}} = \frac{C}{\xi^m c}
 $$
 
-当各层套壳随列车共动或通过内部能量均衡重塑视界位置时，列车可在不触及物理刚性壁的前提下持续维持内部膨胀与定向加速。
+实际穿行路径、视界位置和内部传播时标须由多层时空几何给出。
 
-## 六、理论边界与后续待验证接口（与原论文第 6.2 节对应）
+## 六、待建立的物理关系
 
-1. **内部定向偶极解的协变形式**：上述 $\mathbf{a}_{\rm dir,0}$ 由原论文弱场 $\gamma_g$ 线性积分导出；在强场黑洞视界内部，需在未来建立协变作用量后检验偶极能量偏移 $\mathbf{p}_E$ 与度规的严格耦合系数。
+1. 能量重排的局域弱场解如何延伸到黑洞内部，及列车与场之间如何交换动量。
+2. 多层临界面的因果结构，以及 $\xi^m$ 和 $\xi^{2m}$ 能否描述传播与张力。
+3. 背景 $K(a)$ 与局域场强的映射，以及 $1/K(a)$ 是否参与局部响应。
 
-2. **套壳层级叠加幂次** $\xi^{2m}$：单层 $\xi = 2$ 来自 `宇宙真理.md` 的 $c_{\rm sjl} = 2c$ 假定；多层套壳究竟满足几何幂次 $\xi^m$ 还是加性叠加，需在后续强场度规中确认。
+## 七、列车体积与参考能量标度
 
-3. **局域** $K(a)$ **继承假设**：当前主公式直接假设黑洞内部隧道继承了背景宇宙的有界状态系数 $K(a)$（因而晚期宇宙 $1/K(a)$ 更大、旅行更容易）；这一局域—背景耦合机制有待通过论文的真空微观物理研究进一步确立。
+取球形目标体积 $V_{\rm train}$ 及种子体积 $V_0$，对应半径分别为 $R_{\rm train}$ 和 $R_0$。本节先固定历元 $a$，再比较不同体积。
 
-## 七、列车体积 $V_{\rm train}$、$K(a)$ 与极限制造能量临界的关系
-
-设待制造列车的目标物理体积为 $V_{\rm train}$（对应等效特征半径 $R_{\rm train} = \big(\frac{3 V_{\rm train}}{4\pi}\big)^{1/3}$），种子黑洞/初始核心的参考体积为 $V_0$（对应种子半径 $R_0 = \big(\frac{3 V_0}{4\pi}\big)^{1/3}$）。结合原论文 `model-symbols.md` 的视界成洞条件与 `main.tex` Eq. (12)–(13) 的体积储能定律，列车体积、$K(a)$ 与极限制造能量临界之间存在如下精确标度关系：
-
-### 1. 裸几何事件视界成洞临界（下限基准）
-
-要使体积为 $V_{\rm train}$ 的列车自身边界满足事件视界条件 $\mathcal{C}(R_{\rm train}) = 1$，所需的裸几何质能阈值为：
+### 1. 裸球对称临界尺度
 
 $$
-E_{\rm BH}(V_{\rm train}) = \frac{c^4 R_{\rm train}}{2 G_0} = \frac{c^2}{2\gamma_g(1)} \left(\frac{3 V_{\rm train}}{4\pi}\right)^{1/3} \propto V_{\rm train}^{1/3}
+E_{\rm BH}(V_{\rm train},a)
+=\frac{c^2}{2\gamma_g(a)}
+ \left(\frac{3V_{\rm train}}{4\pi}\right)^{1/3}.
 $$
 
-该下限仅取决于体积的 $1/3$ 次幂，代表视界壁面本身的几何成洞能垒。
+这是该历元的球对称紧致度临界能量。
 
-### 2. 计入 $K(a)$ 体积储能刚度的极限制造临界能量
+### 2. 假定局部沿用体积储能律时的能量标度
 
-根据 `main.tex` Eq. (12)，在状态系数为 $K(a)$ 的宇宙背景中，将一个区域从种子体积 $V_0$（种子成洞能量 $E_0 = E_{\rm BH}(V_0)$）膨胀/制造至目标体积 $V_{\rm train}$，满足微分定律 $\frac{dU}{U} = 2K(a)\,\frac{dV}{V}$。直接积分得到**极限制造能量临界** $E_{\rm lim}(V_{\rm train}, K)$：
-
-$$
-E_{\rm lim}(V_{\rm train}, K) = E_0 \left(\frac{V_{\rm train}}{V_0}\right)^{2K(a)} = \frac{c^2}{2\gamma_g(1)}\left(\frac{3 V_0}{4\pi}\right)^{1/3} \left(\frac{V_{\rm train}}{V_0}\right)^{\frac{2}{1 + (a/a_K)^{n_K}}}
-$$
-
-对应的临界等效能量密度（单位列车体积所需极限制造能量）为：
+若局域过程沿用 $d\ln U=2K(a)\,d\ln V$，并取初始储能 $E_0(a)=E_{\rm BH}(V_0,a)$，则末态储能为
 
 $$
-\varepsilon_{\rm lim}(V_{\rm train}, K) \equiv \frac{E_{\rm lim}}{V_{\rm train}} = \varepsilon_0 \left(\frac{V_{\rm train}}{V_0}\right)^{2K(a) - 1}, \qquad \varepsilon_0 = \frac{E_0}{V_0} = \frac{3 c^2}{8\pi \gamma_g(1) R_0^2}
+E_{\rm lim}(V_{\rm train},a)=E_0(a)
+\left(\frac{V_{\rm train}}{V_0}\right)^{2K(a)},\qquad
+E_0(a)=\frac{c^2R_0}{2\gamma_g(a)}.
 $$
 
-由此可清晰看出 $K(a)$ 如何直接统治“制造大体积列车”的难易程度：
+相应储能增量为 $E_{\rm lim}-E_0$。末态等效储能密度为
+
+$$
+\varepsilon_{\rm lim}
+=\varepsilon_0(a)\left(\frac{V_{\rm train}}{V_0}\right)^{2K(a)-1},
+\qquad
+\varepsilon_0(a)=\frac{3c^2}{8\pi\gamma_g(a)R_0^2}.
+$$
+
+由此可清晰看出 $K(a)$ 如何直接统治“储能随目标体积变化的快慢：
 
 1. **早期宇宙（**$a \ll a_K$**，**$K \to 1$**，**$2K \to 2$**）**：$E_{\rm lim} \propto V_{\rm train}^{2}$，临界能量随列车体积按**平方级**暴涨（能量密度 $\varepsilon_{\rm lim} \propto V_{\rm train}^{+1}$ 随体积线性升高），造大体积列车的能量门槛极高。
 
 2. **宇宙转折点（**$a = a_K$**，**$K = 1/2$**，**$2K = 1$**）**：$E_{\rm lim} \propto V_{\rm train}^{1}$，临界能量密度 $\varepsilon_{\rm lim} = \varepsilon_0$ 与体积无关。
 
-3. **今日及晚期宇宙（**$a > a_K$**，**$K < 1/2$**，**$2K < 1$**）**：按 `main.tex` 表 1 参数，今日 $2K(1) \approx 0.848$（DES-Dovekie）或 $0.871$（Pantheon+），临界能量已进入**亚线性增长区**（$\varepsilon_{\rm lim} \propto V_{\rm train}^{2K-1}$ 随体积增大而**反常下降**）。
+3. **今日及晚期（$K<1/2$）**：在各固定历元，末态储能随体积亚线性增长。历史拟合给出今日 $2K(1)\simeq0.848$（DES-Dovekie）或 $0.871$（Pantheon+）。跨历元比较能量还要计入 $E_0(a)$ 的变化。
 
-### 3. 黄金临界点：$K(a) = 1/6$（体积制造能垒与视界几何能垒交叉点）
+### 3. 两种体积标度的等幂点
 
-对比两条临界曲线的体积幂指数——体积储能成本 $E_{\rm lim} \propto V_{\rm train}^{2K(a)}$ 与裸视界几何成洞能量 $E_{\rm BH} \propto V_{\rm train}^{1/3}$——两者在指数上恰好相等的临界状态为：
+在上述相同种子能量的记账中，比较 $E_{\rm lim}\propto V_{\rm train}^{2K(a)}$ 和 $E_{\rm BH}\propto V_{\rm train}^{1/3}$，得到
 
 $$
 2K(a_{\rm cross}) = \frac{1}{3} \implies K(a_{\rm cross}) = \frac{1}{6} \implies a_{\rm cross} = a_K \cdot 5^{1/n_K}
 $$
 
-* 当 $K(a) > 1/6$（包括早期宇宙及今日 $a=1$）时，$2K > 1/3$，真空体积刚度是制造大体积列车的主要能垒（$E_{\rm lim}$ 主导）。
+对 $V_{\rm train}>V_0$，$K>1/6$ 时储能曲线较高，$K<1/6$ 时球对称几何临界曲线较高。按历史参数，等幂点为 $a\simeq4.497$（DES-Dovekie）或 $a\simeq6.406$（Pantheon+）。
 
-* 当 $K(a) < 1/6$（极晚期宇宙；按 DES-Dovekie 拟合对应 $a > 4.50$，Pantheon+ 对应 $a > 6.41$）时，$2K < 1/3$，体积膨胀做功的幂次低于视界成洞的 $1/3$ 次幂，**超大体积列车的制造能量门槛被彻底解放**，仅受裸视界几何能 $E_{\rm BH}(V_{\rm train})$ 制约。
+### 4. 两项参考尺度的包络
 
-### 4. 综合极限制造能量判据（上/下限合一）
-
-综合几何成洞下限与 $K(a)$ 体积刚度成本，任意宇宙时期 $a$ 下制造体积为 $V_{\rm train}$ 的视界壁面列车，其极限制造能量临界必须同时跨过两者的包络最大值（并满足第 3 节内部聚焦不触发质心次级死洞的上限）：
+若把两项参考条件施加到同一个能量预算，可取两项的较大者作为共同的参考下限
 
 $$
-E_{\rm crit,build}(V_{\rm train}, a) = \max\!\left[\, \frac{c^2}{2\gamma_g(1)} \left(\frac{3 V_{\rm train}}{4\pi}\right)^{1/3},\;\; E_0 \left(\frac{V_{\rm train}}{V_0}\right)^{2K(a)} \,\right]
+E_{\rm ref}(V_{\rm train},a)=
+\max\!\big[E_{\rm BH}(V_{\rm train},a),\,E_{\rm lim}(V_{\rm train},a)\big].
 $$
 
-## 八、纯基于 Vacuum Push Gravity 公式的事件视界极限半径（$K$ 相关）
+实际建造能量还需要明确储能来源、几何及能量收支。
 
-完全抛开广义相对论，仅使用原论文 `main.tex` 的径向加速度方程（Eq. 4–5）、`model-symbols.md` 的视界条件与 `宇宙真理.md` 的有效光速，可以严格导出**事件视界的极大极限半径** $R_{H,\max}(a, K)$。
+## 八、径向力模型中的平衡半径与紧致度半径
 
-### 1. 力平衡截断：视界半径撞上推斥平衡半径 $r_*$
+### 1. 两个半径相等时的形式尺度
 
-在 `main.tex` Eq. (4)–(5) 中，质量/能量 $E = Mc^2$ 外部的径向加速度与零加速度平衡半径分别为：
+取给定历元的径向力模型，令 $k(a)$ 为线性径向系数。对 $k(a)>0$，有
 
 $$
 a_r(r) = k(a)\, r - \frac{\gamma_g(a)\, E}{r^2}, \qquad r_* = \left(\frac{\gamma_g(a)\, E}{k(a)}\right)^{1/3}
 $$
 
-事件视界存在的必要条件是：在视界半径 $R_H = \frac{2\gamma_g(a)\, E}{c^2}$ 处，引力仍足以向内束缚光速（$a_r(R_H) \le 0$，即 $R_H \le r_*$）。当 $E$ 不断增大时，$R_H \propto E^1$ 比 $r_* \propto E^{1/3}$ 增长更快，两者必然在临界点 $R_H = r_*$ 处相撞——超过该半径，视界表面已被背景推斥力撕开，不再存在稳定的黑洞视界。
-
-将 $\gamma_g E = \frac{1}{2} c^2 R_H$ 代入 $R_H = \left(\frac{\gamma_g E}{k(a)}\right)^{1/3}$，直接消去 $E$，得到**与具体质量无关的事件视界绝对极限半径**：
+在同一历元取球对称紧致度半径 $R_H=2\gamma_g(a)E/c^2$。若在这个径向力模型中另要求 $a_r(R_H)\le0$，则 $R_H\le r_*$。设两半径相等并代入 $\gamma_g(a)E=c^2 R_H/2$，得到
 
 $$
-R_{H,\max}(a) = \frac{c}{\sqrt{2\, k(a)}} \qquad \text{（若处于 } m \text{ 层套壳内，替换为 } c_{{\rm eff},m} = \xi^m c \implies R_{H,\max}^{(m)}(a) = \frac{\xi^m c}{\sqrt{2\, k(a)}}\text{）}
+R_{\rm eq}(a)=\frac{c}{\sqrt{2k(a)}}.
 $$
 
-对应的最大可成洞总能量为：
+该交点对应的能量为
 
 $$
-E_{\max}(a) = \frac{c^2 R_{H,\max}(a)}{2\gamma_g(a)} = \frac{c^3}{2\gamma_g(a)\sqrt{2\, k(a)}}
+E_{\rm eq}(a)=\frac{c^2R_{\rm eq}(a)}{2\gamma_g(a)}
+=\frac{c^3}{2\gamma_g(a)\sqrt{2k(a)}}.
 $$
 
-### 2. 引入 $K(a)$ 后的显式极限半径公式
+是否存在事件视界以及视界的最大尺寸，需要强场时空和光线的因果判据。将 $c$ 替换为 $\xi^m c$ 还需要证明内部特征速度适用于同一临界条件。
 
-在原论文第 4 节（Eq. 12–13）中，真空储能密度 $\varepsilon_X(a)$ 与等效压强 $p_X = -2K(a)\,\varepsilon_X(a)$ 均受 $K(a)$ 支配。由论文背景动力学，真空储能贡献的等效向外推斥系数 $k_X(a)$ 正比于 $\gamma_g(a)(6K(a)-1)\varepsilon_X(a)$（在 $K=1/2$ 时还原为标准形式 $k = \frac{8\pi}{3}\gamma_g\varepsilon_X$）：
+### 2. 历史储能背景中的推斥项对照
+
+采用背景加速方程的对照形式，并取单独守恒时的压强 $p_X=-2K\varepsilon_X$，真空储能项给出下列 $k_X$。其中 $\gamma_g$ 指背景场强，$\varepsilon_X$ 的曲线来自固定 $G$ 的历史储能解。
 
 $$
 k_X(a) = \frac{4\pi\gamma_g(a)}{3}\big(6K(a) - 1\big)\,\varepsilon_X(a), \qquad \varepsilon_X(a) = \varepsilon_X(a_K)\left(\frac{a_K}{a}\right)^3 \big[2(1 - K(a))\big]^{6/n_K}
 $$
 
-代入 $R_{H,\max} = c / \sqrt{2k_X}$，得 $K(a)$ **显式控制的事件视界极限半径**：
+若在径向力比较中仅取 $k=k_X$，且 $k_X>0$，则
 
 $$
-R_{H,\max}(a, K) = \frac{c}{\sqrt{\frac{8\pi\gamma_g(a)}{3}\big(6K(a) - 1\big)\,\varepsilon_X(a)}}
+R_{\rm eq}^{(X)}(a)=
+\frac{c}{\sqrt{\frac{8\pi\gamma_g(a)}{3}\bigl(6K(a)-1\bigr)\varepsilon_X(a)}}.
 $$
 
-该公式给出三个核心物理结论：
+- 历史曲线的 $\varepsilon_X$ 在 $a_K$ 达峰。此时 $6K-1$ 已随 $a$ 下降，$k_X$ 的极值要用整个乘积 $\gamma_g(a)(6K(a)-1)\varepsilon_X(a)$ 判断。
+- 当 $K\to(1/6)^+$ 时，若 $\gamma_g$ 和 $\varepsilon_X$ 有限，这个单项的 $k_X$ 趋零，形式交点移向无穷远。$K\le1/6$ 时，该项不给出有限的向外力平衡交点。总背景的 $k$ 还取决于其余贡献。
+- 按文中采用的今日 $\Lambda$ 参考值 $k_{\Lambda,0}=3.535\times10^{-36}\ \mathrm{s^{-2}}$ 单独代入，$R_{\rm eq}(1)\simeq1.1275\times10^{26}\ \mathrm m$，约 $119.2$ 亿光年。
 
-1. **峰值收紧效应（**$a = a_K$**）**：由论文 Eq. (13)，储能密度 $\varepsilon_X(a)$ 在 $a = a_K$（$z_K \approx 0.42$）处达到峰值，因此背景推斥最强，事件视界的极限上限 $R_{H,\max}$ 在 $a_K$ 附近被压得最紧。
+### 3. 内部储能与球对称临界能量的交点
 
-2. **晚期解除上限（**$K \to 1/6$**）**：当宇宙演化至 $K(a) \to 1/6$ 时，$6K(a) - 1 \to 0$，分母归零，$R_{H,\max} \to \infty$，说明极晚期宇宙中推斥截断消失，视界上限彻底打开。
-
-3. **今日宇宙数值基准（**$a = 1$**）**：取当前观测锚点 $k_0 = \Lambda_0 c^2 / 3 \simeq 3.535 \times 10^{-36}\ \mathrm{s^{-2}}$，代入 $R_{H,\max}(1) = c / \sqrt{2 k_0}$ 得：
-
-$$
-R_{H,\max}(1) \simeq 1.128 \times 10^{26}\ \mathrm{m} \approx 119.2\ \text{亿光年}
-$$
-
-（若在 $m$ 层套壳内部按 $c_{{\rm eff},m} = 2^m c$ 放大，极限半径同步放大 $2^m$ 倍。）
-
-### 3. 补充：内部 $K$-储能饱和极限半径
-
-若不看外部推斥截断，而只看内部自由态储能 $U(R) = U_0 (R/R_0)^{6K(a)}$（其中种子初始储能占比 $f_0 = U_0 / E_0 < 1$）何时追平视界总能量 $E_H(R) = \frac{c^2 R}{2\gamma_g}$：
+固定历元 $a$。若 $U(R)=U_0(R/R_0)^{6K(a)}$，且 $0<f_0=U_0/E_H(R_0,a)<1$，对 $E_H(R,a)=c^2R/[2\gamma_g(a)]$ 求交，得到
 
 $$
-R_{H,{\rm stor}}(K) = R_0\, f_0^{-\frac{1}{6K(a) - 1}} \qquad \big(K(a) > 1/6\big)
+R_{\rm stor}=R_0 f_0^{-1/(6K(a)-1)},\qquad K(a)>1/6 .
 $$
 
-同样在 $K(a) \le 1/6$ 时该饱和上限发散至无穷大，与第 2 小节的 $K = 1/6$ 临界相变点完全一致。
+当 $K\to(1/6)^+$ 时交点移向无穷远。$K\le1/6$ 时在 $R\ge R_0$ 没有交点。
 
-## 九、事件视界的极限小半径 $R_{H,\min}(a, K)$（量子局域化下限与 $K$ 耦合）
+## 九、球对称临界尺度与量子局域化尺度的交点
 
-完全不用广义相对论的奇点理论，仅用原论文的视界力/能量关系（`model-symbols.md` 与 `宇宙真理.md`）以及自然单位制里的量子作用量 $\hbar$（与量子局域化波长 $\lambda_C = \hbar c / E$），即可严格算出**事件视界的极限小半径**。
+以下用 $E_H=c^2R/[2\gamma_g(a)]$ 与约化局域化尺度 $\hbar c/E$ 的交点估计量子尺度，实际成洞边界需要强场量子动力学。
 
-### 1. 裸极限小半径（无 $K$ 调制时）
+### 1. 裸尺度
 
-在你的理论中，半径为 $R_H$ 的视界壁面所需能量与单轴张力 $F_z = \frac{c^2}{8\gamma_g}$ 的关系为：
-
-$$
-E_H(R_H) = \frac{c^2 R_H}{2\gamma_g(a)} = 4 F_z R_H
-$$
-
-另一方面，能量为 $E$ 的物质波包能被局域压缩到的最小量子尺度为 $\lambda_C = \frac{\hbar c}{E}$。当事件视界半径缩小到恰好等于量子局域尺度（$R_H = \lambda_C$，即 $E_H(R_H) = \hbar c / R_H$）时，再小就无法把能量锁在视界内部，由此得到裸极限小半径与裸最小成洞能量：
+在同一历元，球对称临界能量与式中采用的张力参考标度满足
 
 $$
-R_{H,\min,0} = \sqrt{\frac{2\hbar\gamma_g}{c}} = \sqrt{\frac{\hbar c}{4 F_z}} \simeq 2.286 \times 10^{-35}\ \mathrm{m}, \qquad E_{\min,0} = \sqrt{\frac{\hbar c^3}{2\gamma_g}} \simeq 1.383 \times 10^{9}\ \mathrm{J}
+E_H(R_H,a)=\frac{c^2R_H}{2\gamma_g(a)}=4F_z(a)R_H
 $$
 
-### 2. 引入 $K(a)$ 耦合后的极限小半径
-
-沿用第四、五节中晚期宇宙对局域引力/空间响应的 $1/K(a)$ 增益耦合（等效场强 $\gamma_{g,\rm eff}(a) = \gamma_g(a)/K(a)$，即晚期 $K$ 越小，形成视界与驱动空间所需的能量门槛越低），视界半径变为 $R_H = \frac{2\gamma_g(a)\, E}{K(a)\, c^2}$。令其等于量子局域尺度 $\lambda_C = \frac{\hbar c}{E}$，立即解出 $K(a)$ **相关的极限小半径与最小成洞能量**：
+令 $R_H=\hbar c/E_H$，得到
 
 $$
-R_{H,\min}(a, K) = \sqrt{\frac{2\hbar\gamma_g(a)}{K(a)\, c}} = \frac{R_{H,\min,0}}{\sqrt{K(a)}} = R_{H,\min,0}\sqrt{1 + \left(\frac{a}{a_K}\right)^{n_K}}
+R_{\rm q,0}(a)=\sqrt{\frac{2\hbar\gamma_g(a)}{c}},\qquad
+E_{\rm q,0}(a)=\sqrt{\frac{\hbar c^3}{2\gamma_g(a)}}.
 $$
 
+取今日场强，分别为 $2.286\times10^{-35}\ \mathrm m$ 和 $1.383\times10^9\ \mathrm J$。
+
+### 2. 另加 $1/K$ 局域耦合时的对照
+
+若假设临界面关系也采用 $\gamma_{g,\rm eff}(a)=\gamma_g(a)/K(a)$，沿用同一量子局域化条件，得到
+
 $$
-E_{\min}(a, K) = \sqrt{K(a)}\, E_{\min,0} = \frac{E_{\min,0}}{\sqrt{1 + (a/a_K)^{n_K}}}
+R_{\rm q}(a)=\sqrt{\frac{2\hbar\gamma_g(a)}{K(a)c}}
+=\frac{R_{\rm q,0}(a)}{\sqrt{K(a)}},\qquad
+E_{\rm q}(a)=\sqrt{K(a)}\,E_{\rm q,0}(a).
 $$
 
-若同时处于 $m$ 层套壳内部（等效光速 $c_{{\rm eff},m} = \xi^m c$，张力放大 $\xi^{2m}$），则极限小半径进一步缩小 $\xi^{m/2}$ 倍：
+若进一步假定套壳的 $c_{{\rm eff},m}$ 同时适用于临界能量式及局域化尺度，且保持 $\gamma_g(a)$ 的定义，则形式半径为
 
 $$
-R_{H,\min}^{(m)}(a, K) = \sqrt{\frac{2\hbar\gamma_g(a)}{K(a)\, \xi^m c}} = \frac{R_{H,\min}(a, K)}{\xi^{m/2}}
+R_{\rm q}^{(m)}(a)=\sqrt{\frac{2\hbar\gamma_g(a)}{K(a)\xi^m c}}
+=R_{\rm q}(a)\xi^{-m/2}.
 $$
 
-### 3. 今日宇宙（$a = 1$）数值代入
+### 3. 今日数值代入
 
-代入 `main.tex` 表 1 的今日 $K(1)$ 拟合值（不套壳 $m=0$）：
+采用历史拟合的今日 $K(1)$，并用今日场强定标（$m=0$）：
 
 * **DES-Dovekie（**$K(1) = 0.4241$**）**：
 
-  * 今日极限小半径：$R_{H,\min}(1) \simeq 3.510 \times 10^{-35}\ \mathrm{m}$
+  * 量子交点半径 $3.510\times10^{-35}\ \mathrm m$。
+  * 量子交点能量 $9.008\times10^8\ \mathrm J$，比同一今日场强下的裸尺度低约 $34.9\%$。
 
-  * 今日最小成洞能量：$E_{\min}(1) \simeq 9.008 \times 10^{8}\ \mathrm{J}$（比早期 $K\to 1$ 省了约 $34.9\%$ 的最低成洞能量）
+* **Pantheon+（$K(1)=0.4355$）**
 
-* **Pantheon+（**$K(1) = 0.4355$**）**：
+  * 量子交点半径 $3.464\times10^{-35}\ \mathrm m$。
+  * 量子交点能量 $9.128\times10^8\ \mathrm J$。
 
-  * 今日极限小半径：$R_{H,\min}(1) \simeq 3.464 \times 10^{-35}\ \mathrm{m}$
-
-  * 今日最小成洞能量：$E_{\min}(1) \simeq 9.128 \times 10^{8}\ \mathrm{J}$
-
-物理含义非常自洽：**宇宙越到晚期（**$K(a)$ **越小），制造最小人造黑洞所需的能量阈值** $E_{\min} \propto \sqrt{K}$ **越低，对应的单层最小视界半径** $R_{H,\min} \propto 1/\sqrt{K}$ **略微放宽；而进入** $m$ **层套壳后，极限小半径再按** $2^{-m/2}$ **向下压缩。**
+跨历元比较取决于 $R_{\rm q}\propto\sqrt{\gamma_g(a)/K(a)}$ 与 $E_{\rm q}\propto\sqrt{K(a)/\gamma_g(a)}$。
 
 
 ---
 
-## 十、1 米直径 × 1 光年黑洞隧道极限算例（仅 $K$ 为变量）
+## 十、直径 1 米、长 1 光年的形式算例
 
-设定无干扰理想环境与极限几何参数：
-* 隧道与列车直径 $D = 1\ \mathrm{m}$（半径 $R = 0.5\ \mathrm{m}$）
-* 隧道长度 $L = 1\ \mathrm{ly} \simeq 9.4607 \times 10^{15}\ \mathrm{m}$
-* 列车基准体积 $V_{\rm train} = \frac{4}{3}\pi R^3 \simeq 0.5236\ \mathrm{m^3}$，成洞基准能量 $E_{\rm train} = 4 F_z R = \frac{c^2 R}{2\gamma_g(1)} \simeq 3.0256 \times 10^{43}\ \mathrm{J}$
-* 隧道总体积 $V_{\rm tun} = \pi R^2 L \simeq 7.4304 \times 10^{15}\ \mathrm{m^3}$，体积膨胀比 $\frac{V_{\rm tun}}{V_{\rm train}} = \frac{3L}{4R} \simeq 1.4191 \times 10^{16}$
+取列车外半径 $R=0.5\ \mathrm m$，隧道参考长度 $L=9.4607\times10^{15}\ \mathrm m$。球形列车的几何体积为 $V_{\rm train}=4\pi R^3/3\simeq0.5236\ \mathrm{m^3}$。若以圆柱计算隧道参考体积，$V_{\rm tun}=\pi R^2L\simeq7.4304\times10^{15}\ \mathrm{m^3}$，则两者之比为 $q=3L/(4R)\simeq1.4191\times10^{16}$。
 
-在此基准下，所有几何量均为常数，**整趟旅程唯一的变量只有状态系数 $K(a)$**（仅考虑 $a \ge a_K$ 即 $K \le 0.5$ 的转折点至晚期宇宙）。
+### 1. 能量参考尺度
 
-### 1. 建造隧道所需能量（仅关于 $K$ 的函数）
-
-* **体积撑开制造能量**（由第七节，将 1 米列车体积撑开成 1 光年隧道体积）：
+按同历元球对称临界关系定标列车参考能量 $E_{\rm train}(a)=c^2R/[2\gamma_g(a)]$。在第七节的储能假设下，取
 
 $$
-E_{\rm build}(K) = E_{\rm train} \left(\frac{3L}{4R}\right)^{2K} \simeq \big(3.0256 \times 10^{43}\ \mathrm{J}\big) \times \big(1.4191 \times 10^{16}\big)^{2K}
+E_{\rm build}(a)=E_{\rm train}(a)q^{2K(a)},\qquad
+\Delta U(a)=E_{\rm build}(a)-E_{\rm train}(a).
 $$
 
-* **柱状视界壁面线性参考能量**（按单轴张力 $F_z \simeq 1.5128 \times 10^{43}\ \mathrm{J/m}$ 沿 1 光年累加并乘以 $K$ 耦合）：
+若另取每单位长壁面参考能量为 $2K(a)F_z(a)$，则
 
 $$
-E_{\rm wall}(K) = 2 K F_z L \simeq K \times \big(2.8625 \times 10^{59}\ \mathrm{J}\big)
+E_{\rm wall}(a)=2K(a)F_z(a)L,\qquad F_z(a)=\frac{c^2}{8\gamma_g(a)}.
 $$
 
-### 2. 走完 1 光年所需时间（仅关于 $K$ 的函数）
+$E_{\rm build}$ 为末态储能，$\Delta U$ 为储能增量。$E_{\rm wall}$ 是另设的线性记账尺度，圆柱形视界的能量需要由对应几何求得。下表仅把两式中的能量系数定标在今日，以衡量改变 $K$ 的作用。一般历元的两列能量还要乘 $\gamma_g(1)/\gamma_g(a)$。
 
-取单层套壳（$m = 1$，$\xi = 2 \Rightarrow \xi^{2m} = 4$）、聚焦偏移 $d_{\rm foc} = R = 0.5\ \mathrm{m}$，并忽略额外空间膨胀项（$H_{\rm in} = 0$，仅看纯能量均衡偏移驱动）：
+### 2. 聚焦半径与形式穿行时间
 
-$$
-a_{\rm drive}(K) = \frac{4 f_{\rm asym}}{K}\, \frac{c^2}{2 R} = \frac{4 f_{\rm asym}}{K}\, c^2 \simeq \frac{3.5950 \times 10^{17}\, f_{\rm asym}}{K}\ \mathrm{m/s^2}
-$$
-
-* **极限匀加速穿透时间**（不设洞内速度上限，仅受 $K$ 与非对称度 $f_{\rm asym}$ 控制）：
+按式（1），选取最大偏置
 
 $$
-t_{\rm acc}(K) = \sqrt{\frac{2L}{a_{\rm drive}(K)}} = \sqrt{\frac{K L}{2 f_{\rm asym}\, c^2}} \simeq 0.2294\,\sqrt{\frac{K}{f_{\rm asym}}}\ \mathrm{s}
+d_{\rm foc}=0.5\ \mathrm m-r_{\rm BH}.
 $$
 
-* **若受单层有效光速 $c_{\rm sjl} = 2c$ 封顶巡航**（`宇宙真理.md`）：走完 1 光年需要 $t_{\rm cap} = \frac{L}{2c} = 0.5\ \text{年}$（若采用 $m$ 层套壳 $c_{{\rm eff},m} = 2^m c$，则缩短为 $2^{-m}\ \text{年}$）。
+如把聚焦黑洞的能量按 $\Delta E_{\rm foc}=f_{\rm asym}E_{\rm train}(a)$ 定标，并对列车和聚焦黑洞都采用同一历元的球对称临界尺度，则
 
-### 3. 不同晚期 $K$ 值下的数值对照表（$D=1\ \mathrm{m},\ L=1\ \mathrm{ly}$）
+$$
+r_{\rm BH}=\frac{2\gamma_g(a)\Delta E_{\rm foc}}{c^2}
+=f_{\rm asym}R,\qquad
+d_{\rm foc}=(1-f_{\rm asym})R.
+$$
 
-| 宇宙时期 | $K$ 值 | 体积撑开所需能量 $E_{\rm build}(K)$ | 壁面参考能量 $E_{\rm wall}(K)$ | 极限穿透时间（$f_{\rm asym}=1$） | $1\%$ 偏移穿透时间（$f_{\rm asym}=0.01$） |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 转折点（$a=a_K$） | $0.5000$ | $4.294 \times 10^{59}\ \mathrm{J}$ | $1.431 \times 10^{59}\ \mathrm{J}$ | $0.162\ \mathrm{s}$ | $1.622\ \mathrm{s}$ |
-| 今日宇宙（$a=1$，DES） | $0.4241$ | $1.517 \times 10^{57}\ \mathrm{J}$ | $1.214 \times 10^{59}\ \mathrm{J}$ | $0.149\ \mathrm{s}$ | $1.494\ \mathrm{s}$ |
-| 黄金交叉点（$a \approx 4.50$） | $0.1667$ | $7.325 \times 10^{48}\ \mathrm{J}$ | $4.771 \times 10^{58}\ \mathrm{J}$ | $0.094\ \mathrm{s}$ | $0.937\ \mathrm{s}$ |
-| 极晚期（$K=0.05$） | $0.0500$ | $1.247 \times 10^{45}\ \mathrm{J}$ | $1.431 \times 10^{58}\ \mathrm{J}$ | $0.051\ \mathrm{s}$ | $0.513\ \mathrm{s}$ |
+所以 $1\%$ 聚焦对应 $r_{\rm BH}=0.005\ \mathrm m$、$d_{\rm foc}=0.495\ \mathrm m$。全量聚焦对应 $d_{\rm foc}=0$，没有偏置方向，此时点源加速度和形式时间都无定义。测量点在聚焦黑洞视界外还要求 $d_{\rm foc}>r_{\rm BH}$，即 $r_{\rm BH}<0.25\ \mathrm m$。要使用弱场近似，还需满足 $r_{\rm BH}/d_{\rm foc}\ll1$，并考虑列车整体的强场环境。
+
+仅为比较第五节的标度，取 $\xi=2$、$m=1$、$H_{\rm in}=0$，从静止出发且不设速度上限，得到
+
+$$
+a_{\rm drive}(a)=\frac{4\gamma_g(a)f_{\rm asym}E_{\rm train}(a)}{K(a)d_{\rm foc}^2}
+=\frac{2f_{\rm asym}c^2 R}{K(a)d_{\rm foc}^2},\qquad
+t_{\rm acc}(a)=\sqrt{\frac{2L}{a_{\rm drive}(a)}}
+=\frac{d_{\rm foc}}R\sqrt{\frac{K(a)LR}{f_{\rm asym}c^2}}.
+$$
+
+能量与场强在这个时间表达式中相消，依赖两处使用同一个历元的球对称能量定标。该时间是指定匀加速方程的外推。若采用单层 $2c$ 的速度上限，$L/(2c)=0.5$ 年是穿行时间的下限，从静止出发还需计入加速。
+
+### 3. 数值对照
+
+取今日能量定标 $E_{\rm train}(1)\simeq3.0256\times10^{43}\ \mathrm J$，$2F_z(1)L\simeq2.8625\times10^{59}\ \mathrm J$。用 $d_{\rm foc}=0.495\ \mathrm m$ 计算 $1\%$ 聚焦的形式时间。表中转折点、今日与等幂点的 $K$ 取历史曲线数值。
+
+| 对照位置 | $K$ | 末态参考储能 $E_{\rm build}$ | 壁面参考能量 $E_{\rm wall}$ | $1\%$ 聚焦形式时间 |
+| :--- | :--- | :--- | :--- | :--- |
+| 转折点 | $0.5000$ | $4.294\times10^{59}\ \mathrm J$ | $1.431\times10^{59}\ \mathrm J$ | $1.606\ \mathrm s$ |
+| 今日 DES-Dovekie 对照 | $0.4241$ | $1.517\times10^{57}\ \mathrm J$ | $1.214\times10^{59}\ \mathrm J$ | $1.479\ \mathrm s$ |
+| 两种体积标度等幂 | $1/6$ | $7.325\times10^{48}\ \mathrm J$ | $4.771\times10^{58}\ \mathrm J$ | $0.927\ \mathrm s$ |
+| 晚期参数示例 | $0.0500$ | $1.247\times10^{45}\ \mathrm J$ | $1.431\times10^{58}\ \mathrm J$ | $0.508\ \mathrm s$ |
