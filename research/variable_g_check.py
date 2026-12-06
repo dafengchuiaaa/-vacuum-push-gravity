@@ -2,8 +2,8 @@
 
 For a flat background written as
 
-    H(z)^2 / H0^2 = [G(z) / G0] * D(z),
-    D(z) = Omega_m0 * (1+z)^3 + Omega_X0 * R_X(z),
+    H(z)^2 / H0^2 = [G(z) / G0] * S(z),
+    S(z) = Omega_m0 * (1+z)^3 + Omega_X0 * R_X(z),
 
 radial BAO ratios determine H(z)/H(z_ref) without H0 or r_d. This script
 therefore infers the required G(z)/G(z_ref) from the published DESI DR2

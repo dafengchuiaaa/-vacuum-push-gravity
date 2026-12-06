@@ -17,14 +17,14 @@ $$
 
 较早积累的储能对今天的贡献按 $e^{-\Gamma\Delta t}$ 衰减。模型没有指定释放的能量转成了何种微观状态。作为单独守恒的背景有效流体，其压强为 $p_X=-\sigma_{\rm drive}+\Gamma\varepsilon_X/(3H)$。有效压强已经包含弛豫的作用；若设定实际能量流入另一成分，须相应修改两者的守恒方程。
 
-取恒定 $G$，物质单独按 $a^{-3}$ 稀释，晚期忽略辐射。记 $E=H/H_0$、$y=\varepsilon_X/\varepsilon_{\rm crit,0}$、$s=\sigma_{\rm drive}/\varepsilon_{\rm crit,0}$ 和 $\gamma_{\rm rel}=\Gamma/(3H_0)$。求解
+取恒定 $G$，物质单独按 $a^{-3}$ 稀释，晚期忽略辐射。记 $E=H/H_0$、$y=\varepsilon_X/\varepsilon_{\rm crit,0}$、$s_{\rm drv}=\sigma_{\rm drive}/\varepsilon_{\rm crit,0}$ 和 $\gamma_{\rm rel}=\Gamma/(3H_0)$。求解
 
 $$
 E^2=\Omega_{m,0}a^{-3}+\Omega_{k,0}a^{-2}+y,\qquad
-\frac{dy}{d\ln a}=3s-3(1+\gamma_{\rm rel}/E)y .
+\frac{dy}{d\ln a}=3s_{\rm drv}-3(1+\gamma_{\rm rel}/E)y .
 $$
 
-选早期有限密度分支，从 $y=s$ 起步，要求 $E(1)=1$。在 $H\gg\Gamma$ 时，近似通解还含一项 $C_Xa^{-3}$；初值选择去掉了该项。此分支在 $\Gamma=0$ 时退回常数 Λ 背景。储能幅度仍由观测定标。以下结果适用于均匀背景，不包含早期辐射、结构扰动或局部注入实验。
+选早期有限密度分支，从 $y=s_{\rm drv}$ 起步，要求 $E(1)=1$。在 $H\gg\Gamma$ 时，近似通解还含一项 $C_Xa^{-3}$；初值选择去掉了该项。此分支在 $\Gamma=0$ 时退回常数 Λ 背景。储能幅度仍由观测定标。以下结果适用于均匀背景，不包含早期辐射、结构扰动或局部注入实验。
 
 ## 数据和基线核对
 
