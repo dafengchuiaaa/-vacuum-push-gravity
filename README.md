@@ -18,8 +18,8 @@
 | 模块 | 内容 | 直达 |
 |---|---|---|
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
-| 变 $G$ 主线 | 牛顿耦合 $G(a)$、场强 $\gamma_g(a)=G(a)/c^2$ 与局域弱场定标 | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
-| 当前储能模型 | 有界 $K(a)$、密度曲线与拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
+| 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、相对强度 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
+| 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
 | 九题复核 | 哈勃张力、$S_8$、量子引力等可算边界 | [小题狂做](research/2026-12-06-nine-questions.md) |
 | 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
@@ -35,11 +35,11 @@
 \qquad c=\hbar=1 .
 \]
 
-$G(a)$ 是**牛顿引力耦合，不是场强**；通过质能方程 $\Delta E=Mc^2$ 换算后才得到场强 $\gamma_g(a)$。自然单位下二者数值相同，但物理概念不同。“斥力场强”是机制侧命名，响应加速度仍朝向源，并非两个独立的场。今日值记为 $G_0=G(1)$、$\gamma_{g,0}=G_0/c^2$。
+$\gamma_g(a)$ 是**斥力场强**，$K(a)$ 是同一场强的无量纲表示，$G(a)=c^2\gamma_g(a)$ 是**引力强度**。按零场强为 0、参考最大场强为 1 的线性归一化，$K(a)=\gamma_g(a)/\gamma_{g,\max}$。因此 $G(a)/G_0=K(a)/K(1)$。点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
 
-理论主线保留历元牛顿耦合与由其换算的场强。已有宇宙学距离拟合采用恒定 $G=G_0$ 的对照实现，并配合观测定标的 $\Lambda$ 与冷暗物质；该对照近似不等于理论假定 $G$ 恒定。v2.2 保留为中子星强场支线。
+均匀的背景推力在各方向相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙学部分研究同一斥力场怎样进入背景膨胀。已有宇宙学距离拟合采用恒定 $G=G_0$ 的对照实现，并配合观测定标的 $\Lambda$ 与冷暗物质；该对照近似不等于理论假定 $G$ 恒定。v2.2 保留为中子星强场支线。
 
-当前储能拟合采用无量纲状态系数 $K$ 的有界模型，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
+既有储能对照采用无量纲状态系数 $K$ 的有界模型，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
 
 [有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
 

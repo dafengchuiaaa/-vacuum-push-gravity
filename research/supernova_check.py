@@ -5,7 +5,8 @@ redshift among candidates with 0.35 < zHD < 0.65 and zHDERR < 0.01. It then
 compares the bounded-K and flat-LambdaCDM luminosity-distance predictions.
 The observed MU_SH0ES zero point is SH0ES-calibrated, so the absolute distance
 modulus uses H0 = 73.04 km/s/Mpc. The Planck/BAO-fit value H0 = 67.69 is used
-only to infer the control-shape Omega_m0 from the archived H(z) values.
+only to infer the bounded-K control shape. The LambdaCDM shape uses the
+archived Pantheon+ constant-Lambda best-fit matter fraction directly.
 Only the Python standard library is required.
 """
 
@@ -29,7 +30,7 @@ N_K = 0.7269
 Z_K = 0.4289
 Z_REF = 0.4293
 H_Z_REF_K = 86.90
-H_Z_REF_LCDM = 86.04
+OMEGA_M_LCDM = 0.3025  # Pantheon+ control in 2026-12-05-relaxation.md
 
 
 def storage_ratio(z: float, n_k: float = N_K, z_k: float = Z_K) -> float:
@@ -40,13 +41,6 @@ def storage_ratio(z: float, n_k: float = N_K, z_k: float = Z_K) -> float:
         math.cosh(n_k * x_k / 2.0)
         / math.cosh(n_k * (x - x_k) / 2.0)
     ) ** (6.0 / n_k)
-
-
-def infer_omega_m(h0: float, h_z: float, z: float) -> float:
-    """Infer flat-LambdaCDM Omega_m0 from H0 and one H(z) value."""
-    e = h_z / h0
-    a = 1.0 / (1.0 + z)
-    return (e * e - 1.0) / (a ** -3 - 1.0)
 
 
 def infer_bounded_omega_m(h0: float, h_z: float, z: float) -> float:
@@ -129,7 +123,7 @@ def main() -> None:
     args = parser.parse_args()
 
     omega_k = infer_bounded_omega_m(H0_FIT, H_Z_REF_K, Z_REF)
-    omega_lcdm = infer_omega_m(H0_FIT, H_Z_REF_LCDM, Z_REF)
+    omega_lcdm = OMEGA_M_LCDM
     row = select_supernova(load_rows(args.data))
 
     z_hd = float(row["zHD"])
@@ -149,7 +143,7 @@ def main() -> None:
     print(f"Omega_m0(LCDM)={omega_lcdm:.6f} Omega_Lambda0={1.0 - omega_lcdm:.6f}")
     print(f"K_constantG_control: DC={dc_k:.3f} Mpc DL={dl_k:.3f} Mpc mu={mu_k:.5f}")
     print(f"LCDM_control: DC={dc_l:.3f} Mpc DL={dl_l:.3f} Mpc mu={mu_l:.5f}")
-    print(f"best_fit_delta_mu_K_minus_LCDM={mu_k - mu_l:+.5f} mag")
+    print(f"control_delta_mu_K_minus_LCDM={mu_k - mu_l:+.5f} mag")
     print(f"shape_only_delta_mu_K_minus_LCDM={mu_k - mu_shape:+.5f} mag")
     print(f"obs_minus_K={mu_obs - mu_k:+.5f} mag ({(mu_obs - mu_k) / mu_err:+.3f} diag-sigma)")
     print(f"obs_minus_LCDM={mu_obs - mu_l:+.5f} mag ({(mu_obs - mu_l) / mu_err:+.3f} diag-sigma)")

@@ -1,4 +1,4 @@
-"""Check the Hubble tension with the project's variable-G background formula.
+"""Reproduce the historical conditional BAO check with a fixed density shape.
 
 For a flat background written as
 
@@ -7,7 +7,8 @@ For a flat background written as
 
 radial BAO ratios determine H(z)/H(z_ref) without H0 or r_d. This script
 therefore infers the required G(z)/G(z_ref) from the published DESI DR2
-measurements and the bounded-K storage curve. It also reports the absolute
+measurements and the historical bounded-K storage fit, without imposing the
+K-to-field normalization. It also reports the absolute
 combination H0*sqrt(G(z)/G0) allowed by the published galaxy-age measurements.
 Only the Python standard library is required.
 """
@@ -130,8 +131,8 @@ def main() -> None:
             value = h_z / root_density
             sigma = sigma_h_z / root_density
             print(f"{name} {model}: {value:.3f} +/- {sigma:.3f} km/s/Mpc")
-    print("\nWith Omega_m0 about 0.31, the required G(z)/G(z_ref) is consistent with 1.")
-    print("BAO ratios do not determine absolute H0; a G(a) law or absolute energy scale is still required.")
+    print("\nThe ratios use a fixed density shape and are correlated.")
+    print("Radial BAO constrain H0*r_d once the expansion shape is fixed.")
 
 
 if __name__ == "__main__":
