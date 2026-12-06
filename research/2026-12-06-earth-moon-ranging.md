@@ -1,0 +1,46 @@
+# 地月引力与激光测距复算
+
+[第二题：暗能量与宇宙学常数](2026-12-06-nine-questions.md#第二题暗能量与宇宙学常数) · [物理公式与符号](model-symbols.md)
+
+## 今日场强、质量、半径与表面引力
+
+采用 NIST 扭秤的今日定标 $G_0=(6.67387\pm0.00038)\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$，得到 $\gamma_g(1)=G_0/c^2=7.42568\times10^{-28}\ \mathrm{m/kg}$。这一步只定标今日场强。以 JPL 星历的质量参数 $\mu_i=G_0M_i$ 换算公斤质量，在球对称近似下代入体积等效半径 $R_i$：
+
+$$
+M_i=\frac{\mu_i}{G_0},\qquad
+g_i=\frac{\gamma_g(1)M_i c^2}{R_i^2}=\frac{\mu_i}{R_i^2}.
+$$
+
+| 天体 | $\mu_i$（$\mathrm{km^3/s^2}$） | 换算质量（kg） | $R_i$（km） | 球形表面 $g_i$（$\mathrm{m/s^2}$） |
+|---|---:|---:|---:|---:|
+| 地球 | 398600.435507 | $5.97255\times10^{24}$ | 6371.0084 | 9.820224 |
+| 月球 | 4902.800118 | $7.34626\times10^{22}$ | 1737.4 | 1.62422 |
+
+用同一份 $\mu_i$ 换算质量再算 $g_i$ 时，$G_0$ 约掉。公斤质量依赖扭秤定标，表中数值是中心值。[扭秤定标](https://doi.org/10.1088/1681-7575/ae570f) · [JPL 质量参数](https://ssd.jpl.nasa.gov/astro_par.html) · [地球半径](https://ssd.jpl.nasa.gov/planets/phys_par.html) · [月球半径](https://ssd.jpl.nasa.gov/sats/phys_par/)
+
+阿波罗 17 号着陆点的月心距为 $1734.7739\ \mathrm{km}$。用此半径得到球形引力 $1.629140\ \mathrm{m/s^2}$，着陆点重力仪给出 $1.626946\pm0.000050\ \mathrm{m/s^2}$，差值约 $-219$ 毫伽。独立的阿波罗轨道跟踪分析报告该地约 $-205\pm10$ 毫伽的重力异常。[着陆点测绘](https://doi.org/10.1029/2018EA000408) · [月面重力仪数据](https://pds.nasa.gov/ds-view/pds/viewProfile.jsp?dsid=A17L-L-TG-2-TRAVERSE-GRAVITY-V1.0) · [轨道重力异常](https://www.lpi.usra.edu/meetings/lsc1974/pdf/1261.pdf#page=2)
+
+## 地月相对加速度
+
+JPL Horizons 的 DE441 输出在 2026 年 12 月 6 日 12:00 TDB 给出地月中心距 $399244.883600\ \mathrm{km}$。令 $\mathbf r$ 为地球指向月球的向量，$\mathbf s$ 为地球指向太阳的向量。保留地月点质量互引与太阳差分引力：
+
+$$
+\mathbf a_{\rm rel}
+=-(\mu_\oplus+\mu_{\rm Moon})\frac{\mathbf r}{|\mathbf r|^3}
++\mu_\odot\left[
+\frac{\mathbf s-\mathbf r}{|\mathbf s-\mathbf r|^3}
+-\frac{\mathbf s}{|\mathbf s|^3}\right].
+$$
+
+仅地月互引的加速度大小为 $0.00253144388\ \mathrm{m/s^2}$，加上太阳差分引力的矢量后为 $0.00250975139\ \mathrm{m/s^2}$。对同一星历的相对速度作五点中心差分，分别用 60 秒和 120 秒步长，得到 $0.00250975131\ \mathrm{m/s^2}$，两矢量差的模为 $1.01\times10^{-9}\ \mathrm{m/s^2}$。这是星历参数与星历轨道的同口径核对。[Horizons 接口](https://ssd-api.jpl.nasa.gov/doc/horizons.html) · [DE440/DE441 星历](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440_and_de441.pdf)
+
+## 激光往返时间的抽查
+
+解析阿帕奇点公开的 CRD 文件，共 4296 条正常点。取首末两条，两条均指向阿波罗 15 号反射器。观测量为发射后激光往返时间 $\tau$，列表中的观测距离为 $c\tau/2$。几何核算使用 DE441、台站经纬高与反射器坐标，分别计算发射端至反射点、反射点至接收端的欧氏距离并取平均。反射时刻近似为发射时刻加 $\tau/2$。[APOLLO 数据](https://doi.org/10.5281/zenodo.7818557) · [CRD 格式](https://ilrs.gsfc.nasa.gov/data_and_products/formats/crd.html) · [台站坐标](https://edc.dgfi.tum.de/en/stations/7045/site_log/) · [反射器坐标](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de430_moon_coord.pdf#page=14)
+
+| 发射时刻 UTC | $\tau$（s） | 观测距离（km） | 简化几何距离（km） | 观测减计算（m） |
+|---|---:|---:|---:|---:|
+| 2006-04-07 06:26:30 | 2.6494326499837 | 397139.963222 | 397140.295147 | −332 |
+| 2020-12-27 06:58:30 | 2.6324572301982 | 394595.411810 | 394595.616097 | −204 |
+
+两笔几何残差的来源尚未定位。这个计算没有完成月距精度所需的完整传播和站点修正，也没有重拟合长期观测。二体近似下，轨道约束的是 $\mu_{\rm EM}(t)=G_{\rm local}(t)M_{\rm EM}(t)$。若局域有效地月质量也变化，则 $\dot\mu_{\rm EM}/\mu_{\rm EM}=\dot G_{\rm local}/G_{\rm local}+\dot M_{\rm EM}/M_{\rm EM}$。在确定局域场强与宇宙背景的关系、质量演化及观测方程前，这两笔残差不能用来归因于 $G$ 或地月质量。
