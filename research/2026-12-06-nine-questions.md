@@ -443,6 +443,21 @@ CF4 的 Ia 超新星、Tully–Fisher（TF）和基本平面（FP）三组使用
 
 已发表的外部对照包括 CF4 的归并样本 $f\sigma_8=0.36\pm0.05$，以及 DESI DR1 对同一批亮星系与本动速度资料分别用相关函数、功率谱和最大似然场方法得到的 $0.391^{+0.080}_{-0.081}$、$0.440^{+0.080}_{-0.096}$、$0.450\pm0.055$。DESI 三种估计共享观测，未合并计权。它们采用各自的宇宙学模板，在本题只作外部对照。[CF4 论文](https://arxiv.org/abs/2211.16390) · [DESI 相关函数](https://lss.fnal.gov/archive/2025/pub/fermilab-pub-25-0898-ppd.pdf#page=18) · [DESI 功率谱](https://doi.org/10.1051/0004-6361/202558368) · [DESI 最大似然场](https://arxiv.org/abs/2512.03229)
 
+### 由逐星系红移与距离重算本动速度
+
+从 CF4 逐星系 Table 2 的 55,877 行中读取星系标识 PGC、群标识 1PGC、CMB 系观测系统速度 $V_{\rm cmb}$、距离模数 DM 及其误差、银道经纬度。保留 $30\le D_L\le100\,\mathrm{Mpc}$ 且 $0<\sigma_{\rm DM}\le0.20\,\mathrm{mag}$ 的 351 个星系，涉及 308 个不同的群标识。输入采用发布的逐星系距离与系统速度。系统速度已转换到 CMB 参考系，距离模数沿用原测距零点；目录中的本动速度及流场修正均未进入计算。[逐星系原表](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FApJ%2F944%2F94%2Ftable2) · [用于复算的字段查询](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJ/944/94/table2&-out=PGC,1PGC,Vcmb,DM,e_DM,GLON,GLAT&-out.max=unlimited)
+
+沿用本题的两组变 $G$ 背景。取 $D_L=10^{(\mathrm{DM}-25)/5}\,\mathrm{Mpc}$，在各自背景下由 $D_L(\bar z)$ 反求膨胀红移 $\bar z$。再以 $u=(V_{\rm cmb}-c\bar z)/(1+\bar z)$ 求径向本动速度，用 $D_L/(1+\bar z)$ 和银道方向计算共动位置，代入本题的 $\psi_1$ 估计式。两次比较使用相同星系与参考分箱单位 $h_{\rm ref}=0.739$。空间树枚举和遍历全部无序配对得到相同的分箱计数和值，另以自适应求积与直接求根抽查距离反演。[水脉泽定标](2026-12-06-maser-recalibration.md#联合定标)
+
+| 固定 $H_0$（km/s/Mpc） | 变 $G$ 背景 | 20–30 | 30–40 | 40–50 | 50–60 |
+|---:|---|---:|---:|---:|---:|
+| 71.42 | 演化储能 | 92,425.9 | 106,026.6 | 111,053.2 | 128,174.9 |
+| 71.42 | 单独守恒的纯真空 | 92,159.3 | 105,722.1 | 110,749.4 | 127,752.1 |
+| 73.90 | 演化储能 | 20,093.2 | 24,609.7 | 18,576.9 | 33,309.5 |
+| 73.90 | 单独守恒的纯真空 | 19,964.5 | 24,466.2 | 18,423.5 | 33,139.9 |
+
+分箱单位为 $h_{\rm ref}^{-1}\,\mathrm{Mpc}$，$\psi_1$ 单位为 $\mathrm{km^2\,s^{-2}}$。首箱随 $H_0$ 定标变化约 4.6 倍，在同一 $H_0$ 下更换两支背景只变化约 0.3%–0.6%。低红移下 $u\simeq V_{\rm cmb}-H_0D_L$，因此 $H_0$ 或距离零点的共同移动会给多个星系同时引入径向速度偏移，再经配对进入 $\psi_1$。这批结果表明，给定上述观测距离，两支背景在该统计量上的差异小于所试的定标影响。区分两支仍需联合估计距离零点、$H_0$ 与分箱协方差。
+
 ### DES Y3 剪切向量复核
 
 另从 DES Y3 的 MagLim 数据文件取四个源红移层的宇宙剪切 $\xi_+$ 和 $\xi_-$，每项 200 点，均使用发布的全角尺度向量。按 FITS 协方差索引计算零剪切的 $d^{\mathsf T}C^{-1}d$。$\xi_+$ 为 1236.074，$\xi_-$ 为 1511.478，用含两项交叉协方差的 400 点联合向量为 2000.209。直接解线性方程与 Cholesky 白化结果相差小于 $10^{-8}$。这和前述 KiDS 的核对一样，只度量公开数据与零剪切的二次型，模型剪切 $\chi^2$ 仍需要本模型的剪切向量。DES Y3 和 KiDS 的天区可有重叠，两套二次型未合并。[DES Y3 官方 FITS](https://desdr-server.ncsa.illinois.edu/despublic/y3a2_files/datavectors/2pt_NG_final_2ptunblind_02_26_21_wnz_maglim_covupdate.fits) · [剪切分析论文](https://arxiv.org/abs/2105.13543) · [DES 数据归因](https://www.darkenergysurvey.org/the-des-project/data-access/#acknowledgements-in-publications)
