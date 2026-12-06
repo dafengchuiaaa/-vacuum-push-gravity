@@ -317,30 +317,15 @@ H_{\rm BBN}(T)=K_{\rm bg}(1)^{-1/2}
 =K_{\rm bg}(1)^{-1/2}>1 .
 $$
 
-固定其他输入时，弱相互作用冻结温度与有效重子比的标度为
+固定其他输入且以 $\Gamma_{\rm weak}\propto T^5$ 和 $H\propto\xi_H T^2$ 近似时，弱相互作用冻结温度满足
 
 $$
-T_f\propto\xi_H^{1/3}=K_{\rm bg}(1)^{-1/6},
-\qquad
-\eta_{\rm eff}\equiv\frac{\eta}{\xi_H}
-=\eta K_{\rm bg}(1)^{1/2}.
+T_f\propto\xi_H^{1/3}=K_{\rm bg}(1)^{-1/6}.
 $$
 
-因此不能先借用标准 $\Lambda$CDM 的 $\eta_{\rm CMB}$，再把它当作变 $G$ 模型的固定输入。有限 BBN 历元应保留 $K(a)$ 和完整温度史；$K_{\rm BBN}=1$ 是条件平台，不是对整条早期曲线的重述。
+若某个反应的单位粒子速率在固定温度下正比于重子数密度，则其速率与膨胀率之比可用 $\eta_{\rm eff}\equiv\eta/\xi_H=\eta K_{\rm bg}(1)^{1/2}$ 表示相对变化。这里 $\eta$ 是重子数与光子数之比。弱冻结、中子衰变和不同核反应对热史的响应各异，丰度计算仍需独立输入 $\eta$ 与 $H(T)$。标准 $\Lambda$CDM 推断的 $\eta_{\rm CMB}$ 只作参考。有限 BBN 历元应保留 $K(a)$ 和完整温度史；$K_{\rm BBN}=1$ 是条件平台，不是对整条早期曲线的重述。
 
-**重算方程组。** 在指定核反应率与热史后，原则上联立
-
-$$
-\begin{cases}
-Y_p(T_f,\eta_{\rm eff})=Y_p^{\rm obs},\\
-(\mathrm{D}/\mathrm{H})(\eta_{\rm eff})=(\mathrm{D}/\mathrm{H})^{\rm obs},\\
-({}^3\mathrm{He}/\mathrm{H})(\eta_{\rm eff})=({}^3\mathrm{He}/\mathrm{H})^{\rm obs},\\
-({}^7\mathrm{Li}/\mathrm{H})(\eta_{\rm eff},\sigma_b^2)
-=({}^7\mathrm{Li}/\mathrm{H})^{\rm obs}.
-\end{cases}
-$$
-
-前两式可用于约束 $(\eta,K_{\rm bg}(1))$，但三式以上的独立观测误差与核反应协方差必须进入似然。若保持 $\eta_{\rm eff}$ 不变，局域重子涨落方差 $\sigma_b^2=\langle\delta_b^2\rangle$ 可作为候选附加参数；其作用方向与幅度依赖 Li、D 产额对局域密度的非线性响应，不能保证它总能压低锂–氘比。还需同时满足中子–质子比、$Y_p$、D/H 和 CMB 对重子密度的约束。
+**重算方程组。** 将 $\eta$、由变 $G$ 热史给出的 $H(T)$、核反应率与初始丰度送入同一反应网络，得到预测向量 $(Y_p,\mathrm{D}/\mathrm{H},{}^3\mathrm{He}/\mathrm{H},{}^7\mathrm{Li}/\mathrm{H})$。氦和氘可用来联合约束 $\eta$ 与 $K_{\rm bg}(1)$；比较四种丰度时应纳入观测误差和核反应率导致的相关不确定性。若研究非均匀 BBN，局域重子涨落方差 $\sigma_b^2=\langle\delta_b^2\rangle$ 可作为候选附加参数；其作用方向与幅度依赖 Li、D 产额对局域密度的非线性响应，不能保证它总能压低锂–氘比。还需同时满足中子–质子比、$Y_p$、D/H 和 CMB 对重子密度的约束。
 
 **结论边界。** 膨胀率缩放可改变冻结温度和有效重子比，但并不自动解决锂问题。正式检验须重跑 BBN 网络、加入核反应率不确定性，并与[第十一题](2026-12-06-follow-up-questions.md#第十一题早期高引力下的核合成与声视界)的声视界和[第十八题](#第十八题全谱-cmb-与今日物质密度定标)的 CMB 联合比较；当前没有新的丰度最佳拟合或全局 $\chi^2$。[早期公式](model-symbols.md#背景定标与早期膨胀响应)
 
@@ -411,17 +396,17 @@ $$
 
 **观测问题。** JWST 近邻测量中，基于 TRGB/JAGB 的距离标定与 SH0ES 造父变星结果存在系统性分歧。不同恒星探针在同一宿主星系内可能处于不同重子势井环境；这是候选解释之一，但尘埃、金属丰度、光度函数拟合与系统误差仍须独立排除。[TRGB/JAGB 分析](https://arxiv.org/abs/2408.06153) · [APS 2026 会议记录](https://meetings-archive.aps.org/smt/2026/apr-n02/3/)
 
-**两类探针的耦合响应。** 造父变星周光关系近似满足 $P\propto(G_{\rm disk}\bar\rho_*)^{-1/2}$，TRGB/JAGB 光度标尺可参数化为 $L_{\rm He}\propto G_{\rm halo}^{-\beta_{\rm He}}$。若同一宿主内 $K_{\rm disk}>K_{\rm halo}$，按恒定 $G_0$ 反推的距离模数会含与势井环境相关的偏移：
+**探针的耦合响应。** 造父变星的脉动周期与平均密度满足近似标度 $P\propto(G_{\rm disk}\bar\rho_*)^{-1/2}$。将周期变化换算为星等偏移时须另外给定周光关系。TRGB 光度可试用 $L_{\rm TRGB}\propto G_{\rm halo}^{-\beta_{\rm TRGB}}$ 参数化，JAGB 的光度响应须单独定标。若宿主与锚定样本的局域耦合不同，造父变星与 TRGB 的距离模数差可写为
 
 $$
 \Delta\mu_{\rm Ceph-TRGB}
 =\mathcal C_{\rm P\text{-}L}
 \ln\!\left(\frac{K_{\rm disk}}{K_{\rm anchor}^{\rm disk}}\right)
-+\mathcal C_{\rm He}
++\mathcal C_{\rm TRGB}
 \ln\!\left(\frac{K_{\rm halo}}{K_{\rm anchor}^{\rm halo}}\right).
 $$
 
-$\mathcal C_{\rm P\text{-}L}$ 与 $\mathcal C_{\rm He}$ 是带符号的标定系数，须由所选周光关系、光度律、金属丰度关系和锚定样本推导；不能预先设为同号或把总偏移全部归因于耦合变化。
+式中每个 $K$ 比值都要求该探针在宿主和锚定样本中使用同一场强归一化。$\mathcal C_{\rm P\text{-}L}$ 与 $\mathcal C_{\rm TRGB}$ 是带符号的标定系数，须由所选周光关系、光度律、金属丰度关系和锚定样本推导；不能预先设为同号或把总偏移全部归因于耦合变化。
 
 **判别预言。** 若耦合响应是主要来源，则同一宿主内的 $\Delta\mu_{\rm Ceph-TRGB}$ 应随盘面–外晕重子面密度对比度 $\Sigma_b^{\rm disk}/\Sigma_b^{\rm halo}$ 呈单调变化，并在采用一致环境标定后减小。检验须使用同星系 TRGB、JAGB、造父变星与独立距离样本，控制金属丰度、红化、周光关系零点变化和选择效应。若分歧不随势井指标变化，或无法在统一标定后收敛，则该机制受到限制。当前尚未给出局域饱和剖面与两组探针的联合响应系数。[距离阶梯](2026-12-06-nine-questions.md#第一题哈勃张力) · [局域势井](model-symbols.md#局域势井与坍缩标度)
 
@@ -474,7 +459,7 @@ $$
 +\delta_K^{\rm void}(\hat{\mathbf n},a)\right].
 $$
 
-ISW 温度涨落是加在原初 CMB 涨落上的源项：
+取带符号的 Weyl 势 $\Phi_W=(\Phi+\Psi)/2$，其中过密区的牛顿势 $\Psi<0$。ISW 温度涨落是加在原初 CMB 涨落上的源项：
 
 $$
 \frac{\Delta T}{T_0}(\hat{\mathbf n})
@@ -484,12 +469,13 @@ $$
 
 $$
 \frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n})
-=-\frac{2}{c^2}\int_{a_{\rm rec}}^{1}
-\left[\frac{\partial\ln g(\hat{\mathbf n},a)}{\partial\ln a}+f(a)-1\right]
-\Phi_W(\hat{\mathbf n},a)\,d\ln a .
+=\frac{2}{c^2}\int_{a_{\rm rec}}^1
+\left.
+\frac{\partial\Phi_W(\mathbf x,a)}{\partial\ln a}
+\right|_{\mathbf x=\mathbf x_\gamma(a,\hat{\mathbf n})}\,d\ln a .
 $$
 
-因此不能把总温度场写成乘性因子 $[1+A_{\rm HPA}\hat{\mathbf n}\cdot\hat{\mathbf d}](\Delta T/T_0)_{\rm iso}$。若定义 $A_{\rm HPA}$，它应描述方向调制后的低 $\ell$ 功率包络或方差响应，并由温度场的角功率积分求出，而不是加性 ISW 温度源项本身。空洞项 $\delta_K^{\rm void}$ 对冷斑的加深同样通过势阱和上述积分进入。
+这里先对固定共动位置的势取时间偏导，再沿光子轨迹 $\mathbf x_\gamma$ 取样。在固定空间模板且 $\Phi_W\propto gD/a$ 的近似下，可用 $[\partial_{\ln a}\ln g+f-1]\Phi_W$ 替代偏导项。因此不能把总温度场写成乘性因子 $[1+A_{\rm HPA}\hat{\mathbf n}\cdot\hat{\mathbf d}](\Delta T/T_0)_{\rm iso}$。若定义 $A_{\rm HPA}$，它应描述方向调制后的低 $\ell$ 功率包络或方差响应，并由温度场的角功率积分求出，而不是加性 ISW 温度源项本身。空洞项 $\delta_K^{\rm void}$ 对冷斑的加深同样通过势阱和上述积分进入。
 
 **联合约束。** 模型必须同时拟合射电星系/类星体计数偶极、CMB 温度与透镜多极矩、局部体速度以及方向相关的距离或膨胀率。关键限制是晚期方向梯度在放大物质计数偶极的同时，不得破坏 CMB $\Delta T/T\sim10^{-5}$ 的高阶温度各向异性，也不得产生超出观测限值的四极或更大尺度各向异性。现有材料只给出一阶参数化，尚未得到 $\epsilon_K(a)$ 的动力学方程、偶极方向预测或联合似然。
 
@@ -564,7 +550,7 @@ $$
 
 **观测问题。** CMB 大角尺度功率、半球不对称、冷斑与四极–八极对齐等异常，其显著性依赖统计方法、掩模、前景和 $\Lambda$CDM 模板。它们可以提示新的各向异性，也可能反映后验选择效应与偶然涨落；不能把每一个低 $\ell$ 异常都视为独立证据。[CMB 观测与模板边界](https://arxiv.org/abs/1807.06211)
 
-**加性源项。** 若背景场强具有方向微扰 $\epsilon_K(a)\hat{\mathbf n}\cdot\hat{\mathbf d}$ 或空洞项 $\delta_K^{\rm void}$，它首先调制晚期势阱 $\Phi_W$。ISW 温度源项为
+**加性源项。** 若背景场强具有方向微扰 $\epsilon_K(a)\hat{\mathbf n}\cdot\hat{\mathbf d}$ 或空洞项 $\delta_K^{\rm void}$，它首先调制晚期 Weyl 势 $\Phi_W$。沿用第二十五题的带符号定义 $\Phi_W=(\Phi+\Psi)/2$，ISW 温度源项为
 
 $$
 \frac{\Delta T}{T_0}(\hat{\mathbf n})
@@ -574,12 +560,13 @@ $$
 
 $$
 \frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n})
-=-\frac{2}{c^2}\int_{a_{\rm rec}}^1
-\left[\frac{\partial\ln g(\hat{\mathbf n},a)}{\partial\ln a}+f(a)-1\right]
-\Phi_W(\hat{\mathbf n},a)\,d\ln a .
+=\frac{2}{c^2}\int_{a_{\rm rec}}^1
+\left.
+\frac{\partial\Phi_W(\mathbf x,a)}{\partial\ln a}
+\right|_{\mathbf x=\mathbf x_\gamma(a,\hat{\mathbf n})}\,d\ln a .
 $$
 
-总温度场是加性组合，不能写成 $[1+A_{\rm HPA}\hat{\mathbf n}\cdot\hat{\mathbf d}](\Delta T/T_0)_{\rm iso}$。若定义 $A_{\rm HPA}$，它应来自方向调制后角功率的积分，是低 $\ell$ 方差或功率包络响应。
+积分对固定共动位置取势的时间偏导，再沿光子轨迹 $\mathbf x_\gamma$ 取样。若采用固定空间模板并取 $\Phi_W\propto gD/a$，偏导项可近似为 $[\partial_{\ln a}\ln g+f-1]\Phi_W$。总温度场是加性组合，不能写成 $[1+A_{\rm HPA}\hat{\mathbf n}\cdot\hat{\mathbf d}](\Delta T/T_0)_{\rm iso}$。若定义 $A_{\rm HPA}$，它应来自方向调制后角功率的积分，是低 $\ell$ 方差或功率包络响应。
 
 **三项异常的接口。**
 
@@ -670,17 +657,18 @@ $$
 
 $$
 \frac{1}{E}\frac{dE}{dt}
-=-H(z)-\frac{c}{\lambda_{\rm mfp}(E,z)},
+=-H(z)-\frac{c}{\lambda_{\rm loss}(E,z)},
 \qquad
-\lambda_{\rm mfp}^{-1}(E,z)\propto n_\gamma(z)\sigma_{\gamma A}(E).
+\lambda_{\rm loss}^{-1}(E,z)\simeq
+\langle\kappa_{\gamma A}\rangle\,\lambda_{\rm int}^{-1}(E,z).
 $$
 
-在近邻空洞尺度上，光致反应项通常占主导。电磁与强子光致截面 $\sigma_{\gamma A}$ 不直接随引力耦合 $K_{\rm void}$ 缩放；在局域洛伦兹不变性基线固定的条件下，单靠低 $K_{\rm void}$ 不能关闭 GZK 能量损失。若提出额外粒子物理通道，必须给出相应作用与截面，而不能把弱场强等同于低能损介质。
+$\lambda_{\rm loss}$ 是能量衰减长度，$\lambda_{\rm int}$ 是反应平均自由程，$\langle\kappa_{\gamma A}\rangle$ 是按反应率加权的平均单次能量损失比例。反应率须将光子谱与截面卷积；用单一代表值近似时有 $\lambda_{\rm int}^{-1}\sim n_\gamma\sigma_{\gamma A}$。发生光致解体时须跟踪不同核种的传输。在近邻空洞尺度上，光致反应项通常占主导。电磁与强子光致截面 $\sigma_{\gamma A}$ 不直接随引力耦合 $K_{\rm void}$ 缩放；在局域洛伦兹不变性基线固定的条件下，单靠低 $K_{\rm void}$ 不能关闭 GZK 能量损失。若提出额外粒子物理通道，必须给出相应作用与截面，而不能把弱场强等同于低能损介质。
 
 **两条兼容但未证实的路径。** 若来袭粒子为高电荷数超重原子核，星系际磁场偏转满足
 
 $$
-\theta_B\propto\frac{Z eB_\perp L}{E}.
+\theta_B\simeq\frac{Z eB_\perp Lc}{E}\qquad\text{（SI，小偏转、相干横向磁场）}.
 $$
 
 当 $Z\gg1$ 时，真实加速源可位于空洞边缘的致密大尺度结构，而传播后的到达方向看起来来自空洞。若成分测量排除大电荷数偏转，则可讨论模型保留的独立冷暗物质在银河系晕内高能衰变；这需要给出暗物质质量、寿命、分支比、能谱与晕分布，且不能与直接探测或间接探测限制冲突。

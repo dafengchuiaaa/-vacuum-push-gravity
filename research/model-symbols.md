@@ -321,7 +321,7 @@ $$
 
 ### 加性 ISW 温度源
 
-方向相关场强通过晚期势阱进入 ISW。温度场是原初涨落与附加源项之和：
+方向相关场强通过晚期 Weyl 势进入 ISW。采用带符号的 $\Phi_W=(\Phi+\Psi)/2$，其中过密区的牛顿势 $\Psi<0$。温度场是原初涨落与附加源项之和：
 
 $$
 \begin{gathered}
@@ -332,13 +332,14 @@ $$
 =\left(\frac{\Delta T}{T_0}\right)_{\rm prim}(\hat{\mathbf n})
 +\frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n}),\\
 \frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n})
-=-\frac{2}{c^2}\int_{a_{\rm rec}}^1
-\left[\frac{\partial\ln g(\hat{\mathbf n},a)}{\partial\ln a}+f(a)-1\right]
-\Phi_W(\hat{\mathbf n},a)\,d\ln a .
+=\frac{2}{c^2}\int_{a_{\rm rec}}^1
+\left.
+\frac{\partial\Phi_W(\mathbf x,a)}{\partial\ln a}
+\right|_{\mathbf x=\mathbf x_\gamma(a,\hat{\mathbf n})}\,d\ln a .
 \end{gathered}
 $$
 
-其中 $g=K/K_0(1)$ 是无量纲相对场强，$f(a)$ 是增长速率。若另定义 $A_{\rm HPA}$，它描述角功率积分后的低 $\ell$ 方差响应，不能乘在原初温度场上冒充 ISW 源项。[宇宙偶极异常](2026-12-06-boss-questions.md#第二十五题宇宙偶极异常) · [CMB 大角尺度异常](2026-12-06-boss-questions.md#第三十四题cmb-大角尺度异常)
+积分先在固定共动位置对势取时间偏导，再沿光子轨迹 $\mathbf x_\gamma$ 取样。固定空间模板且 $\Phi_W\propto gD/a$ 时，偏导项可近似写成 $[\partial_{\ln a}\ln g+f(a)-1]\Phi_W$，其中 $g=K/K_0(1)$ 是无量纲相对场强，$f(a)$ 是增长速率。若另定义 $A_{\rm HPA}$，它描述角功率积分后的低 $\ell$ 方差响应，不能乘在原初温度场上冒充 ISW 源项。[宇宙偶极异常](2026-12-06-boss-questions.md#第二十五题宇宙偶极异常) · [CMB 大角尺度异常](2026-12-06-boss-questions.md#第三十四题cmb-大角尺度异常)
 
 ## 距离、声学尺度与拟合
 
