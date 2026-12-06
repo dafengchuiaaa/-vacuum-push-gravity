@@ -134,6 +134,29 @@ $$
 
 给定 $G(z=0.4293)/G_0$ 后才能换成 $H_0$。复算脚本为 [variable_g_check.py](variable_g_check.py)，运行 `python research/variable_g_check.py` 可复现 BAO 比值与星系年龄约束。
 
+### 变引力背景下的星系年龄标定换算
+
+采用符号页的平直背景条件式，保留 $G(a)/G_0=K(a)/K(1)$，并以 $d\ln U/d\ln V=2K$ 作为本次储能演化的试算假设。用 DESI DR2 的 13 个 BAO 测量及完整协方差重新确定背景形状，声视界 $r_d$ 自由。拟合输入未使用恒定 $G$ 的星系年龄或声视界定标。
+
+在 $z_-=0.3793$ 到 $z_+=0.4793$ 之间，以 $\Delta t=t(z_-)-t(z_+)>0$ 表示经过的宇宙时间，计算得
+
+$$
+\Delta t=\int_{z_-}^{z_+}\frac{dz}{(1+z)H(z)}
+=1.61191\,\frac{r_d}{c}
+=5.25734\,\mathrm{Myr}\,\frac{r_d}{1\,\mathrm{Mpc}} .
+$$
+
+从同一星系子样本的光谱读出 $\Delta D_{n4000}=D_{n4000}(z_-)-D_{n4000}(z_+)$，直接除以变 $G$ 的时间差，可反推该背景所需的有效年龄标定：
+
+$$
+A_{\rm eff}=\frac{\Delta D_{n4000}}{\Delta t}
+=190.21\,\frac{\Delta D_{n4000}}{r_d/(1\,\mathrm{Mpc})}\,\mathrm{Gyr}^{-1}.
+$$
+
+这一红移区间用于展示换算。在实际重标定中，各速度弥散子样本采用其测量所用的红移端点。尚未提取同一子样本的 $\Delta D_{n4000}$ 或定标绝对 $r_d$，因此还没有得到绝对的光谱年龄校正。[光谱差分方法](https://arxiv.org/pdf/1601.01701#page=14)
+
+**复算材料。** [核验脚本](bao_age_interval_check.py) 使用 NumPy 和 SciPy，从[固定版本的 BAO 数据及协方差](https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2)读取观测数据。在仓库根目录运行 `python research/bao_age_interval_check.py`。两套参数搜索范围各用两个初值，48、96 点距离积分均给出最小 $\chi^2=5.67683$，时间差系数均为 5.257344 Myr/Mpc。这是最佳点的数值复核。[DESI DR2 观测论文](https://arxiv.org/abs/2503.14738)
+
 ## 恒定 $G$ 对照下的单星核算：SN 1306029
 
 **选样规则。** 在 [Pantheon+SH0ES 距离表](https://github.com/PantheonPlusSH0ES/DataRelease/tree/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR) 中，先取 $0.35<z_{\rm HD}<0.65$ 且 $z_{\rm HD,err}<0.01$ 的对象，再选 $z_{\rm HD}$ 最接近有界模型密度峰 $z_K=0.4289$ 的一颗。结果为 **SN 1306029**（SDSS 调查 10）：$z_{\rm HD}=0.42903$、$z_{\rm HEL}=0.43000$、$\mu_{\rm obs}=41.8266\pm0.2508$ mag。
