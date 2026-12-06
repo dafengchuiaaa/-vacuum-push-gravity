@@ -108,18 +108,47 @@ $I$ 是式（1.1）的简写。对每一小块源体积，把粒子出现在其�
 
 ## 二、惠勒–德威特方程
 
-原式取 $c=1$，因此 $G=\gamma_g$。用真空能量密度 $\varepsilon_\Lambda=\Lambda/(8\pi\gamma_g)$ 改写宇宙学常数项。再取 $\hbar=1$，用非约化普朗克能量 $E_{\rm P}=\gamma_g^{-1/2}$ 表示场强。在原式的算符顺序下，
+### 场强写法
+
+沿用 $G(a)=c^2\gamma_g(a)$。文献原式取 $c=1$，因此用 $G(a)=\gamma_g(a)$ 替换几何约束里的 $G$，先保留 $\hbar$。
 
 $$
 \left[
--\frac{16\pi}{E_{\rm P}^2}\mathscr G_{ijkl}
-   \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}
--\frac{E_{\rm P}^2}{16\pi}\sqrt h\,{}^{(3)}R
-+\sqrt h\,\varepsilon_\Lambda+\hat{\mathcal H}_{\rm matter}
+-16\pi\hbar^2\gamma_g(a)\,\mathscr G_{ijkl}
+  \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}
+-\frac{\sqrt h}{16\pi\gamma_g(a)}
+  \left({}^{(3)}R-2\Lambda\right)
++\hat{\mathcal H}_{\rm matter}
 \right]\Psi=0 .
+\tag{2.1}
 $$
 
-$\mathscr G_{ijkl}$ 是原式的德威特超度规，几何算符沿用原式。这个换写保留原方程的耦合条件。要让场强参与量子演化，需从相应作用量重建约束。若物质项已包含真空能量，应只计一次。[原方程及单位约定](https://arxiv.org/pdf/gr-qc/9409014#page=3)
+$h_{ij}$ 是三维空间度规，$h=\det(h_{ij})$，三维空间标量曲率写作 ${}^{(3)}R$，$\mathscr G_{ijkl}$ 是德威特超度规，$\Lambda$ 是原式的宇宙学常数，$\hat{\mathcal H}_{\rm matter}$ 是物质场的哈密顿量密度算符。$\Psi$ 是空间几何和物质场的联合量子态。[原方程及单位约定，第（1）式](https://arxiv.org/pdf/gr-qc/9409014#page=3)
+
+### 能量写法
+
+在式（2.1）中再取 $\hbar=1$。按原式的 $\Lambda$ 项定义等效真空能量密度 $\varepsilon_\Lambda(a)$，并用非约化普朗克能量 $E_{\rm P}(a)$ 换写场强。
+
+$$
+\varepsilon_\Lambda(a)=\frac{\Lambda}{8\pi\gamma_g(a)},
+\qquad E_{\rm P}^2(a)=\frac{1}{\gamma_g(a)}
+\qquad(c=\hbar=1).
+\tag{2.2}
+$$
+
+$$
+\left[
+-\frac{16\pi}{E_{\rm P}^2(a)}\mathscr G_{ijkl}
+   \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}
+-\frac{E_{\rm P}^2(a)}{16\pi}\sqrt h\,{}^{(3)}R
++\sqrt h\,\varepsilon_\Lambda(a)+\hat{\mathcal H}_{\rm matter}
+\right]\Psi=0 .
+\tag{2.3}
+$$
+
+几何二阶微分项乘 $\gamma_g(a)$，空间曲率项乘 $1/\gamma_g(a)$。拆开式（2.1）中曲率括号后，$-2\Lambda$ 与括号外的负号相乘，得到正的 $\sqrt h\,\varepsilon_\Lambda(a)$。若物质项已包含同一份真空能量，应只计一次。
+
+式（2.1）和式（2.3）把场强明确写进引力系数，几何微分仍只对三维空间度规作用。若把 $a$ 也作为量子态的独立变量，需要由主线作用量确定场强的共轭动量、它与几何动量的耦合及相应的约束项。
 
 ## 三、贝肯斯坦–霍金黑洞熵
 
