@@ -1,6 +1,6 @@
 # 基于 Vacuum Push Gravity 框架的黑洞套壳隧道公式体系（修订版）
 
-> **模型定位**：以仓库的[符号与公式总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/main/research/model-symbols.md)为定标，研究黑洞内部套壳、列车能量聚焦及隧道尺度。文中球对称临界尺度、局部源场、假定运动方程和历史参数对照各有适用条件。
+> **模型定位**：以仓库的[符号与公式总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/main/research/model-symbols.md)为定标，研究黑洞内部套壳、列车内部小黑洞的加速度贡献及隧道尺度。文中球对称临界尺度、局部源场、假定运动方程和历史参数对照各有适用条件。
 
 ## 一、符号与单位约定
 
@@ -16,9 +16,9 @@
 | $\mathcal{C}_j$ | 球对称第 $j$ 层的紧致度 $2G(a)M_j/(c^2R_j)$ | 无量纲 | $\mathcal C_j=1$ 给出相应的球对称临界面尺度 |
 | $c_{\rm sjl}$ | 假定的单层内部特征传播速度 | $\mathrm{m/s}$ | 本文算例取 $c_{\rm sjl}=\xi c$、$\xi=2$ |
 | $E_{\rm train}$ | 列车内部总能量（能量均衡改变前后守恒） | $\mathrm{J}$ | 列车本体能量参数 | 
-| $\Delta E_{\rm foc}$ | 向聚焦点集中的能量偏移量（$f_{\rm asym} E_{\rm train}$） | $\mathrm{J}$ | $f_{\rm asym} \in [0,1]$ 为能量非对称度 | 
+| $E_{\rm s}(a)$ | 列车内小黑洞的能量 | $\mathrm J$ | 由选定半径单独定标；$E_{\rm train}$ 是列车的能量尺度 |
 | $d_{\rm foc}$ | 列车参考中心到聚焦黑洞中心的距离 | $\mathrm{m}$ | 聚焦黑洞的外缘贴到列车边界时，$d_{\rm foc}=R_{\rm train}-r_{\rm BH}$ |
-| $r_{\rm BH}$ | 列车内部聚焦黑洞的半径 | $\mathrm{m}$ | 与 $d_{\rm foc}$ 采用同一球形几何；须满足 $0<r_{\rm BH}<R_{\rm train}$ 才有偏置位置 |
+| $r_{\rm BH}$ | 列车内部小黑洞的选定半径 | $\mathrm m$ | 优先取小半径，给列车留出空间 |
 | $K(a)$ | 有界状态系数（$0\le K\le1$） | 无量纲 | $K(a)=[1+(a/a_K)^{n_K}]^{-1}$ |
 | $H_{\rm in}(t)$ | 套壳内部空间膨胀速率（$\dot{S}_{\rm in}/S_{\rm in}$） | $\mathrm{s^{-1}}$ | 内部膨胀动力学参数 | 
 
@@ -57,9 +57,9 @@ $$
 
 算例取 $\xi=2$。两条缩放关系是套壳设定，能否用于传播及受力须由强场解确定。
 
-## 三、能量聚焦、距离定义与局部引力
+## 三、小黑洞、距离定义与局部引力
 
-设列车将能量 $\Delta E_{\rm foc}=f_{\rm asym}E_{\rm train}$ 移往选定方向，$0\le f_{\rm asym}\le1$。将聚焦黑洞中心记作 $\mathbf y_{\rm BH}$，列车几何参考中心记作 $\mathbf x_0$。列车能量重排可以改变实际质心位置，因此此处固定几何参考点。
+在列车内设置一个小黑洞，作为加速度源。黑洞半径独立选定，设计上优先取小，以保留列车内部空间。将小黑洞中心记作 $\mathbf y_{\rm BH}$，列车几何参考中心记作 $\mathbf x_0$。
 
 ### 1. 聚焦黑洞中心到列车参考中心的距离
 
@@ -82,17 +82,17 @@ $$
 \delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y.
 $$
 
-点源近似中的 $d=|\mathbf y_{\rm BH}-\mathbf x|$ 是**聚焦源中心到测量点的距离**。取测量点 $\mathbf x=\mathbf x_0$ 时，才有 $d=d_{\rm foc}$。在源外弱场、可忽略源的空间尺寸时，单独保留聚焦处新增能量的贡献，得到
+点源近似中的 $d=|\mathbf y_{\rm BH}-\mathbf x|$ 是**聚焦源中心到测量点的距离**。取测量点 $\mathbf x=\mathbf x_0$ 时，才有 $d=d_{\rm foc}$。在源外弱场、可忽略源的空间尺寸时，取小黑洞能量在测量点产生的贡献，得到
 
 $$
 \mathbf g_{\rm foc}(\mathbf x_0)\simeq
-\gamma_g(a)\frac{\Delta E_{\rm foc}}{d_{\rm foc}^2}\hat{\mathbf n},
+\gamma_g(a)\frac{E_{\rm s}(a)}{d_{\rm foc}^2}\hat{\mathbf n},
 \qquad
 \hat{\mathbf n}=\frac{\mathbf y_{\rm BH}-\mathbf x_0}{d_{\rm foc}}.
 \tag{2}
 $$
 
-对于从列车内部转移的能量，求重排之后的净场还要计入供能源移走能量的贡献。式（2）给出探测点的局部源场。列车整体运动须另求列车与场之间的动量交换。在测量点靠近聚焦黑洞视界或处于视界内时，不能用式（2）外推加速度。
+式（2）给出探测点的局部源场。列车整体运动须另求列车与场之间的动量交换。在测量点靠近小黑洞视界或处于视界内时，不能用式（2）外推加速度。
 
 ## 四、宇宙时期系数与假定的响应增益
 
@@ -135,13 +135,13 @@ $$
 ### 1. 有效运动方程
 
 $$
-\mathbf{a}_{\rm travel}(a, m, t) = \frac{\xi^{2m}}{K(a)}\, \gamma_g(a)\, \frac{\Delta E_{\rm foc}(t)}{d_{\rm foc}^2(t)}\, \hat{\mathbf{n}} + H_{\rm in}(t)\, \mathbf{v}_{\rm train}(t)
+\mathbf{a}_{\rm travel}(a, m, t) = \frac{\xi^{2m}}{K(a)}\, \gamma_g(a)\, \frac{E_{\rm s}(a)}{d_{\rm foc}^2(t)}\, \hat{\mathbf{n}} + H_{\rm in}(t)\, \mathbf{v}_{\rm train}(t)
 $$
 
 展开 $K(a)$ 与 $\gamma_g(a) = G(a)/c^2$，显式写为：
 
 $$
-\mathbf{a}_{\rm travel}(a, m, t) = \Big[\, 1 + \left(\frac{a}{a_K}\right)^{n_K} \,\Big]\, \xi^{2m}\, \frac{G(a)\, f_{\rm asym}(t)\, E_{\rm train}}{c^2\, d_{\rm foc}^2(t)}\, \hat{\mathbf{n}} + H_{\rm in}(t)\, \mathbf{v}_{\rm train}(t)
+\mathbf{a}_{\rm travel}(a, m, t) = \Big[\, 1 + \left(\frac{a}{a_K}\right)^{n_K} \,\Big]\, \xi^{2m}\, \frac{G(a)\, E_{\rm s}(a)}{c^2\, d_{\rm foc}^2(t)}\, \hat{\mathbf{n}} + H_{\rm in}(t)\, \mathbf{v}_{\rm train}(t)
 $$
 
 ### 2. 速度与物理航程积分方程
@@ -149,7 +149,7 @@ $$
 设列车沿目标方向 $\hat{\mathbf{n}}$ 启动时的初速度为 $v_0$，令固有能量驱动加速度标量为：
 
 $$
-a_{\rm drive}(a, m, t) \equiv \frac{\xi^{2m}}{K(a)}\, \gamma_g(a)\, \frac{f_{\rm asym}(t)\, E_{\rm train}}{d_{\rm foc}^2(t)}
+a_{\rm drive}(a, m, t) \equiv \frac{\xi^{2m}}{K(a)}\, \gamma_g(a)\, \frac{E_{\rm s}(a)}{d_{\rm foc}^2(t)}
 $$
 
 且内部空间尺度因子为 $S_{\rm in}(t) = \exp\!\left(\int_{t_0}^{t} H_{\rm in}(t')\,dt'\right)$（$S_{\rm in}(t_0)=1$），则列车速度演化方程 $\dot{v}_{\rm train} - H_{\rm in}(t) v_{\rm train} = a_{\rm drive}(t)$ 的精确解析解为：
@@ -182,7 +182,7 @@ $$
 
 ## 六、待建立的物理关系
 
-1. 能量重排的局域弱场解如何延伸到黑洞内部，及列车与场之间如何交换动量。
+1. 小黑洞的局部源场如何延伸到列车所处的强场区域，以及列车与场之间如何交换动量。
 2. 多层临界面的因果结构，以及 $\xi^m$ 和 $\xi^{2m}$ 能否描述传播与张力。
 3. 背景 $K(a)$ 与局域场强的映射，以及 $1/K(a)$ 是否参与局部响应。
 
@@ -380,42 +380,41 @@ $$
 
 $E_{\rm build}$ 为末态储能，$\Delta U$ 为储能增量。$E_{\rm wall}$ 是另设的线性记账尺度，圆柱形视界的能量需要由对应几何求得。下表仅把两式中的能量系数定标在今日，以衡量改变 $K$ 的作用。一般历元的两列能量还要乘 $\gamma_g(1)/\gamma_g(a)$。
 
-### 2. 聚焦半径与形式穿行时间
+### 2. 小黑洞的半径与加速度标度
 
-按式（1），选取最大偏置
-
-$$
-d_{\rm foc}=0.5\ \mathrm m-r_{\rm BH}.
-$$
-
-如把聚焦黑洞的能量按 $\Delta E_{\rm foc}=f_{\rm asym}E_{\rm train}(a)$ 定标，并对列车和聚焦黑洞都采用同一历元的球对称临界尺度，则
+选定小黑洞半径 $r_{\rm BH}$ 后，外缘贴列车边界时取
 
 $$
-r_{\rm BH}=\frac{2\gamma_g(a)\Delta E_{\rm foc}}{c^2}
-=f_{\rm asym}R,\qquad
-d_{\rm foc}=(1-f_{\rm asym})R.
+d_{\rm foc}=R-r_{\rm BH}=0.5\ \mathrm m-r_{\rm BH}.
 $$
 
-所以 $1\%$ 聚焦对应 $r_{\rm BH}=0.005\ \mathrm m$、$d_{\rm foc}=0.495\ \mathrm m$。全量聚焦对应 $d_{\rm foc}=0$，没有偏置方向，此时点源加速度和形式时间都无定义。测量点在聚焦黑洞视界外还要求 $d_{\rm foc}>r_{\rm BH}$，即 $r_{\rm BH}<0.25\ \mathrm m$。要使用弱场近似，还需满足 $r_{\rm BH}/d_{\rm foc}\ll1$，并考虑列车整体的强场环境。
-
-仅为比较第五节的标度，取 $\xi=2$、$m=1$、$H_{\rm in}=0$，从静止出发且不设速度上限，得到
+若采用同一历元的球对称临界关系作尺度换算，小黑洞的能量及其对参考中心的局部弱场加速度幅值为
 
 $$
-a_{\rm drive}(a)=\frac{4\gamma_g(a)f_{\rm asym}E_{\rm train}(a)}{K(a)d_{\rm foc}^2}
-=\frac{2f_{\rm asym}c^2 R}{K(a)d_{\rm foc}^2},\qquad
-t_{\rm acc}(a)=\sqrt{\frac{2L}{a_{\rm drive}(a)}}
-=\frac{d_{\rm foc}}R\sqrt{\frac{K(a)LR}{f_{\rm asym}c^2}}.
+E_{\rm s}(a)=\frac{c^2r_{\rm BH}}{2\gamma_g(a)},\qquad
+g_{\rm foc}\simeq\frac{\gamma_g(a)E_{\rm s}(a)}{(R-r_{\rm BH})^2}
+=\frac{c^2r_{\rm BH}}{2(R-r_{\rm BH})^2}.
 $$
 
-能量与场强在这个时间表达式中相消，依赖两处使用同一个历元的球对称能量定标。该时间是指定匀加速方程的外推。若采用单层 $2c$ 的速度上限，$L/(2c)=0.5$ 年是穿行时间的下限，从静止出发还需计入加速。
+$E_{\rm s}$ 与 $E_{\rm train}$ 各有对应尺度。半径越小，小黑洞占用的空间越小，参考中心处的局部加速度也越小。在 $r_{\rm BH}\ll R$ 时，$g_{\rm foc}\simeq c^2r_{\rm BH}/(2R^2)$。测量点处于小黑洞外还要求 $r_{\rm BH}<R/2=0.25\ \mathrm m$；使用弱场近似需要 $r_{\rm BH}/d_{\rm foc}\ll1$，并须考虑列车整体所处的环境。
 
-### 3. 数值对照
+在第五节的指定运动方程下，取 $\xi=2$、$m=1$、$H_{\rm in}=0$，从静止出发且不设速度上限，形式穿行时间随所选半径变化：
 
-取今日能量定标 $E_{\rm train}(1)\simeq3.0256\times10^{43}\ \mathrm J$，$2F_z(1)L\simeq2.8625\times10^{59}\ \mathrm J$。用 $d_{\rm foc}=0.495\ \mathrm m$ 计算 $1\%$ 聚焦的形式时间。表中转折点、今日与等幂点的 $K$ 取历史曲线数值。
+$$
+a_{\rm drive}=\frac4{K(a)}g_{\rm foc},\qquad
+t_{\rm acc}=\sqrt{\frac{2L}{a_{\rm drive}}}
+=(R-r_{\rm BH})\sqrt{\frac{K(a)L}{c^2r_{\rm BH}}}.
+$$
 
-| 对照位置 | $K$ | 末态参考储能 $E_{\rm build}$ | 壁面参考能量 $E_{\rm wall}$ | $1\%$ 聚焦形式时间 |
-| :--- | :--- | :--- | :--- | :--- |
-| 转折点 | $0.5000$ | $4.294\times10^{59}\ \mathrm J$ | $1.431\times10^{59}\ \mathrm J$ | $1.606\ \mathrm s$ |
-| 今日 DES-Dovekie 对照 | $0.4241$ | $1.517\times10^{57}\ \mathrm J$ | $1.214\times10^{59}\ \mathrm J$ | $1.479\ \mathrm s$ |
-| 两种体积标度等幂 | $1/6$ | $7.325\times10^{48}\ \mathrm J$ | $4.771\times10^{58}\ \mathrm J$ | $0.927\ \mathrm s$ |
-| 晚期参数示例 | $0.0500$ | $1.247\times10^{45}\ \mathrm J$ | $1.431\times10^{58}\ \mathrm J$ | $0.508\ \mathrm s$ |
+本算例保留 $r_{\rm BH}$ 为设计参数。若采用单层 $2c$ 的速度上限，$L/(2c)=0.5$ 年是穿行时间的下限。
+
+### 3. 能量数值对照
+
+取今日能量定标 $E_{\rm train}(1)\simeq3.0256\times10^{43}\ \mathrm J$，$2F_z(1)L\simeq2.8625\times10^{59}\ \mathrm J$。两列对应隧道参考储能和壁面记账能量。表中转折点、今日与等幂点的 $K$ 取历史曲线数值。
+
+| 对照位置 | $K$ | 末态参考储能 $E_{\rm build}$ | 壁面参考能量 $E_{\rm wall}$ |
+| :--- | :--- | :--- | :--- |
+| 转折点 | $0.5000$ | $4.294\times10^{59}\ \mathrm J$ | $1.431\times10^{59}\ \mathrm J$ |
+| 今日 DES-Dovekie 对照 | $0.4241$ | $1.517\times10^{57}\ \mathrm J$ | $1.214\times10^{59}\ \mathrm J$ |
+| 两种体积标度等幂 | $1/6$ | $7.325\times10^{48}\ \mathrm J$ | $4.771\times10^{58}\ \mathrm J$ |
+| 晚期参数示例 | $0.0500$ | $1.247\times10^{45}\ \mathrm J$ | $1.431\times10^{58}\ \mathrm J$ |
