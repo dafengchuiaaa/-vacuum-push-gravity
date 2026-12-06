@@ -265,10 +265,10 @@ $$
 \qquad
 \frac{h_{\rm varG}(z)}{h_{\rm constG}(z)}
 =\frac{d_L^{\rm EM}(z)}{d_L^{\rm GW}(z)}
-=\sqrt{\frac{K_{\rm bg}(z)}{K_{\rm bg}(1)}} .
+=\sqrt{\frac{K_{\rm bg}(1)}{K_{\rm bg}(z)}} .
 $$
 
-后一等式要求源的本征应变与标准警笛内禀振幅相同。分母不能写成 $K(1)/K(z)$。[强透镜时间延迟](2026-12-06-boss-questions.md#第二十四题强引力透镜时间延迟) · [标准警笛](2026-12-06-follow-up-questions.md#第十五题引力波振幅阻尼与标准警笛距离比) · [纳赫兹引力波背景](2026-12-06-boss-questions.md#第二十八题纳赫兹随机引力波背景)
+应变比固定源本征振幅与电磁光度距离，等于引力波距离比的倒数。[强透镜时间延迟](2026-12-06-boss-questions.md#第二十四题强引力透镜时间延迟) · [标准警笛](2026-12-06-follow-up-questions.md#第十五题引力波振幅阻尼与标准警笛距离比) · [纳赫兹引力波背景](2026-12-06-boss-questions.md#第二十八题纳赫兹随机引力波背景)
 
 ### 线性增长与巡天窗口
 
@@ -282,7 +282,7 @@ f=\frac{D'}{D},\qquad
 S_8=\sigma_{8,0}\sqrt{\frac{\Omega_{m,0}}{0.3}}.
 $$
 
-若比较同一势阱的增长响应，可定义 $\mathcal F_K(z)=[K_{\rm bg}(z)/K_{\rm bg}(1)]\,D_{\rm model}(z)/D_\Lambda(z)$。不同巡天对局域场强的采样可参数化为
+式中 $\Omega_m(a)=8\pi G_{\rm bg}(a)\bar\rho_m(a)/(3H^2(a))$，$\bar\rho_m$ 为物质质量密度。背景与泊松源共用 $G_{\rm bg}(a)$ 时，显式耦合乘子在源项中约掉。若比较同一势阱的增长响应，可定义 $\mathcal F_K(z)=[K_{\rm bg}(z)/K_{\rm bg}(1)]\,D_{\rm model}(z)/D_\Lambda(z)$。不同巡天对局域场强的采样可参数化为
 
 $$
 \langle K\rangle_{\rm survey}
@@ -293,7 +293,7 @@ S_8^{\rm app,\,survey}\propto
 D_{\rm model}(z_{\rm eff}).
 $$
 
-最后一项是窗口响应的工作参数化，不是已拟合的普适定律；比例系数须用同一规范、窗口和探针响应标定。[$S_8$ 观测分叉](2026-12-06-boss-questions.md#s8-branching) · [红移空间畸变](2026-12-06-follow-up-questions.md#第十三题红移空间畸变与引力滑移)
+各巡天的窗口按 $\iint dz\,d\Phi_b\,W_{\rm survey}(z,\Phi_b)=1$ 归一化。最后一项是窗口响应的工作参数化，不是已拟合的普适定律；比例系数须用同一规范、窗口和探针响应标定。[$S_8$ 观测分叉](2026-12-06-boss-questions.md#s8-branching) · [红移空间畸变](2026-12-06-follow-up-questions.md#第十三题红移空间畸变与引力滑移)
 
 ### 局域势井与坍缩标度
 
