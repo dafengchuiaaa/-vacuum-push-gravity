@@ -475,7 +475,16 @@ $$
 
 **本块字符注释。** $a_{\rm dir}$ 为 GeV，$\Sigma_E,\Sigma_m$ 为 GeV³，$\kappa_E,\kappa_m$ 为 GeV⁻³，$\gamma_g,G$ 为 GeV⁻²，$\mathbf g$ 为 GeV。$\kappa_E\Sigma_E$ 与 $\kappa_m\Sigma_m$ 均无量纲，故指数项合法。
 
-减弱量的二阶展开为 $a_{\rm dir,0}-a_{\rm dir}=\gamma_g\Sigma_E-q_{\rm sh}\Sigma_E^2+O(a_{\rm dir,0}(\kappa_E\Sigma_E)^3)$，其中 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$，故 $\kappa_E=2q_{\rm sh}/\gamma_g$、$a_{\rm dir,0}=\gamma_g^2/(2q_{\rm sh})$。若另假设 $a_{\rm dir,0}=b_{\rm vac}\varepsilon_{\rm vac}$，则 $\varepsilon_{\rm vac}=\gamma_g/(b_{\rm vac}\kappa_E)$。再令此真空能以 GR 常数项引力化，得到 $\Lambda=8\pi\gamma_g^2/(c^2b_{\rm vac}\kappa_E)$。量纲上，$\gamma_g$ 为 GeV⁻²，$b_{\rm vac}$ 为 GeV⁻³，$\kappa_E$ 为 GeV⁻³，故右侧为 GeV²，与 $\Lambda$ 一致。$q_{\rm sh}$ 的单位为 GeV⁻⁵。这一步尚无独立定标，具体指数衰减律已弃用。[原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md)
+减弱量的二阶展开为 $a_{\rm dir,0}-a_{\rm dir}=\gamma_g\Sigma_E-q_{\rm sh}\Sigma_E^2+O(a_{\rm dir,0}(\kappa_E\Sigma_E)^3)$，其中 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$，故 $\kappa_E=2q_{\rm sh}/\gamma_g$、$a_{\rm dir,0}=\gamma_g^2/(2q_{\rm sh})$。$q_{\rm sh}$ 的单位为 GeV⁻⁵。
+
+旧模型另假设背景方向推力与真空能量密度成正比。由 $\gamma_g=a_{\rm dir,0}\kappa_E$，在给定衰减系数时，斥力场强也与真空能量密度成正比。沿用线性响应中用 $\chi$ 表示响应系数的惯例，记 $\chi_{\rm vac}$ 为**单位真空能量密度对应的斥力场强**。
+
+$$
+\gamma_g=\chi_{\rm vac}\varepsilon_{\rm vac},\qquad
+\varepsilon_{\rm vac}=\frac{\gamma_g}{\chi_{\rm vac}}.
+$$
+
+$\chi_{\rm vac}$ 的自然单位为 GeV⁻⁶，SI 单位为 $\mathrm{m^2\,s^2/kg^2}$。若再将此真空能按 GR 宇宙学常数项计入，得到 $\Lambda=8\pi\gamma_g^2/(c^2\chi_{\rm vac})$，单位为 GeV²。$\chi_{\rm vac}$ 尚无独立定标。[原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md#3-从背景推力走到宇宙学常数) · [线性响应记号](https://edu.itp.phys.ethz.ch/hs10/stat/lecture_notes.pdf#page=114)
 
 **两源四状态。** $\Sigma_{m,1}$、$\Sigma_{m,2}$ 是两源沿同一方向的质量柱密度，$\Sigma_{m,b}$ 是固定背景。$g_z$ 是朝源实验轴的分量。
 
@@ -525,7 +534,8 @@ $$
 | $n_{\dot V},n_{\rm resp},g_{\rm pk},b_{\rm pk},z_{\rm pk}$ | 背景幂指数、固定驱动响应指数、自由峰位偏移、斜率、峰位红移 | 均为无量纲 | 幂律原用 $n,m$，自由峰位原用 $g,b$ |
 | $x_V,C_X,C_m,\beta_{\rm push},y,s_{\rm drv}$ | 体积增长比、齐次项系数、物质项系数、推力比、归一化储能密度、归一化驱动 | 均为无量纲 | $C_Xa^{-3}$ 为被移除的早期齐次分量 |
 | $\Gamma,\Gamma_0,\Gamma_{\rm eff},\gamma_{\rm rel},f_{\rm load},\Theta$ | 常数弛豫率、载荷率尺度、有效率、无量纲率、储能载荷比例、膨胀标量 | GeV、GeV、GeV、无量纲、无量纲、GeV | 载荷 $F$ 改为 $f_{\rm load}$；今天有效率为 $\Gamma_0 f_{\rm load}(0)$ |
-| $a_{\rm dir},a_{\rm dir,0},b_{\rm vac}$ | 方向推力、背景方向推力、背景推力与能量密度比例 | GeV、GeV、GeV⁻³（sr 无量纲） | $A,A_0,b$ |
+| $a_{\rm dir},a_{\rm dir,0}$ | 方向推力、背景方向推力，均按单位惯性质量和单位立体角计 | GeV、GeV | $A,A_0$ |
+| $\chi_{\rm vac}$ | 旧模型中单位真空能量密度对应的斥力场强 | GeV⁻⁶ | [原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md#3-从背景推力走到宇宙学常数) |
 | $\Sigma_E,\Sigma_m,\Sigma_\perp,\kappa_E,\kappa_m,\Delta g_z$ | 能量柱密度、质量柱密度、薄盘面密度、能量/质量衰减系数、四状态交叉加速度 | GeV³、GeV³、GeV³、GeV⁻³、GeV⁻³、GeV | $\Sigma,C,\sigma_i,\kappa,h,D_z$ |
 | $q_{\rm sh}$ | 指数衰减二阶项系数 | GeV⁻⁵ | 原式未列入符号表；满足 $q_{\rm sh}=a_{\rm dir,0}\kappa_E^2/2$；勿与减速参数 $q$ 混用 |
 | $R_i,t_i,d_i,\rho_i,L_i,\mu,\theta,\theta_*,M_i,g_{i,\rm lin}$ | 盘半径、厚度、中心距、密度、射线路径、方向余弦、极角、共同半角、盘质量、线性加速度 | GeV⁻¹、GeV⁻¹、GeV⁻¹、GeV⁴、GeV⁻¹、无量纲、无量纲、无量纲、GeV、GeV | $\Sigma_{\perp,i}=\rho_i t_i$ 为面密度 |
