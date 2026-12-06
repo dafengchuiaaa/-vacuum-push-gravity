@@ -71,14 +71,14 @@ $$
 
 | 字符 | 含义 | 量纲或单位 |
 |---|---|---|
-| $\mathbf x,\mathbf y$ | 探测器位置、源积分点位置 | m |
+| $\mathbf x,\mathbf y$ | 探测器位置、源积分点位置 | GeV⁻¹ |
 | $\hat{\mathbf n},s$ | 从探测器指向源的单位方向、沿射线的距离 | 无量纲、GeV⁻¹ |
 | $\varepsilon_{\rm tot},\varepsilon_{\rm vac},\delta\varepsilon$ | 总能量密度、均匀背景密度、源超额能量密度 | GeV⁴ |
 | $\Sigma_E$ | 沿射线的能量柱密度 | GeV³ |
-| $\Delta E$ | 源区超额总能量 | J |
+| $\Delta E$ | 源区超额总能量 | GeV |
 | $\mathbf g_{\rm lin}$ | 线性极限引力加速度 | GeV |
 | $\gamma_g,G,c$ | 斥力场强、牛顿引力耦合、光速 | GeV⁻²、GeV⁻²、1 |
-| $d^3y$ | 源空间体积微元 | m³ |
+| $d^3y$ | 源空间体积微元 | GeV⁻³ |
 
 对近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码的超额能量主要是静质量能 $\Delta E\simeq Mc^2$，因此可用扭秤的 $GM/r^2$ 定标：
 
@@ -147,9 +147,9 @@ M_X=U/c^2,\quad 0\le\varepsilon_X\le U_{\max}/V,\quad U/\dot V=\varepsilon_X/(3H
 \end{gathered}
 $$
 
-**本块字符注释。** 点号表示对共动固有时间 $t$（GeV⁻¹）求导；$H,H_0$ 为 GeV；$E,q,\eta_X,\alpha_X$ 无量纲；$\mathcal A_{\rm bg}$ 为 GeV²；$V,V_0$ 为 GeV⁻³；$U,U_{\max}$ 为 GeV；$M_X$ 为 GeV；$\varepsilon_X$ 为 GeV⁴。$U/\dot V$ 的单位为 GeV⁻²，与 $\varepsilon_X/(3H)$ 一致。
+**本块字符注释。** 点号表示对共动固有时间 $t$（GeV⁻¹）求导；$H,H_0$ 为 GeV；$E,q,\eta_X,\alpha_X$ 无量纲；$\mathcal A_{\rm bg}$ 为 GeV²；$V,V_0$ 为 GeV⁻³；$U,U_{\max}$ 为 GeV；$M_X$ 为 GeV；$\varepsilon_X$ 为 GeV⁴。$U/\dot V$ 的单位为 GeV³，与 $\varepsilon_X/(3H)$ 一致。
 
-转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 kg/m 计。
+转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 GeV² 计。
 
 **变 $G$ 主线的最小背景写法。** 令 $g(a)\equiv G(a)/G_0$、$R_X(a)\equiv\varepsilon_X(a)/\varepsilon_{X,0}$，则平直背景应写为
 
@@ -406,7 +406,7 @@ y=\varepsilon_X/\varepsilon_{\rm crit,0},\quad s=\sigma_{\rm drive}/\varepsilon_
 \end{gathered}
 $$
 
-**本块字符注释。** $U$ 为 GeV，$\varepsilon_X,\sigma_{\rm drive},p_X$ 为 GeV⁴；$\dot U$ 为 GeV²，$\dot V$ 为无量纲；$\Gamma,\Gamma_{\rm eff},H,\Theta$ 为 GeV；$f_{\rm load},\gamma_{\rm rel},y,s,E,\Omega_{m,0},\Omega_{k,0},x$ 均无量纲。$dy/dx$ 与 $3s$ 均无量纲。
+**本块字符注释。** $U$ 为 GeV，$\varepsilon_X,\sigma_{\rm drive},p_X$ 为 GeV⁴；$\dot U$ 为 GeV²，$\dot V$ 为 GeV⁻²；$\Gamma,\Gamma_{\rm eff},H,\Theta$ 为 GeV；$f_{\rm load},\gamma_{\rm rel},y,s,E,\Omega_{m,0},\Omega_{k,0},x$ 均无量纲。$dy/dx$ 与 $3s$ 均无量纲。
 
 上式归一化常数模型的无辐射背景有 $E^2=\Omega_{m,0}a^{-3}+\Omega_{k,0}a^{-2}+y$、早期有限分支 $y\to s$，去除 $H\gg\Gamma$ 时的近似齐次分量 $C_Xa^{-3}$。恒定 $\Gamma$ 时的弛豫时间为 $\Gamma^{-1}$，累积贡献乘 $e^{-\Gamma\Delta t}$。从红移 $2.33$ 到今天的密度降幅为 $\delta_X=1-\varepsilon_X(z=0)/\varepsilon_X(z=2.33)$。
 
