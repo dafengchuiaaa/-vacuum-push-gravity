@@ -224,7 +224,8 @@ $$
 \begin{gathered}
 a=(1+z)^{-1},\qquad
 \frac{G_{\rm bg}(a)}{G_0}=\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)},\qquad
-\frac{G_{\rm bg}(1)}{G_{\rm loc}}=K_{\rm bg}(1),\\
+\frac{G_{\rm bg}(1)}{G_{\rm loc}}=\frac{K_{\rm bg}(1)}{K_{\rm loc}(1)}
+\quad\text{（共用 }G_{\max}\text{）},\\
 \frac{H^2(a)}{H_0^2}
 =\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)}
 \left[\Omega_{m,0}a^{-3}+(1-\Omega_{m,0})R_X(a)\right],\\
@@ -234,7 +235,7 @@ a=(1+z)^{-1},\qquad
 \end{gathered}
 $$
 
-$H_{K(1)}$ 表示保持同一密度历史、仅把该历元耦合按今日 $K(1)$ 缩放时的对照。若早期处于 $K_z\equiv1$ 平台，则
+这里 $K_{\rm loc}(1)$ 是今日局域定标环境的场强系数。共用 $G_{\max}$ 且该环境取精确饱和 $K_{\rm loc}(1)=1$ 时，背景与局域耦合之比才简化为 $K_{\rm bg}(1)$。$H_{K(1)}$ 表示保持同一密度历史、仅把该历元耦合按今日 $K(1)$ 缩放时的对照。若早期处于 $K_z\equiv1$ 平台，则
 
 $$
 \xi_H\equiv\frac{H_{\rm early}}{H_{K(1)}}=K_{\rm bg}(1)^{-1/2}>1,
