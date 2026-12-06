@@ -15,19 +15,32 @@
 
 > **单位制**：符号总表与主公式采用 $c=\hbar=1$，能量以 GeV 计。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿引力耦合 $[G]=\mathrm{GeV}^{-2}$；自然单位下数值相同，但物理概念不同。正文中的观测值保留 km、eV、Hz、SI 等实用单位，便于与原始数据对照。
 
+## 有界 K 公式
+
+在 $0<K<1$ 内，用对数赔率表示有界系数：
+$$
+\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K}.
+$$
+取对数赔率随对数尺度均匀变化，令 $K(a_K)=1/2$，则
+$$
+\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K},\qquad
+K(a)=\frac{1}{1+(a/a_K)^{n_K}}.
+$$
+$K$ 取值 0 至 1。第一式在 $K\to0$、$K\to1$ 时分别趋于负、正无穷。[有界 K 原式](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+
 ## 00 / 快速入口
 
 | 模块 | 内容 | 直达 |
 |---|---|---|
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
-| 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、相对强度 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
+| 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、状态系数 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
 | 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
-| $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与原点密度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
+| $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
 | 六道续题 | 局域场强与太阳系约束、早期热史、超新星、增长、ISW 与标准警笛；附分类目录 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
 | 进阶与新增观测检验 | 理论骨架、早期宇宙、距离几何、结构各向异性与高能传播，共十九题；附分类目录 | [第十六至第三十四题](research/2026-12-06-boss-questions.md) |
-| 观测接口公式 | 早期标度、距离与传播、增长窗口、局域坍缩及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
-| 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
+| 观测接口公式 | 距离与传播、结构增长及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
+| 独立脚本 | 单超新星对照与径向 BAO 反推 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
 
 ## 01 / 一句话模型
@@ -41,9 +54,9 @@
 \qquad c=\hbar=1 .
 \]
 
-$\gamma_g(a)$ 是**斥力场强**，$K(a)$ 是同一场强的无量纲表示，$G(a)=c^2\gamma_g(a)$ 是**引力强度**。按零场强为 0、参考最大场强为 1 的线性归一化，$K(a)=\gamma_g(a)/\gamma_{g,\max}$。因此 $G(a)/G_0=K(a)/K(1)$。点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
+**$K$ 是取值为 $0\le K\le1$ 的无量纲系数。上面的有界曲线给出 $K$ 随尺度 $a$ 的变化。** 引力强度按 $G(a)=c^2\gamma_g(a)$ 换算。点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
 
-均匀的背景推力在各方向相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙学部分研究同一斥力场怎样进入背景膨胀。已有宇宙学距离拟合采用恒定 $G=G_0$ 的对照实现，并配合观测定标的 $\Lambda$ 与冷暗物质；该对照近似不等于理论假定 $G$ 恒定。v2.2 保留为中子星强场支线。
+均匀的方向推力在静态弱场的净力积分中相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙膨胀用同一历元的背景场强与总能量密度。
 
 既有储能对照采用无量纲状态系数 $K$ 的有界模型，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
 
@@ -55,7 +68,7 @@ $\gamma_g(a)$ 是**斥力场强**，$K(a)$ 是同一场强的无量纲表示，$
 
 ### 宇宙学观测对照与定标
 
-现有距离拟合为隔离储能效应，暂冻牛顿引力常数为今日实测值 $G_0$，采用局部洛伦兹不变性和张量波速 $c_T\equiv c$，保留暗物质。一般历元的理论关系仍为 $G(a)=c^2\gamma_g(a)$；把 $G(a)$ 写入背景动力学还需给出与守恒相容的变 $G$ 场方程。宇宙学常数 $\Lambda\simeq1.18\times10^{-52}\,\mathrm{m^{-2}}$ 暂由观测定标。普朗克尺度与宇宙尺度可给出约 $10^{-122}$ 的无量纲比值；从真空动力学推导该数值及其与 $\Lambda$ 的归一化关系仍未完成。
+历史距离对照固定 $G=G_0$，其常数背景采用观测定标的 $\Lambda$。后来的晚期距离、增长和早期热史试算采用了已撤回的场强换算，结果留在提交历史。现行背景保留 $G(a)=c^2\gamma_g(a)$。
 
 ### 中子星支线 v2.2：有质量 DEF 的最小作用量
 

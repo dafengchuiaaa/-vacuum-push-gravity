@@ -15,7 +15,7 @@
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
 > [!IMPORTANT]
-> **$\gamma_g(a)$ 是斥力场强，$K(a)$ 是同一场的相对强度，$G(a)$ 是引力强度。**
+> **有界系数 $K$ 取值为 $0\le K\le1$。** 取对数赔率随对数尺度均匀变化时，$K(a)=[1+(a/a_K)^{n_K}]^{-1}$。引力强度为 $G(a)=c^2\gamma_g(a)$。[有界 K 原式](2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
 >
 > $$
 > \Delta E=Mc^2,\qquad
@@ -32,14 +32,14 @@
 
 | 类别 | 主要内容 | 阅读入口 |
 |---|---|---|
-| 变 $G$ 理论主线 | 斥力场强 $\gamma_g(a)$、相对强度 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [场强换算](#场强与相对强度的换算)、[弱场定标](#弱场引力定标) |
+| 变 $G$ 理论主线 | 斥力场强 $\gamma_g(a)$、状态系数 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [场强换算](#场强与相对强度的换算)、[弱场定标](#弱场引力定标) |
 | 当前观测对照 | 已有距离拟合暂冻为恒定 $G=G_0$，并采用观测定标的 $\Lambda$ 与冷暗物质；这是对照实现，不是变 $G$ 理论本身 | [README](../README.md)、[背景能量账](2026-12-04-space-field.md) |
 | 既有储能对照 | 有界状态系数 $K(a)$、储能刻度 $\eta_X=2K$、密度曲线、距离与增长预测；数值结果目前属于恒定 $G$ 对照 | [有界 $K$](2026-12-06-bounded-k.md) |
 | 强场支线 | v2.2 有质量 DEF 标量—张量理论、中子星静态算例与观测边界 | [README 中子星支线](../README.md#中子星支线-v22有质量-def-的最小作用量) |
 | 开放猜想 | 自由态/束缚相转移、真空相变壳、暗成分能量交换 | [空间场骨架](2026-12-04-space-field.md)、[README 开放猜想](../README.md#open-questions) |
 | 历史拟合档案 | 驱动—弛豫、自由峰位、体积增长幂律、动态推力、方案 A、变 $G$ 组合 | [历史模型附录](#附录历史模型与文献对照) |
 | 局域弱场档案 | 指数衰减律、四状态差分、双圆盘与日食条件上限；指数律已弃用 | [弱场叠加](../weak-field-superposition.md) |
-| 复算资产 | 双盘脚本与 SVG、单超新星对照脚本、变 $G$ BAO 核查脚本；原始多维拟合脚本未纳入本仓库 | [双盘脚本](../dual_disk.py)、[单星脚本](supernova_check.py)、[变 $G$ 脚本](variable_g_check.py) |
+| 复算资产 | 双盘脚本与 SVG、单超新星对照脚本、历史 BAO 复算脚本；原始多维拟合脚本未纳入本仓库 | [双盘脚本](../dual_disk.py)、[单星脚本](supernova_check.py)、[径向 BAO 反推](variable_g_check.py) |
 | 交接与题库 | 会话交接与第一至第三十四题“小题狂做”；各卷均附分类目录 | [12 月 6 日交接](2026-12-06-handoff.md)、[小题狂做](2026-12-06-nine-questions.md)、[进阶题](2026-12-06-boss-questions.md) |
 
 ## 符号统一约定与核查结论
@@ -90,19 +90,19 @@ $$
 
 其中 $r$ 为源心到探测器的距离（GeV⁻¹），$M$ 为普通砝码质量（GeV），$\Delta E\simeq Mc^2$ 为超额能量（GeV）；$|\mathbf g|$ 为加速度幅值（GeV）。由 $|\mathbf g|=\gamma_g(a)\Delta E/r^2$ 可得 $\gamma_g(a)=|\mathbf g|r^2/\Delta E$，单位为 GeV⁻²；$G(a)=\gamma_g(a)c^2$ 在自然单位下与 $\gamma_g(a)$ 同单位、同数值。
 
-$G(a)=\gamma_g(a)c^2$ 给出同一历元的换算，今天的斥力场强 $\gamma_g(1)$ 用弱场测量定标，并由此得到 $G_0=G(1)$。指数衰减律及真空密度比例假设见[历史附录](#视线指数衰减与双圆盘)。[能量推力原始推导](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/4b65e9c/README.md#1-由总能量分布计算净推力)
+$G=c^2\gamma_g$ 适用于同一环境。扭秤定标其所处环境的场强，今日背景场强另行定标。
 
 ## 场强与相对强度的换算
 
-以零场强作为 $K=0$，以同一场的参考最大强度 $\gamma_{g,\max}$ 作为 $K=1$，按线性归一化写成
+**$K$ 是取值为 $0\le K\le1$ 的无量纲系数。场强与 $K$ 的换算以用户原式为准。**
 
 $$
-K(a)=\frac{\gamma_g(a)}{\gamma_{g,\max}},\qquad
-\gamma_g(a)=\gamma_{g,\max}K(a),\qquad
-G(a)=c^2\gamma_{g,\max}K(a).
+G_{\rm bg}(a)=c^2\gamma_{g,\rm bg}(a),\qquad
+\frac{G_{\rm bg}(a)}{G_0}=\frac{\gamma_{g,\rm bg}(a)}{\gamma_{g,\rm bg}(1)},\qquad
+G_0=G_{\rm bg}(1).
 $$
 
-$\gamma_{g,\max}$ 与 $\gamma_g$ 同单位。一旦采用这套归一化，可用今天的定标写出 $G(a)/G_0=\gamma_g(a)/\gamma_g(1)=K(a)/K(1)$，其中 $K(1)>0$。用于场强演化的 $K(a)$ 参数需按同一个模型确定。
+局域场强与宇宙背景的映射仍待建立。
 
 ## 有界剩余强度与密度峰
 
@@ -165,15 +165,14 @@ $$
 
 转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 GeV² 计；换算到实用单位为 $1\ \mathrm{GeV}^2=9.03\times10^{-12}\ \mathrm{kg/m}$。
 
-**平直背景的条件代入。** 若所采用的场方程允许写成 $H^2=(8\pi/3)\gamma_g(a)\varepsilon_{\rm tot}(a)$，用同一场强的归一化可写成
-
+**平直背景的计算式。**
 $$
+H^2(a)=\frac{8\pi}{3}\gamma_{g,\rm bg}(a)\varepsilon_{\rm tot}(a),\qquad
 \frac{H^2(a)}{H_0^2}
-=\frac{K(a)}{K(1)}
- \frac{\varepsilon_{\rm tot}(a)}{\varepsilon_{\rm tot}(1)} .
+=\frac{\gamma_{g,\rm bg}(a)}{\gamma_{g,\rm bg}(1)}
+ \frac{\varepsilon_{\rm tot}(a)}{\varepsilon_{\rm tot}(1)}.
 $$
-
-右侧的总能量密度取所用模型实际给出的总量。这一步是对所列背景式的代入。完整变 $G$ 动力学还需说明能量守恒及早期演化。径向 BAO 的绝对观测量是 $H(z)r_d$，曲线形状给定后仍须另定绝对尺度。
+总密度按实际计入的能量逐项记账。完整动力学还需确定各成分的演化与交换。
 
 **标准 GR 背景对照与既有拟合的计算式。** 这一组方程采用恒定 $G=G_0$，是现有距离拟合的对照实现，不是变 $G$ 理论主线。$\rho_i$ 是质量密度或质量当量密度，$\varepsilon_i=\rho_i c^2$ 是能量密度。下式总量包含所有引力源，真空项只计一次，曲率项独立列出。
 
@@ -220,30 +219,7 @@ $$
 
 ### 背景定标与早期膨胀响应
 
-$$
-\begin{gathered}
-a=(1+z)^{-1},\qquad
-\frac{G_{\rm bg}(a)}{G_0}=\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)},\qquad
-\frac{G_{\rm bg}(1)}{G_{\rm loc}}=\frac{K_{\rm bg}(1)}{K_{\rm loc}(1)}
-\quad\text{（共用 }G_{\max}\text{）},\\
-\frac{H^2(a)}{H_0^2}
-=\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)}
-\left[\Omega_{m,0}a^{-3}+(1-\Omega_{m,0})R_X(a)\right],\\
-\frac{dK}{d\ln a}=-n_KK(1-K),\qquad
-\frac{H(a)}{H_{K(1)}(a)}
-=\sqrt{\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)}} .
-\end{gathered}
-$$
-
-这里 $K_{\rm loc}(1)$ 是今日局域定标环境的场强系数。若另外取共用 $G_{\max}$ 与实验室 $K_{\rm loc}(1)=1$，则耦合之比简化为 $K_{\rm bg}(1)$。这是第十题分支 A 的未经验证定标，局域时间漂移仍待确定。$H_{K(1)}$ 表示保持同一密度历史、仅把该历元耦合按今日 $K(1)$ 缩放时的对照。若早期处于 $K_z\equiv1$ 平台，则
-
-$$
-\xi_H\equiv\frac{H_{\rm early}}{H_{K(1)}}=K_{\rm bg}(1)^{-1/2}>1,
-\qquad
-\frac{G_{\rm early}}{G_0}=K_{\rm bg}(1)^{-1}.
-$$
-
-这里 $K_{\rm bg}(1)$、$R_X$、$E$、$\xi_H$ 均无量纲。固定辐射能量密度时 $H_{\rm early}(T)=\xi_H\sqrt{8\pi G_0\varepsilon_{\rm rad}(T)/(3c^2)}$；固定其他输入时 $k_D\propto H^{1/2}$、$r_d\propto H^{-1}$、$T_f\propto\xi_H^{1/3}$。后三项是条件缩放，有限历元须保留完整 $K(a)$ 与热史。[早期核合成与声视界](2026-12-06-follow-up-questions.md#第十一题早期高引力下的核合成与声视界) · [CMB $\mu$ 畸变](2026-12-06-boss-questions.md#第二十一题cmb-mu-谱畸变) · [BBN 与锂-7](2026-12-06-boss-questions.md#第三十三题原初核合成与锂-7-问题)
+同一历元的引力与场强按上述公式换算。早期 $H(a)$ 需要该历元的背景场强与总能量密度；核合成和拖曳还需相应热史。[第十一题](2026-12-06-follow-up-questions.md#只用模型原式能确定的量)
 
 ### 距离积分与传播响应
 
@@ -257,15 +233,13 @@ D_{\Delta t}=(1+z_l)\frac{D_lD_s}{D_{ls}}.
 \end{gathered}
 $$
 
-在固定源内禀振幅与标准警笛口径下，正摩擦传播给出
+在均匀张量传播对照中，若振幅按 $(aM_{m eff})^{-1}$ 衰减，则
 
 $$
-\frac{d_L^{\rm GW}(z)}{d_L^{\rm EM}(z)}
-=\sqrt{\frac{K_{\rm bg}(z)}{K_{\rm bg}(1)}}>1,
+\frac{d_L^{\rm GW}(z)}{d_L^{\rm EM}(z)}=\frac{M_{\rm eff}(0)}{M_{\rm eff}(z)},
 \qquad
 \frac{h_{\rm varG}(z)}{h_{\rm constG}(z)}
-=\frac{d_L^{\rm EM}(z)}{d_L^{\rm GW}(z)}
-=\sqrt{\frac{K_{\rm bg}(1)}{K_{\rm bg}(z)}} .
+=\frac{d_L^{\rm EM}(z)}{d_L^{\rm GW}(z)}.
 $$
 
 应变比固定源本征振幅与电磁光度距离，等于引力波距离比的倒数。[强透镜时间延迟](2026-12-06-boss-questions.md#第二十四题强引力透镜时间延迟) · [标准警笛](2026-12-06-follow-up-questions.md#第十五题引力波振幅阻尼与标准警笛距离比) · [纳赫兹引力波背景](2026-12-06-boss-questions.md#第二十八题纳赫兹随机引力波背景)
@@ -282,52 +256,14 @@ f=\frac{D'}{D},\qquad
 S_8=\sigma_{8,0}\sqrt{\frac{\Omega_{m,0}}{0.3}}.
 $$
 
-式中 $\Omega_m(a)=8\pi G_{\rm bg}(a)\bar\rho_m(a)/(3H^2(a))$，$\bar\rho_m$ 为物质质量密度。背景与泊松源共用 $G_{\rm bg}(a)$ 时，显式耦合乘子在源项中约掉。若比较同一势阱的增长响应，可定义 $\mathcal F_K(z)=[K_{\rm bg}(z)/K_{\rm bg}(1)]\,D_{\rm model}(z)/D_\Lambda(z)$。不同巡天对局域场强的采样可参数化为
-
-$$
-\langle K\rangle_{\rm survey}
-=\iint dz\,d\Phi_b\,W_{\rm survey}(z,\Phi_b)K(z,\Phi_b),
-\qquad
-S_8^{\rm app,\,survey}\propto
-\left\langle\frac{K(z,\Phi_b)}{K_{\rm bg}(1)}\right\rangle_{\rm survey}
-D_{\rm model}(z_{\rm eff}).
-$$
-
-各巡天的窗口按 $\iint dz\,d\Phi_b\,W_{\rm survey}(z,\Phi_b)=1$ 归一化。最后一项是窗口响应的工作参数化，不是已拟合的普适定律；比例系数须用同一规范、窗口和探针响应标定。[$S_8$ 观测分叉](2026-12-06-boss-questions.md#s8-branching) · [红移空间畸变](2026-12-06-follow-up-questions.md#第十三题红移空间畸变与引力滑移)
-
-### 局域势井与坍缩标度
-
-在球对称弱场、局域耦合可写为 $G_{\rm loc}(r)=G_{\max}K(r)$ 时，
-
-$$
-\frac{v^2(r)}{r}=\frac{G_{\max}K(r)[M_b(r)+M_{\rm DM}(r)]}{r^2},
-\qquad
-\frac{\partial K}{\partial|\Phi_b|}>0 .
-$$
-
-固定平均密度与声速时，早期背景相对今日背景的标度为
-
-$$
-t_{\rm ff}\propto(G\bar\rho)^{-1/2}
-\ \Longrightarrow\ \
-\frac{t_{\rm ff,early}}{t_{\rm ff,G_0}}=\sqrt{K_{\rm bg}(1)},
-\qquad
-M_J\propto\frac{c_s^3}{G^{3/2}\rho^{1/2}}
-\ \Longrightarrow\ \
-\frac{M_{J,\rm early}}{M_{J,G_0}}=K_{\rm bg}(1)^{3/2}.
-$$
-
-这些比值只在 $G_{\rm early}/G_0=1/K_{\rm bg}(1)$ 且其他输入固定时成立，不包含反馈、加热、角动量或吸积效率。[矮星系旋转曲线多样性](2026-12-06-boss-questions.md#第二十七题矮星系旋转曲线多样性) · [JWST 早期星系](2026-12-06-boss-questions.md#第二十六题jwst-早期超大质量星系与小红点)
+式中 $\Omega_m(a)=8\pi G_{\rm bg}(a)\bar\rho_m(a)/(3H^2(a))$。若背景与泊松源用同一个均匀耦合，且物质独立守恒，显式的引力因子可在源项中约消。这是条件性的增长计算，实际局域扰动和物质交换仍须由模型给出。
 
 ### 加性 ISW 温度源
 
-方向相关场强通过晚期 Weyl 势进入 ISW。采用带符号的 $\Phi_W=(\Phi+\Psi)/2$，其中过密区的牛顿势 $\Psi<0$。温度场是原初涨落与附加源项之和：
+若已获得同一模型的晚期 Weyl 势，可按度规传播对照计算 ISW。采用带符号的 $\Phi_W=(\Phi+\Psi)/2$，其中过密区的牛顿势 $\Psi<0$。温度场是原初涨落与附加源项之和：
 
 $$
 \begin{gathered}
-\Phi_W(\hat{\mathbf n},a)=\Phi_W^{(0)}(a)
-\left[1+\epsilon_K(a)\hat{\mathbf n}\cdot\hat{\mathbf d}
-+\delta_K^{\rm void}(\hat{\mathbf n},a)\right],\\
 \frac{\Delta T}{T_0}(\hat{\mathbf n})
 =\left(\frac{\Delta T}{T_0}\right)_{\rm prim}(\hat{\mathbf n})
 +\frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n}),\\
@@ -339,7 +275,7 @@ $$
 \end{gathered}
 $$
 
-积分先在固定共动位置对势取时间偏导，再沿光子轨迹 $\mathbf x_\gamma$ 取样。固定空间模板且 $\Phi_W\propto gD/a$ 时，偏导项可近似写成 $[\partial_{\ln a}\ln g+f(a)-1]\Phi_W$，其中 $g=K/K_0(1)$ 是无量纲相对场强，$f(a)$ 是增长速率。若另定义 $A_{\rm HPA}$，它描述角功率积分后的低 $\ell$ 方差响应，不能乘在原初温度场上冒充 ISW 源项。[宇宙偶极异常](2026-12-06-boss-questions.md#第二十五题宇宙偶极异常) · [CMB 大角尺度异常](2026-12-06-boss-questions.md#第三十四题cmb-大角尺度异常)
+积分先在固定共动位置对势取时间偏导，再沿光子轨迹 $\mathbf x_\gamma$ 取样。固定空间模板且 $\Phi_W\propto gD/a$ 时，偏导项可近似写成 $[\partial_{\ln a}\ln g+f(a)-1]\Phi_W$，其中 $g=G_{\rm bg}(a)/G_0$ 是无量纲相对引力耦合，$f(a)$ 是增长速率。若另定义 $A_{\rm HPA}$，它描述角功率积分后的低 $\ell$ 方差响应，不能乘在原初温度场上冒充 ISW 源项。[宇宙偶极异常](2026-12-06-boss-questions.md#第二十五题宇宙偶极异常) · [CMB 大角尺度异常](2026-12-06-boss-questions.md#第三十四题cmb-大角尺度异常)
 
 ## 距离、声学尺度与拟合
 
@@ -470,7 +406,7 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 |---|---|---|---|
 | $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃率、无量纲哈勃率、减速参数 | $a,z,E,q$ 无量纲；$t$ 为 GeV⁻¹；$H,H_0$ 为 GeV（观测常换算为 km/s/Mpc） | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$；$H_0$ 是今天取值，不是时间常数 |
 | $G_0,\bar G(a),c,\Lambda$ | 今日引力强度、相对引力强度、光速、宇宙学常数 | $G_0$ 为 GeV⁻²；$\bar G(a)$ 无量纲；$c=1$；$\Lambda$ 为 GeV² | $\Lambda_0$ 原指常数 $\Lambda$；$G_0\equiv G(1)$；仅恒定 $G$ 对照中写 $G\equiv G_0$ |
-| **$\gamma_g(a)$、$\gamma_{g,\max}$、$G(a)$** | **斥力场强、参考最大场强、引力强度** | 均为 GeV⁻²；$G(a)=c^2\gamma_g(a)$；$K(a)=\gamma_g(a)/\gamma_{g,\max}$ 无量纲 | $\gamma$ 是斥力场强旧记号；“斥力”是机制侧命名，响应加速度仍朝向源 |
+| $\gamma_g(a),G(a),K(a)$ | 斥力场强、引力强度、状态系数 | 前两者为 GeV⁻²，$G=c^2\gamma_g$；$K$ 无量纲，取值 0 至 1 | 尺度曲线见有界 K |
 | $S(a),R_X(a)$ | BAO 历史对照中的平直背景密度形状、储能密度比 | 均为无量纲；$S(a)=\Omega_{m,0}a^{-3}+\Omega_{X,0}R_X(a)$ | $S(a)$ 不与增长因子 $D$ 或曲率函数 $S_k$ 混用；三者分别由参数、下标区分 |
 | $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度、质量密度或质量当量密度、压强、状态方程参数 | $\varepsilon_i,\rho_i,p_i$ 为 GeV⁴；$w_i$ 无量纲 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
 | $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度、源的超额总能量 | GeV⁴、GeV⁴、GeV | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
