@@ -335,7 +335,7 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 | $a,z,t,H,H_0,E,q$ | 尺度因子、红移、宇宙时、哈勃率、今天的哈勃率、无量纲哈勃率、减速参数 | $a,z,E,q$ 无量纲；$t$ 为 GeV⁻¹；$H,H_0$ 为 GeV（观测常换算为 km/s/Mpc） | 弱场原稿用 $E$ 表示源能量，现为 $\Delta E$；$H_0$ 是今天取值，不是时间常数 |
 | $G(a),G_0,\bar G(a),c,\Lambda$ | 历元牛顿耦合、今日牛顿耦合、无量纲耦合比、光速、宇宙学常数 | $G,G_0$ 为 GeV⁻²；$\bar G(a)$ 无量纲；$c=1$；$\Lambda$ 为 GeV² | $\Lambda_0$ 原指常数 $\Lambda$；$G_0\equiv G(1)$；仅恒定 $G$ 对照中写 $G\equiv G_0$ |
 | **$\gamma_g(a)$、$G(a)$** | **斥力场强、牛顿引力耦合** | $\gamma_g$ 为 GeV⁻²；$G$ 为 GeV⁻²；$\gamma_g(a)=G(a)/c^2$；$c=1$ 时数值相同但概念不同 | $\gamma$ 是斥力场强旧记号；“斥力”是机制侧命名，响应加速度仍朝向源 |
-| $S(a),R_X(a)$ | 平直背景密度形状、储能密度比 | 均为无量纲；$S(a)=\Omega_{m,0}a^{-3}+\Omega_{X,0}R_X(a)$ | $S$ 不与线性增长因子 $D$ 混用 |
+| $S(a),R_X(a)$ | 平直背景密度形状、储能密度比 | 均为无量纲；$S(a)=\Omega_{m,0}a^{-3}+\Omega_{X,0}R_X(a)$ | $S(a)$ 不与增长因子 $D$ 或曲率函数 $S_k$ 混用；三者分别由参数、下标区分 |
 | $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度、质量密度或质量当量密度、压强、状态方程参数 | $\varepsilon_i,\rho_i,p_i$ 为 GeV⁴；$w_i$ 无量纲 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
 | $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度、源的超额总能量 | GeV⁴、GeV⁴、GeV | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
 | $\varepsilon_X,U,U_{\max},V,V_0,M_X,U_{\rm tot}$ | 储能密度、实际储能、容量上限、共动区域物理体积、今天体积、储能质量当量、总储能 | GeV⁴、GeV、GeV、GeV⁻³、GeV⁻³、GeV、GeV | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$；$U_{\max}$ 只指上限，不是实际值 |
