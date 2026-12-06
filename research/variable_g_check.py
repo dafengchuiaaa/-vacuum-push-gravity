@@ -1,4 +1,4 @@
-"""Reproduce the historical conditional BAO check with a fixed density shape.
+"""Reproduce radial BAO checks with fixed density shapes.
 
 For a flat background written as
 
@@ -7,8 +7,8 @@ For a flat background written as
 
 radial BAO ratios determine H(z)/H(z_ref) without H0 or r_d. This script
 therefore infers the required G(z)/G(z_ref) from the published DESI DR2
-measurements and the historical bounded-K storage fit, without imposing the
-K-to-field normalization. It also reports the absolute
+measurements and the historical or variable-G storage fit, with each density
+shape held fixed. It also reports the historical absolute
 combination H0*sqrt(G(z)/G0) allowed by the published galaxy-age measurements.
 Only the Python standard library is required.
 """
@@ -20,7 +20,7 @@ import urllib.request
 
 
 BASE_URL = (
-    "https://raw.githubusercontent.com/CobayaSampler/bao_data/master/"
+    "https://raw.githubusercontent.com/CobayaSampler/bao_data/bb0c1c9009dc76d1391300e169e8df38fd1096db/"
     "desi_bao_dr2/"
 )
 MEAN_FILE = "desi_gaussian_bao_ALL_GCcomb_mean.txt"
@@ -30,6 +30,12 @@ Z_REF = 0.51
 SAMPLES = (
     ("DES-Dovekie", 0.8671, 0.4229, 0.3131968112),
     ("Pantheon+", 0.7269, 0.4289, 0.3118808557),
+)
+JOINT_STORAGE = (
+    "Pantheon+ + DESI DR2, variable-G storage",
+    0.2105,
+    1.0 / 0.3417 - 1.0,
+    0.2621,
 )
 
 
@@ -98,13 +104,13 @@ def main() -> None:
         print(f"{z:.3f} {h_times_rd[i]:.3f} {sigma_h_times_rd[i]:.3f} "
               f"{h_ratio[i]:.6f} {sigma_h_ratio[i]:.6f}")
 
-    for name, n_k, z_k, omega_m in SAMPLES:
+    for name, n_k, z_k, omega_m in (*SAMPLES, JOINT_STORAGE):
         density_shape = [
             omega_m * (1.0 + z) ** 3
             + (1.0 - omega_m) * storage_ratio(z, n_k, z_k)
             for z, _ in radial
         ]
-        print(f"\n{name}: provisional Omega_m0={omega_m:.6f}")
+        print(f"\n{name}: fixed Omega_m0={omega_m:.6f}")
         print("z G(z)/G(z_ref) sigma")
         for i, (z, _) in enumerate(radial):
             g_ratio = (
