@@ -2,6 +2,8 @@
 
 # 空间推力 · 变 G 宇宙模型
 
+## 真理属于全人类
+
 **从局域场强到宇宙膨胀的统一核查仓库**
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
