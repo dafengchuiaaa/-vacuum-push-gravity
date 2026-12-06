@@ -9,7 +9,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-0e7490)
 ![License](https://img.shields.io/badge/license-MIT-16a34a)
 
-<p><strong>真理属于全人类</strong></p>
+<p><em>真理属于全人类</em></p>
 
 </div>
 
