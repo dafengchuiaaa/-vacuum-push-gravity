@@ -25,7 +25,7 @@
 | 九题复核 | 哈勃张力、$S_8$、量子引力等可算边界 | [小题狂做](research/2026-12-06-nine-questions.md) |
 | $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与原点密度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
 | 六道续题 | 屏蔽、早期热史、超新星、增长、ISW 与标准警笛 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
-| 进阶与新增观测检验 | 协变场方程、星系外盘、CMB、真空动力学、黑洞、$\mu$ 畸变、21 cm 与透镜时间延迟 | [第十六至第二十四题](research/2026-12-06-boss-questions.md) |
+| 进阶与新增观测检验 | 协变场方程、星系外盘、CMB、真空动力学、黑洞、$\mu$ 畸变、21 cm、透镜、DESI、偶极与 JWST | [第十六至第二十六题](research/2026-12-06-boss-questions.md) |
 | 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
 
