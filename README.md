@@ -24,6 +24,7 @@
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
 | 九题复核 | 哈勃张力、$S_8$、量子引力等可算边界 | [小题狂做](research/2026-12-06-nine-questions.md) |
 | 六道续题 | 屏蔽、早期热史、超新星、增长、ISW 与标准警笛 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
+| 五道进阶题 | 协变场方程、星系外盘、全谱 CMB、真空动力学与黑洞坍缩 | [第十六至第二十题](research/2026-12-06-boss-questions.md) |
 | 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
 
