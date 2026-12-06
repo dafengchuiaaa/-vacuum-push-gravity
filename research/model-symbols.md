@@ -149,7 +149,7 @@ $$
 
 **本块字符注释。** 点号表示对共动固有时间 $t$（GeV⁻¹）求导；$H,H_0$ 为 GeV；$E,q,\eta_X,\alpha_X$ 无量纲；$\mathcal A_{\rm bg}$ 为 GeV²；$V,V_0$ 为 GeV⁻³；$U,U_{\max}$ 为 GeV；$M_X$ 为 GeV；$\varepsilon_X$ 为 GeV⁴。$U/\dot V$ 的单位为 GeV³，与 $\varepsilon_X/(3H)$ 一致。
 
-转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 GeV² 计；换算到实用单位为 $1\ \mathrm{GeV}^2=5.0677\times10^{15}\ \mathrm{kg/m}$。
+转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 GeV² 计；换算到实用单位为 $1\ \mathrm{GeV}^2=9.03\times10^{-12}\ \mathrm{kg/m}$。
 
 **变 $G$ 主线的最小背景写法。** 令 $\bar G(a)\equiv G(a)/G_0$、$R_X(a)\equiv\varepsilon_X(a)/\varepsilon_{X,0}$，并定义密度形状
 
