@@ -119,3 +119,40 @@ $$
 $$
 
 也就是说，感生场强的倒数对应各量子场截断能量平方的加权和。权重和符号依赖场的种类、曲率耦合与所用的正则化。若先用由 $G$ 定义的 $\ell_{\rm P}$ 设定截断，再反求 $G$，这只是在核对尺度。独立定标需要由模型另外给出截断能量和场谱。[单圈感生引力与截断](https://arxiv.org/pdf/gr-qc/0204062#page=7)
+
+## 九、牛顿势的长程量子修正
+
+令 $E_i=m_ic^2$ 为两物体的静能，在局部近似恒定的场强 $\gamma_g(a)$ 下，改写 Bjerrum-Bohr、Donoghue 和 Holstein 给出的低能散射势：
+
+$$
+V(r)=-\frac{\gamma_g(a)E_1E_2}{c^2 r}
+\left[
+1+\frac{3\gamma_g(a)(E_1+E_2)}{rc^2}
++\frac{41}{10\pi}\frac{\hbar\gamma_g(a)}{r^2c}
+\right].
+$$
+
+括号中的第二项是经典相对论修正，随 $1/r$ 减小。第三项是单圈量子修正，也可写成 $\dfrac{41}{10\pi}[\ell_{\rm P}(a)/r]^2$。这保留了原有效场论的散射势定义和系数。若空间场有额外的传播或相互作用，单圈项须由对应理论重新求出。[原论文式（44）](https://arxiv.org/pdf/hep-th/0211072#page=16)
+
+## 十、卡西米尔能量与引力源
+
+零温、理想平行导体板的间距为 $d$。减去无板真空背景后，板间的能量密度和应力为
+
+$$
+\Delta\varepsilon_{\rm Cas}=-\frac{\pi^2\hbar c}{720d^4},\qquad
+\Delta\langle T_{\hat\mu\hat\nu}\rangle_{\rm Cas}
+=\Delta\varepsilon_{\rm Cas}\,\operatorname{diag}(1,-1,-1,3).
+$$
+
+对角分量依次是能量密度、两个平行板面的压强和垂直板面的压强，采用局部正交坐标。真空应力随方向而异。[Brown 和 Maclay 的板间应力](https://doi.org/10.1103/PhysRev.184.1272)
+
+在半经典场方程的线性响应对照中，若局部场强近似固定，则卡西米尔部分对曲率源项的贡献为
+
+$$
+\left(\delta\mathcal G_{\hat\mu\hat\nu}\right)_{\rm Cas}
+=\frac{8\pi\gamma_g(a)}{c^2}\Delta\langle T_{\hat\mu\hat\nu}\rangle_{\rm Cas}
+=-\frac{\pi^3}{90}\frac{\ell_{\rm P}^2(a)}{d^4}
+\,\operatorname{diag}(1,-1,-1,3),
+$$
+
+其中 $\delta\mathcal G_{\hat\mu\hat\nu}$ 表示相对于背景的爱因斯坦张量扰动。计算整个装置的引力响应还需加入板和支架的能量与应力。板间能量密度随 $d^{-4}$ 变化，积分得到的单位面积能量随 $d^{-3}$ 变化。[完整卡西米尔装置的引力计算](https://doi.org/10.1103/PhysRevD.76.025004)
