@@ -31,6 +31,14 @@ $$
 
 ### 弱场引力与场强换算
 
+**引力强度 $G(a)$** 随宇宙尺度因子 $a$ 变化：
+
+$
+G(a)=c^2\gamma_g(a).
+$
+
+今日（$a=1$）采用的定标值为 $G_0=G(1)=6.67430\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$。
+
 ```math
 \Delta E=Mc^2,\qquad
 |\mathbf g|=\frac{G(a)M}{r^2}=\frac{\gamma_g(a)\Delta E}{r^2},\qquad
