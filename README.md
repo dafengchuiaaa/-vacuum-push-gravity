@@ -23,6 +23,7 @@
 | 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、相对强度 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
 | 九题复核 | 哈勃张力、$S_8$、量子引力等可算边界 | [小题狂做](research/2026-12-06-nine-questions.md) |
+| $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与原点密度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
 | 六道续题 | 屏蔽、早期热史、超新星、增长、ISW 与标准警笛 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
 | 五道进阶题 | 协变场方程、星系外盘、全谱 CMB、真空动力学与黑洞坍缩 | [第十六至第二十题](research/2026-12-06-boss-questions.md) |
 | 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
