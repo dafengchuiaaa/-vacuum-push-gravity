@@ -4,11 +4,11 @@
 
 ## 今日场强、质量、半径与表面引力
 
-采用 NIST 扭秤的今日定标 $G_0=(6.67387\pm0.00038)\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$，得到 $\gamma_g(1)=G_0/c^2=7.42568\times10^{-28}\ \mathrm{m/kg}$。这一步只定标今日场强。以 JPL 星历的质量参数 $\mu_i=G_0M_i$ 换算公斤质量，在球对称近似下代入体积等效半径 $R_i$：
+采用 NIST 扭秤的实验室定标 $G_{\rm lab}=(6.67387\pm0.00038)\times10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$，得到 $\gamma_{g,\rm lab}=G_{\rm lab}/c^2=7.42568\times10^{-28}\ \mathrm{m/kg}$。该数值定标扭秤实验的局域场强，与今日宇宙背景场强的关系仍待确定。以 JPL 星历的质量参数 $\mu_i$ 除以 $G_{\rm lab}$，得到这一换算口径下的公斤质量，在球对称近似下代入体积等效半径 $R_i$：
 
 $$
-M_i=\frac{\mu_i}{G_0},\qquad
-g_i=\frac{\gamma_g(1)M_i c^2}{R_i^2}=\frac{\mu_i}{R_i^2}.
+M_i=\frac{\mu_i}{G_{\rm lab}},\qquad
+g_i=\frac{\gamma_{g,\rm lab}M_i c^2}{R_i^2}=\frac{\mu_i}{R_i^2}.
 $$
 
 | 天体 | $\mu_i$（$\mathrm{km^3/s^2}$） | 换算质量（kg） | $R_i$（km） | 球形表面 $g_i$（$\mathrm{m/s^2}$） |
@@ -16,7 +16,7 @@ $$
 | 地球 | 398600.435507 | $5.97255\times10^{24}$ | 6371.0084 | 9.820224 |
 | 月球 | 4902.800118 | $7.34626\times10^{22}$ | 1737.4 | 1.62422 |
 
-用同一份 $\mu_i$ 换算质量再算 $g_i$ 时，$G_0$ 约掉。公斤质量依赖扭秤定标，表中数值是中心值。[扭秤定标](https://doi.org/10.1088/1681-7575/ae570f) · [JPL 质量参数](https://ssd.jpl.nasa.gov/astro_par.html) · [地球半径](https://ssd.jpl.nasa.gov/planets/phys_par.html) · [月球半径](https://ssd.jpl.nasa.gov/sats/phys_par/)
+用同一份 $\mu_i$ 换算质量再算 $g_i$ 时，$G_{\rm lab}$ 约掉。公斤质量是将扭秤读数作为换算输入得到的中心值。[扭秤定标](https://doi.org/10.1088/1681-7575/ae570f) · [JPL 质量参数](https://ssd.jpl.nasa.gov/astro_par.html) · [地球半径](https://ssd.jpl.nasa.gov/planets/phys_par.html) · [月球半径](https://ssd.jpl.nasa.gov/sats/phys_par/)
 
 阿波罗 17 号着陆点的月心距为 $1734.7739\ \mathrm{km}$。用此半径得到球形引力 $1.629140\ \mathrm{m/s^2}$，着陆点重力仪给出 $1.626946\pm0.000050\ \mathrm{m/s^2}$，差值约 $-219$ 毫伽。独立的阿波罗轨道跟踪分析报告该地约 $-205\pm10$ 毫伽的重力异常。[着陆点测绘](https://doi.org/10.1029/2018EA000408) · [月面重力仪数据](https://pds.nasa.gov/ds-view/pds/viewProfile.jsp?dsid=A17L-L-TG-2-TRAVERSE-GRAVITY-V1.0) · [轨道重力异常](https://www.lpi.usra.edu/meetings/lsc1974/pdf/1261.pdf#page=2)
 
@@ -52,19 +52,19 @@ $$
 用中山大学天琴团队的扭秤测力结果反算今日场强。硅片间距为 $0.654\,\mathrm{mm}$ 时，实验测得 $F_{\rm exp}=(471\pm23)\times10^{-18}\,\mathrm N$，按实测质量分布和装置尺寸积分得到几何因子 $\mathcal M=(7.06\pm0.16)\times10^{-6}\,\mathrm{kg^2/m^2}$。取本模型的弱场关系，
 
 $$
-F_{\rm exp}=c^2\gamma_g(1)\mathcal M
+F_{\rm exp}=c^2\gamma_{g,\rm lab}\mathcal M
 \quad\Longrightarrow\quad
-\gamma_g(1)=\frac{F_{\rm exp}}{c^2\mathcal M}
+\gamma_{g,\rm lab}=\frac{F_{\rm exp}}{c^2\mathcal M}
 =(7.42\pm0.40)\times10^{-28}\,\mathrm{m/kg}.
 $$
 
 不确定度按测力与几何因子独立传播，为 $5.4\%$（$1\sigma$）。本次反算使用实验团队校准后的测力值及几何因子。太阳引力与文献发表的 $G$ 均未参与定标。原始电压时间序列未重新处理。[扭秤实验原文，第 3 页](https://www.nature.com/articles/s41467-026-78187-4_reference.pdf#page=3)
 
-在地月复算中，若用这次场强把同一份星历参数换算为质量 $M_i=\mu_i/[c^2\gamma_g(1)]$，则仅地月互引项为
+在地月复算中，若用这次场强把同一份星历参数换算为质量 $M_i=\mu_i/[c^2\gamma_{g,\rm lab}]$，则仅地月互引项为
 
 $$
 \left|\mathbf a_{\rm EM}\right|
-=\frac{c^2\gamma_g(1)(M_\oplus+M_{\rm Moon})}{|\mathbf r|^2}
+=\frac{c^2\gamma_{g,\rm lab}(M_\oplus+M_{\rm Moon})}{|\mathbf r|^2}
 =\frac{\mu_\oplus+\mu_{\rm Moon}}{|\mathbf r|^2}.
 $$
 
