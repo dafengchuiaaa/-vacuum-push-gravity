@@ -17,16 +17,25 @@
 
 ## 有界 K 公式
 
-在 $0<K<1$ 内，用对数赔率表示有界系数：
+**有界系数 $K$ 取值为 $0\le K\le1$。** 取对数赔率随对数尺度均匀变化时，$K(a)=[1+(a/a_K)^{n_K}]^{-1}$。引力强度为 $G(a)=c^2\gamma_g(a)$。[有界 K 原式](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+
+在 $0<K<1$ 内，取 $K(a_K)=1/2$：
+
 $$
-\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K}.
+\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},
+\qquad
+\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K}.
 $$
-取对数赔率随对数尺度均匀变化，令 $K(a_K)=1/2$，则
-$$
-\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K},\qquad
-K(a)=\frac{1}{1+(a/a_K)^{n_K}}.
-$$
-$K$ 取值 0 至 1。第一式在 $K\to0$、$K\to1$ 时分别趋于负、正无穷。[有界 K 原式](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+
+第一式在 $K\to0$、$K\to1$ 时分别趋于负、正无穷。
+
+### 弱场引力与场强换算
+
+```math
+\Delta E=Mc^2,\qquad
+|\mathbf g|=\frac{G(a)M}{r^2}=\frac{\gamma_g(a)\Delta E}{r^2},\qquad
+\gamma_g(a)=\frac{G(a)}{c^2}.
+```
 
 ## 00 / 快速入口
 
@@ -46,16 +55,7 @@ $K$ 取值 0 至 1。第一式在 $K\to0$、$K\to1$ 时分别趋于负、正无�
 
 ## 01 / 一句话模型
 
-\[
-\Delta E=Mc^2,\qquad
-|\mathbf g|=\frac{G(a)M}{r^2}
-=\gamma_g(a)\frac{\Delta E}{r^2},
-\qquad
-\gamma_g(a)=\frac{G(a)}{c^2},
-\qquad c=\hbar=1 .
-\]
-
-**$K$ 是取值为 $0\le K\le1$ 的无量纲系数。上面的有界曲线给出 $K$ 随尺度 $a$ 的变化。** 引力强度按 $G(a)=c^2\gamma_g(a)$ 换算。点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
+点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
 
 均匀的方向推力在静态弱场的净力积分中相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙膨胀用同一历元的背景场强与总能量密度。
 
