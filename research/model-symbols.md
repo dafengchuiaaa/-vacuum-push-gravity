@@ -10,7 +10,7 @@
 
 </div>
 
-[原始引力式](#弱场引力定标) · [$K(a)$ 与储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [小题狂做 · 哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
+[原始引力式](#弱场引力定标) · [$K(a)$ 与储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [观测接口通用关系](#观测接口通用关系) · [小题狂做 · 哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
 
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
@@ -40,7 +40,7 @@
 | 历史拟合档案 | 驱动—弛豫、自由峰位、体积增长幂律、动态推力、方案 A、变 $G$ 组合 | [历史模型附录](#附录历史模型与文献对照) |
 | 局域弱场档案 | 指数衰减律、四状态差分、双圆盘与日食条件上限；指数律已弃用 | [弱场叠加](../weak-field-superposition.md) |
 | 复算资产 | 双盘脚本与 SVG、单超新星对照脚本、变 $G$ BAO 核查脚本；原始多维拟合脚本未纳入本仓库 | [双盘脚本](../dual_disk.py)、[单星脚本](supernova_check.py)、[变 $G$ 脚本](variable_g_check.py) |
-| 交接与题库 | 会话交接、尚未完成的九项理论检验 | [12 月 6 日交接](2026-12-06-handoff.md)、[小题狂做](2026-12-06-nine-questions.md) |
+| 交接与题库 | 会话交接与第一至第三十四题“小题狂做”；各卷均附分类目录 | [12 月 6 日交接](2026-12-06-handoff.md)、[小题狂做](2026-12-06-nine-questions.md)、[进阶题](2026-12-06-boss-questions.md) |
 
 ## 符号统一约定与核查结论
 
@@ -213,6 +213,131 @@ $$
 本式 $G$ 为 GeV⁻²，$\varepsilon_{\rm tot}$ 为 GeV⁴，$c=1$，右侧为 GeV²，与 $H^2$ 一致。
 
 这是均匀宇宙的 GR 背景方程。原始引力能量积分用于局域弱场。中间的联系由背景动力学给出。局域换算 $G(a)=c^2\gamma_g(a)$ 保留同一历元的引力响应。[GR 背景与共动能量账](2026-12-04-space-field.md)
+
+## 观测接口通用关系
+
+本页集中列出小题狂做反复使用的相对关系。它们只把同一场强、背景方程或传播关系代入特定观测，不代替各题所需的完整热史、扰动方程与联合似然。绝对定标沿用 $G_{\rm bg}(1)=G_0$；凡使用局域平台值时另写 $G_{\rm loc}=G_{\max}$，两者不混用。
+
+### 背景定标与早期膨胀响应
+
+$$
+\begin{gathered}
+a=(1+z)^{-1},\qquad
+\frac{G_{\rm bg}(a)}{G_0}=\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)},\qquad
+\frac{G_{\rm bg}(1)}{G_{\rm loc}}=K_{\rm bg}(1),\\
+\frac{H^2(a)}{H_0^2}
+=\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)}
+\left[\Omega_{m,0}a^{-3}+(1-\Omega_{m,0})R_X(a)\right],\\
+\frac{dK}{d\ln a}=-n_KK(1-K),\qquad
+\frac{H(a)}{H_{K(1)}(a)}
+=\sqrt{\frac{K_{\rm bg}(a)}{K_{\rm bg}(1)}} .
+\end{gathered}
+$$
+
+$H_{K(1)}$ 表示保持同一密度历史、仅把该历元耦合按今日 $K(1)$ 缩放时的对照。若早期处于 $K_z\equiv1$ 平台，则
+
+$$
+\xi_H\equiv\frac{H_{\rm early}}{H_{K(1)}}=K_{\rm bg}(1)^{-1/2}>1,
+\qquad
+\frac{G_{\rm early}}{G_0}=K_{\rm bg}(1)^{-1}.
+$$
+
+这里 $K_{\rm bg}(1)$、$R_X$、$E$、$\xi_H$ 均无量纲。固定辐射能量密度时 $H_{\rm early}(T)=\xi_H\sqrt{8\pi G_0\varepsilon_{\rm rad}(T)/(3c^2)}$；固定其他输入时 $k_D\propto H^{1/2}$、$r_d\propto H^{-1}$、$T_f\propto\xi_H^{1/3}$。后三项是条件缩放，有限历元须保留完整 $K(a)$ 与热史。[早期核合成与声视界](2026-12-06-follow-up-questions.md#第十一题早期高引力下的核合成与声视界) · [CMB $\mu$ 畸变](2026-12-06-boss-questions.md#第二十一题cmb-mu-谱畸变) · [BBN 与锂-7](2026-12-06-boss-questions.md#第三十三题原初核合成与锂-7-问题)
+
+### 距离积分与传播响应
+
+$$
+\begin{gathered}
+I(z)=\int_0^z\frac{dz'}{E(z')},\qquad
+D_M=\frac{c}{H_0}I(z),\qquad D_H=\frac{c}{H_0E(z)},\\
+\frac{D_M(z)}{r_d}=\frac{c}{H_0r_d}I(z),\qquad
+\frac{D_H(z)}{r_d}=\frac{c}{H_0r_dE(z)},\qquad
+D_{\Delta t}=(1+z_l)\frac{D_lD_s}{D_{ls}}.
+\end{gathered}
+$$
+
+在固定源内禀振幅与标准警笛口径下，正摩擦传播给出
+
+$$
+\frac{d_L^{\rm GW}(z)}{d_L^{\rm EM}(z)}
+=\sqrt{\frac{K_{\rm bg}(z)}{K_{\rm bg}(1)}}>1,
+\qquad
+\frac{h_{\rm varG}(z)}{h_{\rm constG}(z)}
+=\frac{d_L^{\rm EM}(z)}{d_L^{\rm GW}(z)}
+=\sqrt{\frac{K_{\rm bg}(z)}{K_{\rm bg}(1)}} .
+$$
+
+后一等式要求源的本征应变与标准警笛内禀振幅相同。分母不能写成 $K(1)/K(z)$。[强透镜时间延迟](2026-12-06-boss-questions.md#第二十四题强引力透镜时间延迟) · [标准警笛](2026-12-06-follow-up-questions.md#第十五题引力波振幅阻尼与标准警笛距离比) · [纳赫兹引力波背景](2026-12-06-boss-questions.md#第二十八题纳赫兹随机引力波背景)
+
+### 线性增长与巡天窗口
+
+令 $x=\ln a$、撇号为 $d/dx$。在亚视界、平滑储能、可忽略各向异性应力的近似下，线性物质增长满足
+
+$$
+D''+\left(2+\frac{d\ln H}{dx}\right)D'
+=\frac32\Omega_m(a)D,
+\qquad
+f=\frac{D'}{D},\qquad
+S_8=\sigma_{8,0}\sqrt{\frac{\Omega_{m,0}}{0.3}}.
+$$
+
+若比较同一势阱的增长响应，可定义 $\mathcal F_K(z)=[K_{\rm bg}(z)/K_{\rm bg}(1)]\,D_{\rm model}(z)/D_\Lambda(z)$。不同巡天对局域场强的采样可参数化为
+
+$$
+\langle K\rangle_{\rm survey}
+=\iint dz\,d\Phi_b\,W_{\rm survey}(z,\Phi_b)K(z,\Phi_b),
+\qquad
+S_8^{\rm app,\,survey}\propto
+\left\langle\frac{K(z,\Phi_b)}{K_{\rm bg}(1)}\right\rangle_{\rm survey}
+D_{\rm model}(z_{\rm eff}).
+$$
+
+最后一项是窗口响应的工作参数化，不是已拟合的普适定律；比例系数须用同一规范、窗口和探针响应标定。[$S_8$ 观测分叉](2026-12-06-boss-questions.md#s8-branching) · [红移空间畸变](2026-12-06-follow-up-questions.md#第十三题红移空间畸变与引力滑移)
+
+### 局域势井与坍缩标度
+
+在球对称弱场、局域耦合可写为 $G_{\rm loc}(r)=G_{\max}K(r)$ 时，
+
+$$
+\frac{v^2(r)}{r}=\frac{G_{\max}K(r)[M_b(r)+M_{\rm DM}(r)]}{r^2},
+\qquad
+\frac{\partial K}{\partial|\Phi_b|}>0 .
+$$
+
+固定平均密度与声速时，早期背景相对今日背景的标度为
+
+$$
+t_{\rm ff}\propto(G\bar\rho)^{-1/2}
+\ \Longrightarrow\ \
+\frac{t_{\rm ff,early}}{t_{\rm ff,G_0}}=\sqrt{K_{\rm bg}(1)},
+\qquad
+M_J\propto\frac{c_s^3}{G^{3/2}\rho^{1/2}}
+\ \Longrightarrow\ \
+\frac{M_{J,\rm early}}{M_{J,G_0}}=K_{\rm bg}(1)^{3/2}.
+$$
+
+这些比值只在 $G_{\rm early}/G_0=1/K_{\rm bg}(1)$ 且其他输入固定时成立，不包含反馈、加热、角动量或吸积效率。[矮星系旋转曲线多样性](2026-12-06-boss-questions.md#第二十七题矮星系旋转曲线多样性) · [JWST 早期星系](2026-12-06-boss-questions.md#第二十六题jwst-早期超大质量星系与小红点)
+
+### 加性 ISW 温度源
+
+方向相关场强通过晚期势阱进入 ISW。温度场是原初涨落与附加源项之和：
+
+$$
+\begin{gathered}
+\Phi_W(\hat{\mathbf n},a)=\Phi_W^{(0)}(a)
+\left[1+\epsilon_K(a)\hat{\mathbf n}\cdot\hat{\mathbf d}
++\delta_K^{\rm void}(\hat{\mathbf n},a)\right],\\
+\frac{\Delta T}{T_0}(\hat{\mathbf n})
+=\left(\frac{\Delta T}{T_0}\right)_{\rm prim}(\hat{\mathbf n})
++\frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n}),\\
+\frac{\Delta T_{\rm ISW}}{T_0}(\hat{\mathbf n})
+=-\frac{2}{c^2}\int_{a_{\rm rec}}^1
+\left[\frac{\partial\ln g(\hat{\mathbf n},a)}{\partial\ln a}+f(a)-1\right]
+\Phi_W(\hat{\mathbf n},a)\,d\ln a .
+\end{gathered}
+$$
+
+其中 $g=K/K_0(1)$ 是无量纲相对场强，$f(a)$ 是增长速率。若另定义 $A_{\rm HPA}$，它描述角功率积分后的低 $\ell$ 方差响应，不能乘在原初温度场上冒充 ISW 源项。[宇宙偶极异常](2026-12-06-boss-questions.md#第二十五题宇宙偶极异常) · [CMB 大角尺度异常](2026-12-06-boss-questions.md#第三十四题cmb-大角尺度异常)
 
 ## 距离、声学尺度与拟合
 

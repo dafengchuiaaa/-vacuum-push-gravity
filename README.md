@@ -22,10 +22,11 @@
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、相对强度 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
-| 九题复核 | 哈勃张力、$S_8$、量子引力等可算边界 | [小题狂做](research/2026-12-06-nine-questions.md) |
+| 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
 | $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与原点密度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
-| 六道续题 | 屏蔽、早期热史、超新星、增长、ISW 与标准警笛 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
-| 进阶与新增观测检验 | 协变场方程、星系外盘、CMB、真空动力学、黑洞、$\mu$ 畸变、21 cm、透镜、DESI、偶极与 JWST | [第十六至第二十六题](research/2026-12-06-boss-questions.md) |
+| 六道续题 | 屏蔽、早期热史、超新星、增长、ISW 与标准警笛；附分类目录 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
+| 进阶与新增观测检验 | 理论骨架、早期宇宙、距离几何、结构各向异性与高能传播，共十九题；附分类目录 | [第十六至第三十四题](research/2026-12-06-boss-questions.md) |
+| 观测接口公式 | 早期标度、距离与传播、增长窗口、局域坍缩及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
 | 独立脚本 | 单超新星与变 $G$ BAO 核查 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
 
