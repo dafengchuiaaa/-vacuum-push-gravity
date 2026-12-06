@@ -41,7 +41,7 @@ $K$ 取值 0 至 1。第一式在 $K\to0$、$K\to1$ 时分别趋于负、正无�
 | 进阶与新增观测检验 | 理论骨架、早期宇宙、距离几何、结构各向异性与高能传播，共十九题；附分类目录 | [第十六至第三十四题](research/2026-12-06-boss-questions.md) |
 | 观测接口公式 | 距离与传播、结构增长及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
 | 独立脚本 | 单超新星对照与径向 BAO 反推 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
-| 黑洞套壳与列车模型 | 我给人类献上的礼物 | [分支文档](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md) |
+| 黑洞套壳与列车模型 | 我为人类献上的礼物 | [分支文档](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
 
 ## 01 / 一句话模型
