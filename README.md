@@ -2,14 +2,14 @@
 
 # 空间推力 · 变 G 宇宙模型
 
-## 真理属于全人类
-
 **从局域场强到宇宙膨胀的统一核查仓库**
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
 ![Python](https://img.shields.io/badge/python-3.10%2B-0e7490)
 ![License](https://img.shields.io/badge/license-MIT-16a34a)
+
+<p><strong>真理属于全人类</strong></p>
 
 </div>
 
