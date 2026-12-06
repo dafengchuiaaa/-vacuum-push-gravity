@@ -9,6 +9,8 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-0e7490)
 ![License](https://img.shields.io/badge/license-MIT-16a34a)
 
+<p><em>真理属于全人类</em></p>
+
 </div>
 
 > **单位制**：符号总表与主公式采用 $c=\hbar=1$，能量以 GeV 计。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿引力耦合 $[G]=\mathrm{GeV}^{-2}$；自然单位下数值相同，但物理概念不同。正文中的观测值保留 km、eV、Hz、SI 等实用单位，便于与原始数据对照。
