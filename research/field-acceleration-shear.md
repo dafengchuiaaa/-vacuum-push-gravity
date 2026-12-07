@@ -143,3 +143,70 @@ $$
 式（9）右端的近似取小变化。对等距三层，$\partial_y^2u$ 的中心差分为
 $(u_+-2u_0+u_-)/h^2$。用场方程计算实际层间能量交换后，可用式（8）
 正向算出加速度，再与式（6）的目标值核对。
+
+## 三层能量交换的线性结果
+
+在两侧采用同一交换规律时，记 $F(s)$ 为固定交换时间内，邻层相对于本层的切向速度差为 $s$ 时，本层从该界面得到的净场能量。每个界面两侧的净交换量互为相反数。若响应只取决于速度差且两侧对称，则 $F(-s)=-F(s)$。若 $F$ 在零点可微，记 $L=F'(0)$，中间层的一阶净交换量为
+
+$$
+\Delta E_{\rm 净}\simeq L(u_+-2u_0+u_-),
+\qquad
+\nu_{\rm 场}=\frac{B\gamma_{g,0}Lh^2}{n_KK_0(1-K_0)E_*}. \tag{10}
+$$
+
+式（10）由式（8）线性化并使用中心差分得到。能量守恒约束交换的正负对称性，$L$ 的数值和符号由场的交换规律决定。正的扩散系数要求式（10）右端为正。
+
+## 非均匀场密度下的三维黏性项
+
+沿用 $a=\gamma_g/\gamma_{\rm ref}$，选取固定参考黏性尺度 $\nu_*=\sqrt{g_{\rm ref}\ell^3}$，其中 $g_{\rm ref}>0$ 为参考加速度，$\ell$ 为交换尺度。以归一化场强 $a$ 作为无量纲黏性因子，得到
+
+$$
+\nu(K)=\nu_*a(K)
+=\nu_*a_K\left(\frac{1-K}{K}\right)^{1/n_K}. \tag{11}
+$$
+
+对三维不可压缩流动，采用各向同性的线性剪切响应。设 $\mathbf u$ 是速度，$D=(\nabla\mathbf u+\nabla\mathbf u^{\mathsf T})/2$。场密度 $K(\mathbf x,t)$ 随位置变化时，黏性加速度的散度形式和展开式为
+
+$$
+\mathbf g_{\rm 黏}
+=\nabla\cdot[2\nu(K)D]
+=\nu(K)\Delta\mathbf u
+-\frac{2\nu(K)}{n_KK(1-K)}D\nabla K. \tag{12}
+$$
+
+式（12）的展开式使用 $\nabla\cdot\mathbf u=0$ 和固定的参考尺度。当 $K$ 空间均匀时，第二项消失。在此本构下，压强势 $\pi$ 与速度演化满足
+
+$$
+\partial_t\mathbf u+(\mathbf u\cdot\nabla)\mathbf u
+=-\nabla\pi+\mathbf g_{\rm 黏}+\mathbf g_{\rm 场},
+\qquad \nabla\cdot\mathbf u=0, \tag{13}
+$$
+
+$$
+\Delta\pi
+=-\sum_{i,j}(\partial_i u_j)(\partial_j u_i)
++\nabla\cdot(\mathbf g_{\rm 黏}+\mathbf g_{\rm 场}). \tag{14}
+$$
+
+$\pi$ 的单位为 $\mathrm{m^2/s^2}$。式（14）由式（13）取散度得到；此处将不可压缩性作为运动条件。
+
+## 直接用场强判定剪切稳定性
+
+用场强表示黏性系数为 $\nu=\nu_*\gamma_g/\gamma_{\rm ref}$。周期或静止无滑移边界下，对式（12）的散度形式分部积分，黏性项对单位质量动能的体积分变化率为
+
+$$
+\int \mathbf u\cdot\mathbf g_{\rm 黏}\,dV
+=-\frac{2\nu_*}{\gamma_{\rm ref}}\int\gamma_g\,D:D\,dV. \tag{15}
+$$
+
+在均匀场强下，只计黏性项，横向剪切扰动的振幅 $A(t)$ 对波数 $k$ 满足
+
+$$
+A(t)=A(0)\exp\!\left[-\frac{\nu_*}{\gamma_{\rm ref}}\gamma_g k^2t\right]. \tag{16}
+$$
+
+正场强使扰动衰减，零场强使这项衰减消失。若另有允许负场强的延拓，负场强会使扰动增长，且波长越短增长越快。式（15）与式（16）直接用场强计算。负场强延拓的物理依据以及混合符号场强下的完整非线性演化仍待确定。
+
+## 与千禧年问题的关系
+
+[正式题目](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)对三维常黏度方程提出全局存在与光滑性问题。在无外力的常黏度情形，令 $Y=\|\nabla\mathbf u\|_2^2$，对足够光滑且满足相应边界条件的解，梯度能量估计给出 $Y'\le C\nu^{-3}Y^3$。动能耗散控制有限时间内的 $\int Y\,dt$，这两条估计仍无法排除 $Y$ 在有限时间内发散。本记录得到的是剪切本构下的黏性项和均匀场强下的剪切模态判定。
