@@ -108,20 +108,35 @@ $I$ 是式（1.1）的简写。对每一小块源体积，把粒子出现在其�
 
 ## 二、惠勒–德威特方程
 
+### 方程在说什么
+
+联合量子态给每套「空间形状＋物质分布」一个振幅。几何微分、空间曲率、真空能量和物质能量这四项作用在同一个量子态上，结果加起来为零。
+
+### 量纲怎么读
+
+这里数的是**能量密度**。在光速和约化普朗克常数都取 1 的自然单位里，一段长度用 GeV⁻¹ 表示，一份体积用 GeV⁻³ 表示。能量除以体积，就是 GeV⁴。
+
+- **几何微分项。** 取空间坐标有长度单位、度规分量无量纲的约定。对某位置的度规做一次泛函微分，会带入一个反体积，因为总变化要对各处的体积积分来求。做两次就是 GeV⁶。再乘有量纲场强（GeV⁻²），得到 GeV⁴。
+- **空间曲率项。** 曲率的量纲是长度平方的倒数，即 GeV²。再乘场强的倒数（GeV²），得到 GeV⁴。
+- **真空能量项和物质项。** 两者已经按能量密度写出，都是 GeV⁴。度规给出的体积因子在上述坐标约定下无量纲。
+
+四项的量纲相同，因此可以在同一个局部约束里相加。
+
 ### 场强写法
 
 沿用 $G(a)=c^2\gamma_g(a)$。文献原式取 $c=1$，因此用 $G(a)=\gamma_g(a)$ 替换几何约束里的 $G$，先保留 $\hbar$。
 
-$$
-\left[
--16\pi\hbar^2\gamma_g(a)\,\mathscr G_{ijkl}
-  \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}
--\frac{\sqrt h}{16\pi\gamma_g(a)}
-  \left({}^{(3)}R-2\Lambda\right)
-+\hat{\mathcal H}_{\rm matter}
-\right]\Psi=0 .
-\tag{2.1}
-$$
+**式（2.1）**
+
+```math
+\left[\begin{aligned}
+&-16\pi\hbar^2\gamma_g(a)\,\mathscr G_{ijkl}
+  \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}\\[3pt]
+&-\frac{\sqrt h}{16\pi\gamma_g(a)}
+  \left({}^{(3)}R-2\Lambda\right)\\[3pt]
+&+\hat{\mathcal H}_{\rm matter}
+\end{aligned}\right]\Psi=0 .
+```
 
 $h_{ij}$ 是三维空间度规，$h=\det(h_{ij})$，三维空间标量曲率写作 ${}^{(3)}R$，$\mathscr G_{ijkl}$ 是德威特超度规，$\Lambda$ 是原式的宇宙学常数，$\hat{\mathcal H}_{\rm matter}$ 是物质场的哈密顿量密度算符。$\Psi$ 是空间几何和物质场的联合量子态。[原方程及单位约定，第（1）式](https://arxiv.org/pdf/gr-qc/9409014#page=3)
 
@@ -129,22 +144,26 @@ $h_{ij}$ 是三维空间度规，$h=\det(h_{ij})$，三维空间标量曲率写�
 
 在式（2.1）中再取 $\hbar=1$。按原式的 $\Lambda$ 项定义等效真空能量密度 $\varepsilon_\Lambda(a)$，并用非约化普朗克能量 $E_{\rm P}(a)$ 换写场强。
 
-$$
-\varepsilon_\Lambda(a)=\frac{\Lambda}{8\pi\gamma_g(a)},
-\qquad E_{\rm P}^2(a)=\frac{1}{\gamma_g(a)}
-\qquad(c=\hbar=1).
-\tag{2.2}
-$$
+**式（2.2）**
 
-$$
-\left[
--\frac{16\pi}{E_{\rm P}^2(a)}\mathscr G_{ijkl}
-   \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}
--\frac{E_{\rm P}^2(a)}{16\pi}\sqrt h\,{}^{(3)}R
-+\sqrt h\,\varepsilon_\Lambda(a)+\hat{\mathcal H}_{\rm matter}
-\right]\Psi=0 .
-\tag{2.3}
-$$
+```math
+\begin{gathered}
+\varepsilon_\Lambda(a)=\frac{\Lambda}{8\pi\gamma_g(a)},\\[3pt]
+E_{\rm P}^2(a)=\frac{1}{\gamma_g(a)}
+\qquad(c=\hbar=1).
+\end{gathered}
+```
+
+**式（2.3）**
+
+```math
+\left[\begin{aligned}
+&-\frac{16\pi}{E_{\rm P}^2(a)}\mathscr G_{ijkl}
+   \frac{\delta^2}{\delta h_{ij}\delta h_{kl}}\\[3pt]
+&-\frac{E_{\rm P}^2(a)}{16\pi}\sqrt h\,{}^{(3)}R\\[3pt]
+&+\sqrt h\,\varepsilon_\Lambda(a)+\hat{\mathcal H}_{\rm matter}
+\end{aligned}\right]\Psi=0 .
+```
 
 几何二阶微分项乘 $\gamma_g(a)$，空间曲率项乘 $1/\gamma_g(a)$。拆开式（2.1）中曲率括号后，$-2\Lambda$ 与括号外的负号相乘，得到正的 $\sqrt h\,\varepsilon_\Lambda(a)$。若物质项已包含同一份真空能量，应只计一次。
 
