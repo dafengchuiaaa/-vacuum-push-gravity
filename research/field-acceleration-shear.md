@@ -210,3 +210,36 @@ $$
 ## 与千禧年问题的关系
 
 [正式题目](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)对三维常黏度方程提出全局存在与光滑性问题。在无外力的常黏度情形，令 $Y=\|\nabla\mathbf u\|_2^2$，对足够光滑且满足相应边界条件的解，梯度能量估计给出 $Y'\le C\nu^{-3}Y^3$。动能耗散控制有限时间内的 $\int Y\,dt$，这两条估计仍无法排除 $Y$ 在有限时间内发散。本记录得到的是剪切本构下的黏性项和均匀场强下的剪切模态判定。
+
+### 三维涡量拉伸的控制条件
+
+在 $\mathbb R^3$ 上取无外力、常黏度 $\nu>0$ 的光滑解，记
+$\boldsymbol\omega=\nabla\times\mathbf u$。对速度方程取旋度，再与涡量做内积并积分，由不可压缩性消去输运项，得到
+
+$$
+\frac12\frac{d}{dt}\|\boldsymbol\omega\|_2^2
++\nu\|\nabla\boldsymbol\omega\|_2^2
+=\int\boldsymbol\omega\cdot D\boldsymbol\omega\,dx. \tag{17}
+$$
+
+令 $q_+$ 为沿涡量方向的正拉伸率，即在 $\boldsymbol\omega\ne0$ 时，
+$q_+=\max(0,\boldsymbol\omega\cdot D\boldsymbol\omega/|\boldsymbol\omega|^2)$，
+在涡量为零处取 $q_+=0$。由 Hölder 不等式和三维 Sobolev 不等式
+$\|\boldsymbol\omega\|_6\le C_S\|\nabla\boldsymbol\omega\|_2$，有
+
+$$
+\int\boldsymbol\omega\cdot D\boldsymbol\omega\,dx
+\le\|q_+\|_{3/2}\|\boldsymbol\omega\|_6^2
+\le C_S^2\|q_+\|_{3/2}\|\nabla\boldsymbol\omega\|_2^2. \tag{18}
+$$
+
+因此若在所考察的时段有 $C_S^2\|q_+\|_{3/2}\le\nu/2$，至少一半的涡量耗散可以保留，且 $\|\boldsymbol\omega\|_2^2$ 不增长。$\|q_+\|_{3/2}$ 和 $\nu$ 的单位都是 $\mathrm{m^2/s}$。在常场强的情形，采用 $\nu=\nu_*\gamma_g/\gamma_{\rm ref}$ 可以把场强代入该充分条件。
+
+作为逐点比较，平行剪切 $\mathbf u=(u(y,t),0,0)$ 的涡量沿第三轴，且 $D\boldsymbol\omega=0$，拉伸项恒为零。一般三维流动中，换算式给出了黏性一侧的大小，尚未给出 $\|q_+\|_{3/2}$ 的上界。式（18）是有条件的控制结果，适用范围为常黏度。
+
+式（18）的阈值可以用官方题面允许的初值检查。先取散度为零的线性速度场
+$\mathbf v=(-x/2-y/2,\,x/2-y/2,\,z)$。它的涡量为 $(0,0,1)$，沿该方向的拉伸率为 $1$。令 $\chi$ 是原点邻域内等于 $1$ 的光滑紧支撑函数，取初值
+$\mathbf u_0=\nabla\times[\chi(\mathbf v\times\mathbf x)/3]$。因为
+$\nabla\times(\mathbf v\times\mathbf x)=3\mathbf v$，这个初值在原点邻域等于 $\mathbf v$，且整体光滑、紧支撑、散度为零。
+
+将初值乘任意正数 $M$，涡量和 $D$ 都乘 $M$，因此 $\|q_+(0)\|_{3/2}$ 也乘 $M$。在固定正黏度下，单靠限制 $K$ 或参考场强，不能使式（18）的阈值对任意允许的初值成立。这个例子只检验充分条件的适用范围。
