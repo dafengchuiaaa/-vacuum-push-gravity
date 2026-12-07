@@ -3,14 +3,14 @@
 ## 推导总览
 
 无量纲黏性就是场强系数 $a$。$a$ 的取值由 $K$ 的允许范围和两者的换算关系决定。
-有量纲场强和运动黏性分别用正的参考尺度 $\gamma_{\rm ref}$、$\nu_{\rm ref}$ 换算：
+运动黏性用正的参考尺度 $\nu_{\rm ref}$ 换算。有量纲场强 $\gamma_g$ 由点源加速度原式确定：
 
 $$
-\gamma_g=\gamma_{\rm ref}a,\qquad
-\nu_{\rm 场}=\nu_{\rm ref}a,\qquad G(a)=c^2\gamma_g(a).
+\gamma_g=-\frac{g_r r^2}{\Delta E_{\rm 源}},\qquad
+\nu_{\rm 场}=\nu_{\rm ref}a,\qquad G=c^2\gamma_g.
 $$
 
-这三个关系适用于本记录中的带符号剪切计算。首页和符号总表所载的有界 $K$ 对数式，
+这里 $g_r$ 是以径向向外为正的加速度。下文如将 $\gamma_g$ 与 $a$ 作线性换算，会注明所用的参考定标。首页和符号总表所载的有界 $K$ 对数式，
 在 $a_K>0$ 时用于 $a>0$，并按 $n_K>0$ 取 $a\to0^+$ 时的极限 $K\to1$。
 本记录直接用 $a$ 计算负场强下的流动，负场强对应的 $K$ 尚无已给定的换算式。
 
@@ -31,11 +31,11 @@ $$
 
 ## 弱场加速度
 
-设点源的超额能量为 $\Delta E$，从源指向流层取样点的位移为 $\mathbf r$，距离为 $r=|\mathbf r|$，单位方向为 $\hat{\mathbf r}=\mathbf r/r$。取 [首页的弱场原式](../README.md#弱场引力与场强换算)（基线 1db6b26），用有量纲场强 $\gamma_g(a)$ 表示加速度：
+设点源的超额能量为 $\Delta E$，从源指向流层取样点的位移为 $\mathbf r$，距离为 $r=|\mathbf r|$，单位方向为 $\hat{\mathbf r}=\mathbf r/r$。取 [首页的弱场原式](../README.md#弱场引力与场强换算)（基线 1db6b26），用有量纲场强 $\gamma_g$ 表示加速度：
 
 $$
-\mathbf g=-\gamma_g(a)\frac{\Delta E}{r^2}\hat{\mathbf r},
-\qquad G(a)=c^2\gamma_g(a). \tag{1}
+\mathbf g=-\gamma_g\frac{\Delta E}{r^2}\hat{\mathbf r},
+\qquad G=c^2\gamma_g. \tag{1}
 $$
 
 这里 $a$ 为无量纲带符号场强，$c$ 为光速。对正的超额能量，正场强使加速度朝向源，负场强使加速度背离源。
@@ -72,7 +72,7 @@ $$
 a\le a_K\left(\frac{1-K_{\min}}{K_{\min}}\right)^{1/n_K}.
 $$
 
-按[公式总表的线性归一化](model-symbols.md#场强与相对强度的换算)取 $a=\gamma_g/\gamma_{\rm ref}$。令 $\gamma_{g,K}=\gamma_{\rm ref}a_K$ 表示 $K=1/2$ 对应的有量纲场强。消去 $a$ 后，
+若采用[公式总表的线性归一化](model-symbols.md#场强与相对强度的换算)，则取 $a=\gamma_g/\gamma_{\rm ref}$。令 $\gamma_{g,K}=\gamma_{\rm ref}a_K$ 表示 $K=1/2$ 对应的有量纲场强。消去 $a$ 后，
 
 $$
 K=\frac{1}{1+(\gamma_g/\gamma_{g,K})^{n_K}},
@@ -82,7 +82,7 @@ K=\frac{1}{1+(\gamma_g/\gamma_{g,K})^{n_K}},
 \frac{d\gamma_g}{dK}=-\frac{\gamma_g}{n_K K(1-K)}. \tag{2c}
 $$
 
-给定两层的局域系数 $K_1,K_2$，先由式（2a）算各层的场强系数 $a_1,a_2$，再代入式（1）。取共同的流动方向 $\hat{\mathbf t}$，同一点源对两层造成的切向加速度差为
+在上述线性归一化下，给定两层的局域系数 $K_1,K_2$，先由式（2a）算各层的场强系数 $a_1,a_2$，再代入式（1）。取共同的流动方向 $\hat{\mathbf t}$，同一点源对两层造成的切向加速度差为
 
 $$
 \Delta g_\parallel=-\Delta E
@@ -107,11 +107,10 @@ $$
 无量纲黏性采用归一化场强 $a$。在有量纲方程中，乘以固定参考运动黏性 $\nu_{\rm ref}$，其单位为 $\mathrm{m^2/s}$：
 
 $$
-\nu_{\rm 场}=\nu_{\rm ref}a
-=\frac{\nu_{\rm ref}}{\gamma_{\rm ref}}\gamma_g. \tag{3}
+\nu_{\rm 场}=\nu_{\rm ref}a. \tag{3}
 $$
 
-两处使用同一参考定标时，黏性差与场强差直接换算：
+两处使用同一运动黏性定标时，$\Delta\nu_{\rm 场}=\nu_{\rm ref}\Delta a$。若还采用式（2c）的线性场强归一化，则
 
 $$
 \Delta\nu_{\rm 场}
@@ -141,7 +140,7 @@ $$
 
 ## 从目标黏性加速度反解 K
 
-在源能量和几何位置固定时，记带符号的切向因子为
+在线性场强归一化、源能量和几何位置固定时，记带符号的切向因子为
 $B=(\Delta E/r^2)(\hat{\mathbf r}\cdot\hat{\mathbf t})$。式（1）给出
 $g_\parallel=-B\gamma_g$。以 $K_0$ 及 $\gamma_{g,0}=\gamma_g(K_0)$
 表示该处的参考状态。若需要的切向加速度增量是
@@ -177,7 +176,7 @@ K_1=K_0+\frac{\Delta E_{\rm 净}}{E_*},
 \delta g_\parallel=-B\bigl[\gamma_g(K_1)-\gamma_g(K_0)\bigr]. \tag{8}
 $$
 
-式（8）中的 $\gamma_g(K)$ 由式（2c）给出，要求 $K_1$ 处在所用场强关系的定义域内。
+式（8）使用式（2c）的线性场强归一化，要求 $K_1$ 处在所用场强关系的定义域内。
 与式（6）的目标加速度对应的净能量交换为
 
 $$
@@ -191,7 +190,7 @@ $$
 $(u_+-2u_0+u_-)/h^2$。用场方程计算实际层间能量交换后，可用式（8）
 正向算出加速度，再与式（6）的目标值核对。
 
-在同一固定体积内，若实测有量纲场强从 $\gamma_1$ 变为 $\gamma_2$，式（8）的能量交换
+在同一固定体积内且采用式（2c）的线性场强归一化时，若实测有量纲场强从 $\gamma_1$ 变为 $\gamma_2$，式（8）的能量交换
 也可以直接反算：
 
 $$
@@ -199,6 +198,32 @@ $$
 =\frac{1}{1+(\gamma_2/\gamma_{g,K})^{n_K}}
 -\frac{1}{1+(\gamma_1/\gamma_{g,K})^{n_K}}. \tag{9a}
 $$
+
+## 速度、动能与场强的联立
+
+在所用的封闭能量模型内，取流动动能、参考场能量 $E_*$ 和总能量 $E_{\rm 总}$ 为同一体积内、同一归一化下的量。将 $K(a)$ 代入能量式，在正场强分支（$0<E_{\rm 总}-E_{\rm 流}<E_*$）得到
+
+$$
+E_{\rm 流}+\frac{E_*}{1+(a/a_K)^{n_K}}=E_{\rm 总},
+\qquad
+a=a_K\left(\frac{E_*-E_{\rm 总}+E_{\rm 流}}
+{E_{\rm 总}-E_{\rm 流}}\right)^{1/n_K}. \tag{9b}
+$$
+
+若在一个给定流体微团的能量归一化下使用这条关系，令 $e_{\rm 流}=|\mathbf u|^2/2$，
+$e_*$ 和 $e_{\rm 总}$ 用同一归一化，则 $|\mathbf u|=\sqrt{2[e_{\rm 总}-e_*K(a)]}$。
+这一步确定速率。求非零速率处的速度梯度时，令 $\hat{\mathbf u}=\mathbf u/|\mathbf u|$，则
+
+$$
+\partial_j\mathbf u
+=\hat{\mathbf u}\,\partial_j|\mathbf u|
++|\mathbf u|\,\partial_j\hat{\mathbf u}. \tag{9c}
+$$
+
+式（9b）提供第一项所需的速率关系。若已给定流动方向，式（9c）也能计算方向变化的贡献。
+点源场强由 $\gamma_g=-g_r r^2/\Delta E_{\rm 源}$ 直接反算，
+其中 $r$ 是源到测点的半径，$\Delta E_{\rm 源}\ne0$。
+若要把这条反算式中的有量纲场强代入式（9b），还需先选定 $a$ 与 $\gamma_g$ 之间的定标。
 
 ## 三层能量交换的线性结果
 
@@ -248,17 +273,17 @@ $\pi$ 的单位为 $\mathrm{m^2/s^2}$。式（14）由式（13）取散度得到
 
 ## 直接用场强判定剪切稳定性
 
-用场强表示黏性系数为 $\nu=\nu_{\rm ref}\gamma_g/\gamma_{\rm ref}$。周期或静止无滑移边界下，对式（12）的散度形式分部积分，黏性项对单位质量动能的体积分变化率为
+用式（3）直接取 $\nu=\nu_{\rm ref}a$。周期或静止无滑移边界下，对式（12）的散度形式分部积分，黏性项对单位质量动能的体积分变化率为
 
 $$
 \int \mathbf u\cdot\mathbf g_{\rm 黏}\,dV
-=-\frac{2\nu_{\rm ref}}{\gamma_{\rm ref}}\int\gamma_g\,D:D\,dV. \tag{15}
+=-2\nu_{\rm ref}\int a\,D:D\,dV. \tag{15}
 $$
 
 在均匀场强下，只计黏性项，横向剪切扰动的振幅 $A(t)$ 对波数 $k$ 满足
 
 $$
-A(t)=A(0)\exp\!\left[-\frac{\nu_{\rm ref}}{\gamma_{\rm ref}}\gamma_g k^2t\right]. \tag{16}
+A(t)=A(0)\exp\!\left[-\nu_{\rm ref}a k^2t\right]. \tag{16}
 $$
 
 正场强使扰动衰减，零场强使这项衰减消失。按带符号场强设定，负场强使扰动增长，且波长越短增长越快。式（15）与式（16）直接用场强计算。若场强在空间上有正有负，总的动能变化由式（15）的加权积分决定。
@@ -321,31 +346,31 @@ $$
 
 ## 非均匀场强下的三维速度梯度能量账
 
-记 $Y=\int|\nabla\mathbf u|^2\,dx$，$c_*=\nu_{\rm ref}/\gamma_{\rm ref}$。在周期边界下，
+记 $Y=\int|\nabla\mathbf u|^2\,dx$。在周期边界下，
 对式（13）作空间微分，利用不可压缩性消去压强项，分部积分得到
 
 $$
 \begin{aligned}
 \tfrac12Y'={}&-\sum_{j=1}^{3}\int(\partial_j\mathbf u)^{\mathsf T}D(\partial_j\mathbf u)\,dx\\
-&-2c_*\int\gamma_g|\nabla D|^2\,dx
-+c_*\int(\Delta\gamma_g)|D|^2\,dx
+&-2\nu_{\rm ref}\int a|\nabla D|^2\,dx
++\nu_{\rm ref}\int(\Delta a)|D|^2\,dx
 +\int\nabla\mathbf g_{\rm 场}:\nabla\mathbf u\,dx.
 \end{aligned} \tag{16c}
 $$
 
-式（16c）中，$\Delta\gamma_g$ 项来自对非均匀黏性系数求导。无外力且场强非负时，
-令 $(\Delta\gamma_g)_+=\max(\Delta\gamma_g,0)$，有
+式（16c）中，$\Delta a$ 项来自对非均匀黏性系数求导。无外力且场强非负时，
+令 $(\Delta a)_+=\max(\Delta a,0)$，有
 
 $$
 \|\nabla\mathbf u(t)\|_2
 \le \|\nabla\mathbf u(0)\|_2
 \exp\!\int_0^t
 \left[\|D(s)\|_\infty
-+\tfrac{c_*}{2}\|(\Delta\gamma_g(s))_+\|_\infty\right]ds. \tag{16d}
++\tfrac{\nu_{\rm ref}}{2}\|(\Delta a(s))_+\|_\infty\right]ds. \tag{16d}
 $$
 
 这里使用了周期不可压缩流的恒等式 $\|D\|_2^2=\tfrac12\|\nabla\mathbf u\|_2^2$。
-场强公式给出指数中的第二项，第一项仍取决于三维速度场的演化。
+指数中的第二项由 $a$ 的空间分布给出，第一项仍取决于三维速度场的演化。
 
 ## 与千禧年问题的关系
 
@@ -373,7 +398,7 @@ $$
 \le C_S^2\|q_+\|_{3/2}\|\nabla\boldsymbol\omega\|_2^2. \tag{18}
 $$
 
-因此若在所考察的时段有 $C_S^2\|q_+\|_{3/2}\le\nu/2$，至少一半的涡量耗散可以保留，且 $\|\boldsymbol\omega\|_2^2$ 不增长。$\|q_+\|_{3/2}$ 和 $\nu$ 的单位都是 $\mathrm{m^2/s}$。在常场强的情形，采用 $\nu=\nu_{\rm ref}\gamma_g/\gamma_{\rm ref}$ 可以把场强代入该充分条件。
+因此若在所考察的时段有 $C_S^2\|q_+\|_{3/2}\le\nu/2$，至少一半的涡量耗散可以保留，且 $\|\boldsymbol\omega\|_2^2$ 不增长。$\|q_+\|_{3/2}$ 和 $\nu$ 的单位都是 $\mathrm{m^2/s}$。在常场强的情形，代入 $\nu=\nu_{\rm ref}a$ 即可写出对应的充分条件。
 
 作为逐点比较，平行剪切 $\mathbf u=(u(y,t),0,0)$ 的涡量沿第三轴，且 $D\boldsymbol\omega=0$，拉伸项恒为零。一般三维流动中，换算式给出了黏性一侧的大小，尚未给出 $\|q_+\|_{3/2}$ 的上界。式（18）是有条件的控制结果，适用范围为常黏度。
 
