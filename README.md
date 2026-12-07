@@ -37,10 +37,19 @@ $$
 \gamma_g(a)=\frac{G(a)}{c^2}.
 ```
 
+## 大一统研究框架
+
+**大一统研究框架已完成。** 空间推力引力、量子引力、热力学与热场、超高能粒子场已有各自的算式、符号和量纲。各研究分支单独维护，通过能量尺度和候选耦合关系衔接。
+
+超高能粒子场的初步实验核对采用了 CMS 的强耦合跑动数据和 Super-Kamiokande 的质子衰变寿命下限。三种规范耦合的共同匹配、同一粒子谱给出的质子衰变率，以及曲率耦合到局域引力的匹配，仍待完成。[CMS 实验](https://arxiv.org/abs/2404.16082) · [Super-Kamiokande 实验](https://doi.org/10.1103/PhysRevD.102.112011)
+
 ## 00 / 快速入口
 
 | 模块 | 内容 | 直达 |
 |---|---|---|
+| 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
+| 热力学与热场 | 能量单位、热力加速度、场熵与热噪声 | [热力研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md) |
+| 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/ultrahigh-energy-field/research/ultrahigh-energy-field.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、场密度系数 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
