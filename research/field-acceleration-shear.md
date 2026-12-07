@@ -9,30 +9,61 @@ $$
 \qquad G(a)=c^2\gamma_g(a). \tag{1}
 $$
 
-这里 $a$ 沿用首页的无量纲场强系数，$c$ 为光速。正的超额能量产生朝向源的加速度。取共同的流动方向 $\hat{\mathbf t}$，两层在同一点源下的切向加速度差为
+这里 $a$ 沿用首页的无量纲场强系数，$c$ 为光速。正的超额能量产生朝向源的加速度。
+
+## 场强变化走有界 K 方程
+
+沿用[有界 K 原式](../README.md#有界-k-公式)。在 $0<K<1$、$n_K\ne0$ 的范围内，
 
 $$
-\Delta g_\parallel=-\gamma_g(a)\Delta E
-\left(
-\frac{\hat{\mathbf r}_2\cdot\hat{\mathbf t}}{r_2^2}
--\frac{\hat{\mathbf r}_1\cdot\hat{\mathbf t}}{r_1^2}
-\right). \tag{2}
+\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},
+\qquad
+\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K}.
 $$
 
-式（2）沿用式（1）中同一个点源与同一场强取值。
+解出 $a$，并对 $K$ 求微分：
+
+$$
+a(K)=a_K\left(\frac{1-K}{K}\right)^{1/n_K},
+\qquad
+\frac{da}{a}=-\frac{dK}{n_K K(1-K)}. \tag{2a}
+$$
+
+给定两层的局域系数 $K_1,K_2$，先由式（2a）算各层的场强系数 $a_1,a_2$，再代入式（1）。取共同的流动方向 $\hat{\mathbf t}$，同一点源对两层造成的切向加速度差为
+
+$$
+\Delta g_\parallel=-\Delta E
+\left[
+\gamma_g\bigl(a(K_2)\bigr)\frac{\hat{\mathbf r}_2\cdot\hat{\mathbf t}}{r_2^2}
+-\gamma_g\bigl(a(K_1)\bigr)\frac{\hat{\mathbf r}_1\cdot\hat{\mathbf t}}{r_1^2}
+\right]. \tag{2}
+$$
+
+若两层共用[公式总表的线性归一化](model-symbols.md#场强与相对强度的换算)，即 $\gamma_g=a\gamma_{\rm ref}$，则有量纲场强之差为
+
+$$
+\Delta\gamma_g=\gamma_{\rm ref}a_K
+\left[
+\left(\frac{1-K_2}{K_2}\right)^{1/n_K}
+-\left(\frac{1-K_1}{K_1}\right)^{1/n_K}
+\right]. \tag{2b}
+$$
 
 ## 场强变化系数的量纲
 
-设 $\ell$ 是实际参与交换的特征距离，$g_*=|\Delta g_\parallel|$ 是对应的切向加速度差大小。若只用 $g_*$ 和 $\ell$ 构造量纲为 $\mathrm{m^2/s}$ 的黏性系数，得到
+设 $\ell$ 是实际参与交换的特征距离，$g_*=|\Delta g_\parallel|$ 由式（2）给出。若只用 $g_*$ 和 $\ell$ 构造量纲为 $\mathrm{m^2/s}$ 的黏性系数，候选式为
 
 $$
-\nu_{\rm 场}=C\sqrt{g_*\,\ell^3}, \tag{3}
+\nu_{\rm 场}=C\sqrt{g_*\,\ell^3}
+=C\sqrt{\ell^3|\Delta g_\parallel|}, \tag{3}
 $$
 
-其中 $C$ 无量纲。若场方程允许把切向加速度差约化为 $g_*=\gamma_g(a)|\Delta E_{\rm eff}|/\ell^2$，其中 $\Delta E_{\rm eff}$ 为对应的有效能量差，则候选式为
+其中 $C$ 无量纲。若两次取样的源能量和几何因子相同，式（3）可写成
 
 $$
-\nu_{\rm 场}=C\sqrt{\gamma_g(a)|\Delta E_{\rm eff}|\ell}. \tag{4}
+\nu_{\rm 场}=C\sqrt{\ell^3|\Delta E|
+\frac{|\hat{\mathbf r}\cdot\hat{\mathbf t}|}{r^2}
+|\Delta\gamma_g|}. \tag{4}
 $$
 
 ## 与平行剪切流黏性项的对应
@@ -49,4 +80,4 @@ $$
 
 在同一线性响应下，相邻两层的比动能变化率之和为 $-b(u_j-u_i)^2$。当 $b>0$ 时，这个符号对应有序运动的能量减少。完整能量账还需由场方程给出这部分能量的去向。
 
-本记录使用场强、能量和几何量描述加速度。式（3）与式（4）是量纲结果，式（5）是在线性响应假设下得到的平行剪切流结果。切向线性响应、$C$ 的值、三维应力和压强项仍需从场方程与能量守恒推出。
+局域 $K$ 确定后，式（2a）和式（2）给出场强系数及切向加速度差。式（3）与式（4）是量纲结果，式（5）是在线性响应假设下得到的平行剪切流结果。要导出式（5）的响应，还需用局域能量守恒和场方程确定速度分布怎样改变各层的 $K$，并求出对应的系数。
