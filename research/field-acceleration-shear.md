@@ -29,6 +29,16 @@ a(K)=a_K\left(\frac{1-K}{K}\right)^{1/n_K},
 \frac{da}{a}=-\frac{dK}{n_K K(1-K)}. \tag{2a}
 $$
 
+按[公式总表的线性归一化](model-symbols.md#场强与相对强度的换算)取 $a=\gamma_g/\gamma_{\rm ref}$。令 $\gamma_{g,K}=\gamma_{\rm ref}a_K$ 表示 $K=1/2$ 对应的有量纲场强。消去 $a$ 后，
+
+$$
+K=\frac{1}{1+(\gamma_g/\gamma_{g,K})^{n_K}},
+\qquad
+\gamma_g(K)=\gamma_{g,K}\left(\frac{1-K}{K}\right)^{1/n_K},
+\qquad
+\frac{d\gamma_g}{dK}=-\frac{\gamma_g}{n_K K(1-K)}. \tag{2c}
+$$
+
 给定两层的局域系数 $K_1,K_2$，先由式（2a）算各层的场强系数 $a_1,a_2$，再代入式（1）。取共同的流动方向 $\hat{\mathbf t}$，同一点源对两层造成的切向加速度差为
 
 $$
@@ -39,10 +49,10 @@ $$
 \right]. \tag{2}
 $$
 
-若两层共用[公式总表的线性归一化](model-symbols.md#场强与相对强度的换算)，即 $\gamma_g=a\gamma_{\rm ref}$，则有量纲场强之差为
+若两层共用同一归一化定标，式（2c）给出有量纲场强之差
 
 $$
-\Delta\gamma_g=\gamma_{\rm ref}a_K
+\Delta\gamma_g=\gamma_g(K_2)-\gamma_g(K_1)=\gamma_{g,K}
 \left[
 \left(\frac{1-K_2}{K_2}\right)^{1/n_K}
 -\left(\frac{1-K_1}{K_1}\right)^{1/n_K}
