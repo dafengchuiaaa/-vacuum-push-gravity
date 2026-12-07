@@ -243,3 +243,52 @@ $\mathbf u_0=\nabla\times[\chi(\mathbf v\times\mathbf x)/3]$。因为
 $\nabla\times(\mathbf v\times\mathbf x)=3\mathbf v$，这个初值在原点邻域等于 $\mathbf v$，且整体光滑、紧支撑、散度为零。
 
 将初值乘任意正数 $M$，涡量和 $D$ 都乘 $M$，因此 $\|q_+(0)\|_{3/2}$ 也乘 $M$。在固定正黏度下，单靠限制 $K$ 或参考场强，不能使式（18）的阈值对任意允许的初值成立。这个例子只检验充分条件的适用范围。
+
+### 允许短时强拉伸的积分条件
+
+继续使用式（17）的无外力、常黏度条件。Hölder 不等式与三维 $L^2$、$L^6$ 插值给出
+
+$$
+\int q_+|\boldsymbol\omega|^2\,dx
+\le\|q_+\|_2\|\boldsymbol\omega\|_4^2
+\le C\|q_+\|_2\|\boldsymbol\omega\|_2^{1/2}
+       \|\nabla\boldsymbol\omega\|_2^{3/2}.
+$$
+
+用 Young 不等式吸收一半耗散，再用 Grönwall 不等式，得到
+
+$$
+\|\boldsymbol\omega(t)\|_2^2
+\le \|\boldsymbol\omega(0)\|_2^2
+\exp\!\left(C\nu^{-3}\int_0^t\|q_+(s)\|_2^4\,ds\right). \tag{19}
+$$
+
+式（19）允许 $q_+$ 短时超过式（18）的阈值，只要求拉伸四次方可积。动能估计与 $q_+\le |D|$ 给出时间二次方可积。作为对这一步估计的检验，标量函数 $(T-t)^{-1/3}$ 在有限时间内平方可积，四次方不可积。因此仅凭二次方可积不能推出式（19）所需的条件。
+
+这个差别也可由常黏度方程的缩放检验。对
+$\mathbf u_\lambda(\mathbf x,t)=\lambda\mathbf u(\lambda\mathbf x,\lambda^2t)$，
+有 $q_{+,\lambda}=\lambda^2 q_+(\lambda\mathbf x,\lambda^2t)$。在对应时段 $[0,T/\lambda^2]$ 上，$\int\|q_{+,\lambda}\|_2^4dt$ 保持不变，而 $\int\|q_{+,\lambda}\|_2^2dt$ 乘 $\lambda^{-1}$。要从式（19）得到全局控制，还需用三维演化方程约束沿涡量方向的正拉伸。
+
+### 沿涡量方向的拉伸如何演化
+
+在 $|\boldsymbol\omega|>0$ 处记 $\boldsymbol\xi=\boldsymbol\omega/|\boldsymbol\omega|$，
+$q=\boldsymbol\xi\cdot D\boldsymbol\xi$，以及物质导数
+$\mathcal D_t=\partial_t+\mathbf u\cdot\nabla$。将速度梯度分解为对称部分 $D$
+和反对称部分 $R$。速度梯度方程给出
+$\mathcal D_t D=-D^2-R^2-\nabla^2\pi+\nu\Delta D$，并且
+$R\boldsymbol\xi=0$。将涡量方程投影到垂直于 $\boldsymbol\xi$ 的平面，再对 $q$ 求导，得到
+
+$$
+\begin{aligned}
+\mathcal D_t q
+={}&|D\boldsymbol\xi|^2-2q^2
+-\boldsymbol\xi\cdot(\nabla^2\pi)\boldsymbol\xi\\
+&+\nu\boldsymbol\xi\cdot(\Delta D)\boldsymbol\xi
++\frac{2\nu}{|\boldsymbol\omega|}
+   (D\boldsymbol\xi-q\boldsymbol\xi)\cdot\Delta\boldsymbol\omega .
+\end{aligned} \tag{20}
+$$
+
+式（20）中，压强的二阶导数沿涡量方向作用。压强由
+$\Delta\pi=-\operatorname{tr}((\nabla\mathbf u)^2)$ 确定，右端一般无固定符号。即使某处
+$D\boldsymbol\xi=q\boldsymbol\xi$，第一行只剩 $-q^2$ 与方向压强项，仍须控制后者才能得到该处拉伸率的上界。
