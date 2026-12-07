@@ -1,6 +1,6 @@
-# 纳维–斯托克斯方程研究：场强、能量差与黏性
+# 纳维–斯托克斯方程研究：场强、黏性与空腔界面
 
-从整体能量的方向合成计算场强抵消份额，在相邻流层线性交换动量的假设下，得到不可压缩流体的黏性项。本文给出常黏度与空间变黏度方程、动能账及涡量拉伸的极限检验。
+从整体能量的方向合成计算场强抵消份额，在相邻流层线性交换动量的假设下，得到不可压缩流体的黏性项。本文给出常黏度和变黏度方程、层间能量通量、涡量拉伸检验，以及把空腔表层张力接入流体方程的应力条件。
 
 ## 一、场密度与场强系数
 
@@ -91,7 +91,7 @@ $$
 =-\rho\int\nu\,|\nabla\mathbf u|^2\,d^3x.
 $$
 
-这确定流动动能转出的总量。独立演化各层整体能量 $U_i(t)$ 时，还需要能量通量或转出能量在各层间的分配关系。
+这确定流动动能转出的总量。第六节给出采用对称热量分配时各层整体能量 $U_i(t)$ 的交换律。
 
 ## 四、能量差与层间距的极限
 
@@ -141,8 +141,124 @@ $$
 
 $$
 \frac12Y'
-\left(\inf_{\mathbf x}\nu-\frac{\|\nabla\nu\|_\infty}{k_0}\right) Z
++\left(\inf_{\mathbf x}\nu-\frac{\|\nabla\nu\|_\infty}{k_0}\right) Z
 \le C Y^{3/4}Z^{3/4}.
 $$
 
 $C$ 为三维插值估计常数。若括号内的量在演化中始终不低于 $D>0$，且 $Y(0)\le k_0D^2/(4C^2)$，利用 $Z\ge k_0^2Y$ 即可得到 $Y(t)\le Y(0)e^{-Dk_0^2t}$。这是小初值的充分条件。任意初值的研究需要进一步把方向场响应与 $\boldsymbol\omega\cdot(\boldsymbol\omega\cdot\nabla)\mathbf u$ 联系起来。
+
+## 六、整体能量通量与变黏度反馈
+
+设相邻等质量流层 $i,j$ 的流动动能为 $T_i=m|\mathbf u_i|^2/2$、$T_j=m|\mathbf u_j|^2/2$，整体能量为 $U_i,U_j$。交换力等量反向，取流动动能的净损耗平分为两侧内能。用各侧速度计算交换力做功，再加回分配的热量，得到整体能量从 $i$ 流向 $j$ 的通量
+
+$$
+J_{i\to j}=\frac{\chi_{ij}}{\tau}(T_i-T_j),\qquad
+\chi_{ij}=\frac{U_i+U_j-|U_i-U_j|}{U_i+U_j+|U_i-U_j|},\qquad
+\dot U_i\big|_{\rm 交换}=-\sum_{j\sim i}J_{i\to j}.
+$$
+
+$J_{i\to j}=-J_{j\to i}$，因此内部界面交换守恒整体能量。整体能量差决定交换强度，流动动能差决定这个交换通量的方向。平分耗散热是这里采用的能量分配假设。
+
+对一对与外界隔绝的流层，设 $\Delta H$ 为两层内能差，$\Delta U=U_1-U_2$。这个分配方式保持 $\Delta H$，且
+
+$$
+\frac{d\Delta U}{dt}=-\frac{2\chi}{\tau}(\Delta U-\Delta H).
+$$
+
+初始内能相同时，$d=|\Delta U|/(U_1+U_2)$ 满足 $\dot d=-2\chi d/\tau$。消去 $d$，用第二节的 $K_1,K_{\rm 合}$ 计算 $\chi_0$，可得
+
+$$
+\tau\dot\chi=\chi(1-\chi^2),\qquad
+\nu(t)=\frac{\ell^2}{\tau}
+\left[1+(\chi_0^{-2}-1)e^{-2t/\tau}\right]^{-1/2},\quad 0<\chi_0\le1.
+$$
+
+这给出孤立两层的精确交换解。三维流动中，各界面共享流层的整体能量，须把各界面通量求和后再更新 $K$。
+
+对第三节的逐分量扩散方程，记 $\mathcal S=\int\boldsymbol\omega\cdot S\boldsymbol\omega\,dV$，其中 $S=(\nabla\mathbf u+\nabla\mathbf u^\mathsf T)/2$ 是形变率张量。令 $\nu_j$ 为方向 $j$ 上的界面交换系数，则周期边界下有
+
+$$
+\frac12Y'=\mathcal S-\int\sum_j\nu_j W_j\,dV,\qquad
+W_j=\partial_j\mathbf u\cdot\partial_j(-\nabla^2\mathbf u),\qquad
+\nu_j=\nu_{\max}\frac{1-d_j}{1+d_j}.
+$$
+
+平均黏度相同的两种分布也可给出不同的涡量演化。以第五节初值、$k_0=1$ 为例，取各向同性的 $\nu_\pm(y)=\bar\nu\pm\epsilon\cos y$，两者均在允许区间内。符号积分给出 $\tfrac12Y'_\pm(0)=2\pi^3A^2(A-12\bar\nu\mp3\epsilon)$。在 $A=12\bar\nu$ 时，黏度的空间分布就可以改变初始增长的符号。
+
+周期不可压缩条件还给出 $\mathcal S=-4\int\lambda_1\lambda_2\lambda_3\,dV$，其中 $\lambda_1\ge\lambda_2\ge\lambda_3$ 是 $S$ 的三个特征值。净拉伸的正贡献来自 $\lambda_2>0$ 的区域。令 $B=\|\max(\lambda_2,0)\|_2$、$\nu_0>0$ 为各方向黏度的共同下界，$G_\nu=\max_j\|\nabla\nu_j\|_\infty$。用 $\mathcal S\le C B Y^{1/4}Z^{3/4}$ 和逐分量扩散的积分估计，有
+
+$$
+\frac12Y'+\frac{\nu_0}{2}Z
+\le\left(\frac{C B^4}{\nu_0^3}+\frac{G_\nu^2}{\nu_0}\right)Y .
+$$
+
+上式给出有限时间内控制 $Y$ 的充分条件。总动能耗散直接控制的是 $B^2$ 的时间积分；任意初值需要更强的拉伸估计。
+
+## 七、方向压应力与空腔阈值
+
+为让液体体相和空腔边界使用同一种应力，以下采用对称牛顿应力 $\boldsymbol{\sigma}_\ell=-p_{\rm abs}I+2\rho\nu S$。体相黏性项随之采用 $\rho^{-1}\nabla\cdot(2\rho\nu S)$。常密度、常黏度时，这与第三节的扩散项一致。空间变黏度时，两种体相算子各有对应的能量通量与涡量方程。
+
+设体相整体能量密度 $\mathcal U$ 包含流动动能和内能，场力做功另列。在无独立导热通量的条件下，将黏性损耗计回内能，体相能量方程为
+
+$$
+\partial_t\mathcal U+\nabla\cdot
+\left[(\mathcal U+p_{\rm abs})\mathbf u-2\rho\nu S\mathbf u\right]
+=-\rho\,\mathbf u\cdot\nabla\Phi_g .
+$$
+
+通量中的应力功与界面采用同一个 $\boldsymbol{\sigma}_\ell$。
+
+恒密度下，场力 $-\nabla\Phi_g$ 可与压强梯度在体相动量方程中合写为 $-\rho^{-1}\nabla(p_{\rm abs}+\rho\Phi_g)$。界面判据使用物理绝对压强 $p_{\rm abs}$。沿单位法向 $\mathbf n$ 的压应力和所有方向中最小的压应力为
+
+$$
+q_{\mathbf n}=p_{\rm abs}-2\rho\nu\,\mathbf n\cdot S\mathbf n,\qquad
+q_{\min}=p_{\rm abs}-2\rho\nu\lambda_1 .
+$$
+
+采用候选空腔判据 $q_{\min}=p_{\rm cav}(K)$。其中 $p_{\rm cav}(K)$ 是液相的有效压应力下限，曲线仍需由场模型或定标给出。若 $\nu>0$ 且单相条件 $q_{\min}\ge p_{\rm cav}(K)$ 成立，则
+
+$$
+\lambda_2\le\lambda_1\le
+\frac{p_{\rm abs}-p_{\rm cav}(K)}{2\rho\nu}.
+$$
+
+因此，若演化能维持正的黏度下界和有限的压力余量上界，就可限制单相区域的 $\lambda_2$。这两个界需要由体相和界面演化提供。
+
+取常 $\nu$ 和均匀背景场，用周期流场
+$\mathbf u=A(\sin kz+\cos ky,\,\sin kx+\cos kz,\,\sin ky+\cos kx)$
+作初值检验。此流场满足 $\nabla\times\mathbf u=k\mathbf u$，绝对压强为 $p_*-\rho|\mathbf u|^2/2$，$p_*$ 是零流速位置的参考绝对压强。用恒等式 $|\mathbf u|^2+2|S|^2/k^2=6A^2$ 和 $\lambda_1^2\le 2|S|^2/3$，沿 $kx=ky=kz$ 的对角线可以达到最大压应力降。结果是
+
+$$
+\frac{p_*-\min q_{\min}}{\rho}
+=
+\begin{cases}
+3A^2+\dfrac23\nu^2k^2, & \nu k\le3A/\sqrt2,\\[4pt]
+2\sqrt2\,\nu Ak, & \nu k\ge3A/\sqrt2 .
+\end{cases}
+$$
+
+若只看绝对压强，其最大下降为 $3\rho A^2$，与波数无关。方向压应力加入黏性应力后，即便这一静压降低于阈值，缩短波长也可使 $q_{\min}$ 达到候选空腔下限。这是单相解触及所设阈值的判据。
+
+## 八、表层张力与空腔反馈
+
+空腔形成后，以 $\mathbf n$ 为界面法向、$\kappa$ 为对球形空腔取正的曲率，取表面张力 $\sigma_s$ 在界面上均匀，并忽略泡内黏性应力。界面法向应力平衡为
+
+$$
+p_{\rm 泡}
+-\bigl(p_{\rm abs}-2\rho\nu\,\mathbf n\cdot S\mathbf n\bigr)
+=\sigma_s\kappa .
+$$
+
+球形空腔半径为 $R$ 时，$\kappa=2/R$。均匀 $\sigma_s$ 给出的表层能量为 $E_s=4\pi R^2\sigma_s$，因此 $dE_s/dV=2\sigma_s/R$。界面变形时，表层能量计入整体能量账。
+
+在球对称、液体密度和黏度取常数、外部液体近似无限的条件下，径向动量与界面应力给出
+
+$$
+\rho\left(R\ddot R+\frac32\dot R^2\right)
+=p_{\rm 泡}-p_\infty-\frac{2\sigma_s}{R}
+-\frac{4\rho\nu}{R}\dot R .
+$$
+
+$p_\infty$ 为远处液压。起初静止、且 $p_{\rm 泡}>p_\infty$ 时，临界半径为 $R_c=2\sigma_s/(p_{\rm 泡}-p_\infty)$。低于它时起初收缩，高于它时起初膨胀。界面运动通过做功与能量通量改变附近的 $U_i$，进而更新 $K$、黏度和液体应力。
+
+自然单位下 $[\sigma_s]=\mathrm{GeV}^3$、$[\kappa]=\mathrm{GeV}$，故 $\sigma_s\kappa$ 与压应力同为 $\mathrm{GeV}^4$。若由场模型计算表层张力，可以从平面平衡界面的法向与切向压应力差 $\sigma_s=\int(p_N-p_T)\,dn$ 入手。两侧的应力剖面、起泡条件和 $p_{\rm cav}(K)$ 的定标仍待建立。上述结果给出从单相流到移动空腔边界的候选模型，任意初值的全局光滑性仍待证明。
