@@ -169,6 +169,35 @@ E_{\rm P}^2(a)=\frac{1}{\gamma_g(a)}
 
 式（2.1）和式（2.3）把场强明确写进引力系数，几何微分仍只对三维空间度规作用。若把 $a$ 也作为量子态的独立变量，需要由主线作用量确定场强的共轭动量、它与几何动量的耦合及相应的约束项。
 
+### 宇宙学项的能量写法
+
+令 $\varepsilon_{\rm vac}(a)$ 表示真空能量密度。若真空贡献满足压强等于负的能量密度，可把宇宙学项写成场强与真空能量密度的乘积。这里保留光速 $c$。
+
+**式（2.4）**
+
+```math
+\begin{aligned}
+\Lambda(a)
+&=\frac{8\pi G(a)}{c^4}\,\varepsilon_{\rm vac}(a)\\[3pt]
+&=\frac{8\pi}{c^2}\,\gamma_g(a)\,\varepsilon_{\rm vac}(a).
+\end{aligned}
+```
+
+代回场方程，把真空项移到右边。$R_{\mu\nu}$ 是时空里奇张量，$R$ 是四维时空标量曲率，$g_{\mu\nu}$ 是时空度规。$T_{\mu\nu}$ 是尚未计入上式真空贡献的物质应力–能量张量。
+
+**式（2.5）**
+
+```math
+\begin{aligned}
+R_{\mu\nu}-\frac12 Rg_{\mu\nu}
+&=\frac{8\pi\gamma_g(a)}{c^2}\\[-1pt]
+&\quad\times\left[T_{\mu\nu}
+-\varepsilon_{\rm vac}(a)g_{\mu\nu}\right].
+\end{aligned}
+```
+
+若场强与真空能量密度的乘积恒定，式（2.4）给出常数 $\Lambda$。若乘积演化，右边带场强系数的总源仍须满足协变守恒。这一步给出宇宙学项的换写，$\varepsilon_{\rm vac}(a)$ 的演化须由主线动力学确定。
+
 ## 三、贝肯斯坦–霍金黑洞熵
 
 取视界耦合 $G_{\rm H}=c^2\gamma_{\rm H}$。在贝肯斯坦–霍金面积律适用时，
