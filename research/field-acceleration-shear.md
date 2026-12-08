@@ -431,3 +431,30 @@ $T_*$ 是本节上界的有效时间界。对第五节的具体初值，速度�
 - 2026 年 11 月 20 日，Levent Alpöge（Anthropic）和 Tristan Buckmaster（纽约大学）发布无外力爆破预印本和 Lean 代码，报告全空间与周期情形的构造。作者的公开仓库说明，区间算术证书及检验证书的计算尚未随仓库发布，打补丁后的 Lean 包在发布时也未重新构建。[作者发布仓库](https://github.com/tristanbuckmaster/navier-stokes) · [Terence Tao 的说明](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/)
 
 Clay 在 12 月 4 日更新中重申正在关注对 NS 声明的分析和检验，NS 题页仍标为 Active。本节的薄层估计和第五节初值的全局光滑性分别适用于各自条件。[Clay 12 月 4 日更新](https://www.claymath.org/news/millennium-prize-problems-update/) · [Clay NS 题页](https://www.claymath.org/millennium/navier-stokes-equation/)
+
+## 十四、三轴叠加的八涡旋闭合几何
+
+取波数 $k>0$、幅度系数 $C>0$，在边长 $2\pi/k$ 的周期盒中定义
+$$
+F(x,y,z)=\sin(kx)\sin(ky)\sin(kz),\qquad
+\mathbf g_i=C\,\nabla F\times\mathbf e_i\quad(i=x,y,z),\qquad
+\mathbf g=\sum_i\mathbf g_i=C\,\nabla F\times\mathbf b,\quad
+\mathbf b=\mathbf e_x+\mathbf e_y+\mathbf e_z.
+$$
+三个分量沿三条穿过原点的坐标轴规定旋转方向。$F$ 无量纲，若 $\mathbf g$ 取加速度单位，则 $C$ 的量纲为加速度乘长度。合场可写成 $\mathbf g=C\nabla\times(F\mathbf b)$，所以 $\nabla\cdot\mathbf g=0$。例如，$g_x=C(\partial_yF-\partial_zF)$ 含因子 $\sin(kx)$，在 $x=0,\pm\pi/k$ 上法向分量为零。其余两个方向同理，三个坐标面将周期盒分成八个互不穿越的区域。
+
+场线满足 $\mathbf g\cdot\nabla F=0$ 和 $\mathbf g\cdot\mathbf b=0$。因此它们沿 $F$ 的等值面与垂直于 $\mathbf b$ 的平面的交线运动。八格中心为
+$$
+\mathbf x_{\boldsymbol\sigma}
+=\frac{\pi}{2k}(\sigma_x,\sigma_y,\sigma_z),\qquad
+\sigma_x,\sigma_y,\sigma_z\in\{-1,1\}.
+$$
+在这些点，$F(\mathbf x_{\boldsymbol\sigma})=\sigma_x\sigma_y\sigma_z$，$\nabla F=0$，且 Hessian 为 $D^2 F=-k^2F\,I$。限制到通过该点且垂直于 $\mathbf b$ 的平面上，$F$ 有非退化极值，靠近该点的正则等值线是闭合回路。合场在格中心附近满足
+$$
+\mathbf g(\mathbf x_{\boldsymbol\sigma}+\boldsymbol\xi)
+=Ck^2\sigma_x\sigma_y\sigma_z\,\mathbf b\times\boldsymbol\xi
++O(|\boldsymbol\xi|^2).
+$$
+以同一个 $\mathbf b$ 为旋向基准，$\sigma_x\sigma_y\sigma_z=+1$ 和 $-1$ 各有四格，所以得到四个正转、四个反转的局部闭合涡旋。坐标原点是八格的交界，$\mathbf g(0)=0$，它与八个格中心的位置不同。
+
+这是周期三维向量场的闭合与旋向结论。合场在格中心有非零旋度，若将它解释为场力，需要从仓库的三维方向响应及实际源分布推出该结构，并验证它在后续演化中如何变化。无外力 NS 的有限时间爆破还需要证明，从符合题设的初始速度出发，解在某个有限时间内无法继续保持光滑。[三维方向响应](unified-field-natural-units.md#7三维矢量场与各向异性响应) · [Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
