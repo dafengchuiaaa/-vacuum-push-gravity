@@ -1162,6 +1162,60 @@ $$
 
 这段加速真实存在，然而若用这个涡心横向随流尺度作标准 NS 缩放，它的速度增益低于保持 $Mr_\perp$ 不变所需的增益。这里的 $r_\perp$ 是涡心的无穷小横向随流尺度，全场速度峰可位于涡心之外。该计算约束这组修正初值的首段加速，后续演化仍需独立分析。
 
+### 用已验证的传递项同时推动峰值和横向收缩
+
+上一构造 $\mathbf V-\delta\mathbf W$ 让速度峰起步上涨，但其非线性传递在初始时将能量从偶波数送回奇波数。沿用已验证的 $\mathbf V$ 产生 $\mathbf W=\mathcal N(\mathbf V,\mathbf V)$ 的关系，另取
+
+$$
+\begin{aligned}
+\mathbf W_4(\mathbf y)&=\mathbf W(2\mathbf y),\\
+\mathbf Q&=\mathcal N(\mathbf W,\mathbf W)
+=-\tfrac18\bigl(\sin(2y_2+2y_3),\,
+\sin(2y_3+2y_1),\,\sin(2y_1+2y_2)\bigr),\\
+\mathbf B&=\mathbf W+\mathbf W_4+\mathbf Q,\qquad
+\boxed{\mathbf u_0=U(\mathbf V+\delta\mathbf B)} .
+\end{aligned}
+$$
+
+这三个增量均为无散场，保持八格旋转、平移、涡心反演和循环置换的对称性。$\mathbf V$ 的波数三个分量全奇，$\mathbf B$ 的波数三个分量全偶。对无量纲速度 $\mathbf u/U$，按 $\tau=Ukt$ 计时，偶波数部分初始收到的非线性能量功率恰为
+
+$$
+\big\langle \delta\mathbf B,\ \mathbf W+\delta^2\mathcal N(\mathbf B,\mathbf B)\big\rangle
+=\delta\|\mathbf W\|_2^2>0.
+$$
+
+这里 $\mathbf W_4,\mathbf Q$ 的频率支持与 $\mathbf W$ 不交，且 $\mathbf B$ 的非线性自作用不给自己的总动能做净功。奇波数初始长度为 $\sqrt3$，上述接收分量的长度都更大。加上黏性后，偶波数动能的净增长率仍为正，只要 $\delta$ 充分小并且取 $\nu k/U=\delta^2$。
+
+对每个扰动方向，仍在实际移动峰点计算压力功。用前文的 $H$、$\mathbf G$ 及 $\mathbf G_{\mathbf D}=\nabla(\mathbf V\cdot\mathbf D)(\mathbf y_*)$，峰点位移给出的贡献为
+$-\mathbf G^{\mathsf T}H^{-1}\mathbf G_{\mathbf D}$。速度的三个增量在 $\mathbf y_*$ 都为零。有限卷积和峰点位移给出下表。最后两列均按无量纲变量计算。
+
+| 扰动方向 $\mathbf D$ | $\mathbf V\cdot\mathcal C(\mathbf V,\mathbf D)(\mathbf y_*)$ | 峰点位移贡献 | $\partial_\tau\ln M$ 的一阶系数 | 涡心轴向梯度 |
+| --- | ---: | ---: | ---: | ---: |
+| $\mathbf W$ | $-1$ | $1/4$ | $-3/8$ | $-1$ |
+| $\mathbf W_4$ | $2$ | $-1/2$ | $3/4$ | $2$ |
+| $\mathbf Q$ | $7/22$ | $-1/8$ | $17/176$ | $-1/2$ |
+
+因此在 $\tau=O(\delta)$ 内，沿用前一小节的同一短时估计，实际速度峰与涡心轴向伸缩率满足
+
+$$
+\partial_\tau\ln M
+=\tfrac{83}{176}\delta-\tfrac38\tau+O((\delta+\tau)^2),
+\qquad
+\frac{s_\parallel}{Uk}
+=\tfrac12\delta-\tau+O((\delta+\tau)^2).
+$$
+
+涡心第一段横向收缩到 $\tau_{\rm c}=\delta/2+O(\delta^2)$ 结束。速度峰在这一整段内上升，并且
+
+$$
+\boxed{
+\ln\frac{M(\tau_{\rm c})r_\perp(\tau_{\rm c})}{M(0)r_\perp(0)}
+=\tfrac{89}{704}\delta^2+O(\delta^3)>0
+}
+$$
+
+对充分小的正 $\delta$ 成立。这给出了一个首段同时发生前向波数传递、峰值增长和横向收缩，并且峰值增益超过同段横向收缩的初值。$r_\perp$ 仍是涡心的无穷小随流尺度，$M$ 仍是全场峰值。接力还需证明同一个聚焦区域在收缩后保持这种传递关系，才能在各尺度上统一重复。
+
 ### 变黏度界面交换的失黏检验
 
 单独考虑第六节的封闭界面交换。假定有限个等质量层、每层至多 $N$ 个邻层、$\ell,\tau>0$ 固定，且沿用非负内能零点，满足 $U_i=T_i+H_i$、$H_i\ge0$、$U_i(0)>0$。在这个交换律中，耗散热分给两侧，每层收到的热量非负，所以 $T_i\le U_i$ 保持成立。由 $0\le\chi_{ij}\le1$，
