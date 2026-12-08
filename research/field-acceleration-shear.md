@@ -383,6 +383,46 @@ $$
 
 就能延续光滑解。这里对动能的积分使用 $2/n_K$，对光滑性的检验使用 $6/n_K$。需要从原演化估计的是高 $K_v$ 区域对后一个积分的贡献。仅知道动能随时间下降，尚未控制这部分。
 
+### 对高速度区域的超额动能求导
+
+记 $q=|\mathbf u|^2/2$。$K_v>1-\epsilon$ 等价于
+$q>\tfrac{v_*^2}{2}[(1-\epsilon)/\epsilon]^{2/n_K}$，因此可以直接用 $q$ 作阈值。对任意 $\lambda>0$，令
+
+$$
+\Omega_\lambda(t)=\{\mathbf x:q(\mathbf x,t)>\lambda\},
+\qquad
+E_\lambda(t)=\rho\int_{\mathbb R^3}(q-\lambda)_+\,d^3x .
+$$
+
+从常黏度、无外力的原方程得到
+
+$$
+D_t q=-\frac{\mathbf u\cdot\nabla p}{\rho}
++\nu\Delta q-\nu|\nabla\mathbf u|^2 .
+$$
+
+对 $E_\lambda$ 求时间导数时，超额动能 $q-\lambda$ 在移动边界上为零，故边界运动没有额外项。不可压缩使对流积分消失。在正则水平面上取 $\Omega_\lambda$ 的外法向 $\mathbf n$，沿该方向 $q$ 下降，所以 $\partial_{\mathbf n}q=-|\nabla q|$。于是
+
+$$
+\boxed{
+\frac{dE_\lambda}{dt}
+=-\int_{\partial\Omega_\lambda}p\,\mathbf u\cdot\mathbf n\,dA
+-\rho\nu\int_{\Omega_\lambda}|\nabla\mathbf u|^2\,d^3x
+-\rho\nu\int_{\partial\Omega_\lambda}|\nabla q|\,dA .
+}
+$$
+
+可用正部函数的平滑近似对非正则水平作积分表述。压力功与压力零点无关，因为 $\int_{\partial\Omega_\lambda}\mathbf u\cdot\mathbf n\,dA=0$。最后两项分别是区域内的黏性耗散与黏性越过速度水平面的扩散损失。对总动能求导时压力项消失，此处局部压力功保留下来。
+
+对阈值求导还有 $\partial_\lambda E_\lambda=-\rho|\Omega_\lambda|$，在可微点成立。对阈值积分则有
+
+$$
+\int_0^\infty \lambda E_\lambda(t)\,d\lambda
+=\frac{\rho}{6}\int_{\mathbb R^3} q(\mathbf x,t)^3\,d^3x .
+$$
+
+因此上一小节的全空间继续条件可以直接用这些超额能量表示。需要控制的是各速度水平面上的净压力输入，能否在黏性损失之后仍把高速度区域的加权能量推到不可积。
+
 ## B 周期全局光滑
 
 在 $\mathbb T^3$ 上，B 项同样取无外力。以下结果给出具体初值族、短时上界和全局光滑的充分条件，任意周期初值的一般结论仍待证明。
