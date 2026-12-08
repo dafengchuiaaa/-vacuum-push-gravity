@@ -265,6 +265,63 @@ $$
 
 取 $\mathbb R^3$、无外力、恒密度 $\rho>0$、恒黏度 $\nu>0$。A 项要求任意满足题设衰减条件的光滑无散初值均有全局光滑解。本节在同一条推导中使用[共用动量方程](#方程压强和总动能)、[连续形变公式](#十八沿流体轨迹的形变接力)及[速度读出](#十五速度的有界表示光速刻度与爆破判据)。
 
+### 整体动能与涡量的连续传递
+
+记 $E=\tfrac{\rho}{2}\int|\mathbf u|^2\,d^3x$、$Y=\int|\boldsymbol\omega|^2\,d^3x$、$Z=\int|\nabla\boldsymbol\omega|^2\,d^3x$，以及整体涡量拉伸
+$\mathcal T=\int\boldsymbol\omega\cdot S\boldsymbol\omega\,d^3x$。
+直接用 $\mathbf u$ 和 $-\Delta\mathbf u$ 分别与原动量方程取内积。两种检验场都无散，故压力梯度在两次全空间积分中都消失。由此得到
+
+$$
+\boxed{
+E'=-\rho\nu Y,\qquad
+Y'=2(\mathcal T-\nu Z),\qquad
+E''=2\rho\nu(\nu Z-\mathcal T).
+}
+$$
+
+在 $Y>0$ 的非平凡演化上，$E$ 严格下降，可以用总动能来计时。把前两式相除，得到
+
+$$
+\frac{d\ln Y}{dE}
+=-\frac{2}{\rho\nu}\frac{\mathcal T-\nu Z}{Y^2}.
+$$
+
+保留做功的正负号，对上式求积分，
+
+$$
+\ln\frac{Y(t)}{Y(t_0)}
+=\frac{2}{\rho\nu}\int_{E(t)}^{E(t_0)}
+\frac{\mathcal T-\nu Z}{Y^2}\,dE .
+$$
+
+若这个有符号积分在有限候选时刻前有统一上界，则 $Y$ 有上界，解可以光滑延续。对被积项取正部可得到一个充分条件，其有限性等价于 $\ln(-E')$ 的正变差有限。
+
+### 全空间中可以出现动能负曲率
+
+整体压力功为零不足以令 $E''\ge0$。这一点可从第五节的周期算例在全空间构造出来。取其单位振幅、单位波数速度 $\mathbf V$，对应的周期向量势可取
+
+$$
+\mathbf A=(0,-\cos x-\cos(x+y),\cos y),\qquad
+\nabla\times\mathbf A=\mathbf V .
+$$
+
+取非零、非负、光滑紧支撑函数 $\chi$，令
+$\mathbf V_L=\nabla\times[\chi(\mathbf x/L)\mathbf A(\mathbf x)]$。
+这给出全空间光滑紧支撑、严格无散的速度形状。$\mathbf V_L=\chi(\mathbf x/L)\mathbf V+O(L^{-1})$，在这里所需的空间导数下仍有同阶误差。将慢变因子按周期格求平均，可得
+
+$$
+\mathcal T(\mathbf V_L)
+=L^3\langle\mathcal T_{\rm 密度}(\mathbf V)\rangle\int\chi^3\,d^3x+O(L^2),
+\qquad
+Z(\mathbf V_L)
+=L^3\langle|\nabla\boldsymbol\omega_{\mathbf V}|^2\rangle\int\chi^2\,d^3x+O(L^2).
+$$
+
+第五节的符号积分给出 $\langle\mathcal T_{\rm 密度}(\mathbf V)\rangle>0$，故充分大的 $L$ 使 $\mathcal T(\mathbf V_L)>0$。再取初速 $U\mathbf V_L$，整体拉伸按 $U^3$ 增长，而耗散按 $U^2$ 增长。只要 $U\mathcal T(\mathbf V_L)>\nu Z(\mathbf V_L)$，便有 $E''(0)<0$。这个全空间算例说明，A 项需要控制负曲率的累计量；不能由整体压力功为零推出总动能曲线始终凸。
+
+<details>
+<summary>局部能量矩和连续传动的补充推导</summary>
+
 ### 局部动能与连续形变
 
 记 $q=|\mathbf u|^2/2$。原动量方程给出
@@ -340,6 +397,8 @@ $$
 这也是用完整 $K_v$ 分布写出的延续条件。上面的平方恒等式进一步给出：只要 $\int_0^T\int p^2q^2\,d^3x\,dt<\infty$，$F$ 在有限时刻 $T$ 前便有上界。目前尚未从任意合规初值的原方程得到这条时空界。
 
 此前的[末段动能耗散必要条件](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/95246bcf9088bb261c4454e418d920849c0601ef/research/field-acceleration-shear.md#消去分界波数后的能量判据)给出独立核对。固定速度水平的做功估计保留在[原推导记录](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/2fcc899c3993f2f43eee3d6d93e56a3bde8a3f16/research/field-acceleration-shear.md#对高速度区域的超额动能求导)。
+
+</details>
 
 ## B 周期全局光滑
 
