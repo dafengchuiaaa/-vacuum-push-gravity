@@ -746,6 +746,35 @@ $$
 
 前一段形变所形成的涡量方向和幅值进入下一段，黏性扩散按同一流映射传递。上式沿同一条流体轨迹成立，可以用来计算沿途的拉伸继承。
 
+### 涡心旋转与随流面积
+
+对第十四节的等权初值，以任一涡心为原点，速度关于中心反演为奇函数，并在三个坐标循环置换下协变。这两个对称性由光滑解的唯一性保持。涡心固定，涡量沿 $\widehat{\mathbf b}=\mathbf b/|\mathbf b|$。无穷小随流球在涡心的形变可用一个轴向尺度 $r_\parallel$ 和一个横向尺度 $r_\perp$ 描述。坐标循环置换使横截面内的线性流动为均匀伸缩与旋转的叠加，故两条横向半轴相等。不可压缩给出 $r_\parallel r_\perp^2$ 不变。
+
+记 $\omega_\parallel=\widehat{\mathbf b}\cdot\boldsymbol\omega$，则轴向速度梯度为 $\dot r_\parallel/r_\parallel$。将涡量方程投影到该轴，并用横向面积与轴向尺度的关系，得到
+
+$$
+\frac{d}{dt}\omega_\parallel
+=\frac{\dot r_\parallel}{r_\parallel}\omega_\parallel+\nu\Delta\omega_\parallel,
+\qquad
+\boxed{
+\frac{d}{dt}\left(\omega_\parallel r_\perp^2\right)
+=\nu r_\perp^2\Delta\omega_\parallel .
+}
+$$
+
+这里 $\Delta\omega_\parallel$ 在涡心取值。在线性近似下，横截面的切向速度为 $u_{\rm 转}=\omega_\parallel r_\perp/2$，因此 $u_{\rm 转}r_\perp$ 与 $\omega_\parallel r_\perp^2$ 只差常数。涡量拉伸对 $\omega_\parallel$ 的放大与随流横向面积的缩小在这个乘积中抵消。
+
+对有限的随流闭合曲线 $\mathcal C(t)$，同一关系的积分形式由原动量方程给出：
+
+$$
+\frac{d}{dt}\oint_{\mathcal C(t)}\mathbf u\cdot d\mathbf x
+=\nu\oint_{\mathcal C(t)}\Delta\mathbf u\cdot d\mathbf x .
+$$
+
+压力梯度和由曲线运动产生的动能梯度沿闭合曲线的积分均为零。压力仍可在局部交换动能，也可以改变形变。
+
+如果涡心在一段时间里保持为 $|\omega_\parallel|$ 的局部极大点，且 $\omega_\parallel$ 在那里非零，则 $\omega_\parallel\Delta\omega_\parallel\le0$，故 $|\omega_\parallel|r_\perp^2$ 在这段时间内不增长。涡心是否长期保持这一极值性质，以及环量能否通过黏性从邻域补入，仍需由原方程控制。这里约束的是涡心附近的旋转分量，有限距离处的总速度峰 $M$ 还含其他分量。
+
 ## 十九、等权八涡旋的振幅与全局光滑范围
 
 令 $\mathbf y=k\mathbf x$、$s=\nu k^2t$、$\mathbf v=\mathbf u/(\nu k)$，记 $R=U/(\nu k)$。则 $\mathbf v$ 在边长 $2\pi$ 的周期盒上满足无外力、黏度为 $1$ 的不可压缩 NS。采用展开 $\mathbf v(\mathbf y,s)=\sum_{\mathbf m}\widehat{\mathbf v}_{\mathbf m}(s)e^{i\mathbf m\cdot\mathbf y}$，并在下文以欧氏范数取傅里叶系数的模。初值具有六个非零系数，波数长度均为 $\sqrt3$，每个系数的模为 $\sqrt2 R/4$。零模为零。初值在任意两个坐标同时平移 $\pi$ 时不变，光滑演化保持该对称性，因此可出现的波数三个分量同奇偶，最小非零波数长度为 $\sqrt3$。
