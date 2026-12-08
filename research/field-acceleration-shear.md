@@ -701,3 +701,76 @@ $$
 $$
 
 前一段形变所形成的涡量方向和幅值进入下一段，黏性扩散按同一流映射传递。上式沿同一条流体轨迹成立，可以用来计算沿途的拉伸继承。
+
+## 十九、等权八涡旋的振幅与全局光滑范围
+
+令 $\mathbf y=k\mathbf x$、$s=\nu k^2t$、$\mathbf v=\mathbf u/(\nu k)$，记 $R=U/(\nu k)$。则 $\mathbf v$ 在边长 $2\pi$ 的周期盒上满足无外力、黏度为 $1$ 的不可压缩 NS。采用展开 $\mathbf v(\mathbf y,s)=\sum_{\mathbf m}\widehat{\mathbf v}_{\mathbf m}(s)e^{i\mathbf m\cdot\mathbf y}$，并在下文以欧氏范数取傅里叶系数的模。初值具有六个非零系数，波数长度均为 $\sqrt3$，每个系数的模为 $\sqrt2 R/4$。零模为零。初值在任意两个坐标同时平移 $\pi$ 时不变，光滑演化保持该对称性，因此可出现的波数三个分量同奇偶，最小非零波数长度为 $\sqrt3$。
+
+### 起步时的波数转移
+
+将初值代入压力投影后的方程，得到
+
+$$
+\partial_s\mathbf v(0)+3\mathbf v(0)=
+\frac{R^2}{4}
+\begin{pmatrix}
+\sin(2y_2)+\sin(2y_3)\\
+\sin(2y_3)+\sin(2y_1)\\
+\sin(2y_1)+\sin(2y_2)
+\end{pmatrix}.
+$$
+
+新项只含波数长度 $2$ 的六个轴向分量。其动能占初始总动能的比例从 $(Rs)^2/4$ 起步。再求一次时间导数，长度 $\sqrt{11}$ 的分量开始出现，其动能占比从 $3(Rs)^4/64$ 起步。原初值方向上的速度投影相对于初始振幅为 $e^{-3s}-(Rs)^2/8+O(s^3)$。这些是局部时间展开，给出了向较高波数传输的起步系数。
+
+令 $A=\sum_{\mathbf m\ne0}|\widehat{\mathbf v}_{\mathbf m}|$、$D=\sum_{\mathbf m\ne0}|\mathbf m|^2|\widehat{\mathbf v}_{\mathbf m}|$。初始分量的衰减和新分量的增长给出
+
+$$
+A(0)=\frac{3\sqrt2}{2}R,\qquad
+A'(0^+)=\frac{3\sqrt2}{4}R(R-6).
+$$
+
+因此 $R<6$ 时 $A$ 起步下降，$R>6$ 时起步增长。直接估计非线性卷积给出 $A'+(1-A/\sqrt3)D\le0$，从而 $R<\sqrt{2/3}$ 足以使解全局光滑。下面利用压力投影进一步扩大这个范围。
+
+### 利用压力投影的统一振幅界
+
+对每个 $\mathbf m\ne0$，记 $\mathbf P_{\mathbf m}$ 为投影到 $\mathbf m^\perp$ 的正交投影，$\mathbf e_{\mathbf m}=\mathbf m/|\mathbf m|$。卷积中 $\mathbf p+\mathbf q=\mathbf m$，且 $\mathbf p\cdot\widehat{\mathbf v}_{\mathbf p}=0$。将有序对 $(\mathbf p,\mathbf q)$ 与 $(\mathbf q,\mathbf p)$ 平均后，令 $\mathbf a=\widehat{\mathbf v}_{\mathbf p}$、$\mathbf b=\widehat{\mathbf v}_{\mathbf q}$，得到
+
+$$
+\left|
+\frac{\mathbf P_{\mathbf m}
+[(\mathbf a\cdot\mathbf m)\mathbf b+(\mathbf b\cdot\mathbf m)\mathbf a]}{2|\mathbf m|}
+\right|
+\le \frac{|\mathbf a\cdot\mathbf e_{\mathbf m}|\,|\mathbf P_{\mathbf m}\mathbf b|
++|\mathbf b\cdot\mathbf e_{\mathbf m}|\,|\mathbf P_{\mathbf m}\mathbf a|}{2}
+\le \frac{|\mathbf a||\mathbf b|}{2}.
+$$
+
+最后一步对平行分量与垂直分量应用柯西–施瓦茨不等式。记
+
+$$
+X=\sum_{\mathbf m\ne0}\frac{|\widehat{\mathbf v}_{\mathbf m}|}{|\mathbf m|},
+\qquad
+L=\sum_{\mathbf m\ne0}|\mathbf m|\,|\widehat{\mathbf v}_{\mathbf m}|.
+$$
+
+则 $A^2\le XL$，且
+
+$$
+X'+L\le \frac12 A^2\le \frac12 XL.
+$$
+
+若 $X(0)<2$，则 $X$ 持续下降，且 $\int L\,ds$ 和 $\int A^2\,ds$ 在最大光滑存在区间上有限。由 $\|\mathbf v\|_\infty\le A$ 和第十七节的继续估计，解全局光滑。初值满足 $X(0)=\sqrt{3/2}\,R$，因而 $R<\sqrt{8/3}$ 足以全局光滑。
+
+在 $R=\sqrt{8/3}$ 时，$X(0)=2$。起步的长度 $\sqrt3$ 与长度 $2$ 两组分量给出
+
+$$
+X'(0^+)=-3X(0)+\frac{3\sqrt2}{8}R^2=-6+\sqrt2<0.
+$$
+
+因此端点同样进入 $X<2$ 的范围。可明确得到的充分条件是
+
+$$
+\boxed{U\le\sqrt{\frac83}\,\nu k}.
+$$
+
+按局部解对这族平滑初值的连续依赖，端点之上也存在一段全局光滑范围，其宽度尚未定量。$R=6$ 仍只对应 $A$ 的起步增减。以上估计没有给出发生爆破的振幅。
