@@ -198,7 +198,69 @@ R_{\mu\nu}-\frac12 Rg_{\mu\nu}
 
 若场强与真空能量密度的乘积恒定，式（2.4）给出常数 $\Lambda$。若乘积演化，右边带场强系数的总源仍须满足协变守恒。这一步给出宇宙学项的换写，$\varepsilon_{\rm vac}(a)$ 的演化须由主线动力学确定。
 
-## 三、贝肯斯坦–霍金黑洞熵
+## 三、场熵定律（候选）
+
+### 熵与有界场密度
+
+令 $U$ 为内能，$V$ 为物理体积，$a$ 为归一化场强。$\Omega(U,V,a)$ 是在给定宏观条件和边界条件下可区分的微观场状态数。候选定律把熵的系数写成与无量纲场密度 $K(a)$ 成正比，并沿用同一条有界曲线。
+
+**式（3.1）**
+
+```math
+\begin{gathered}
+S_{\rm 场}=B(a)\ln\Omega(U,V,a),\\[3pt]
+B(a)=k_B\frac{K(a)}{K(a_{\rm ref})}.
+\end{gathered}
+```
+
+**式（3.2）**
+
+```math
+K(a)=\frac{1}{1+(a/a_K)^{n_K}}.
+```
+
+$a_K$ 是 $K=1/2$ 时的场强，$n_K$ 是曲线指数。$a_{\rm ref}$ 是参考场强，$K(a_{\rm ref})$ 须非零。$k_B$ 是参考定标用的玻尔兹曼常数，$B(a)$ 是随场强变化的候选熵系数。以国际单位制写，两者的单位都为焦耳每开尔文。[现行符号与有界曲线](model-symbols.md) · [热力学核验记录](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md#三有界场密度与候选熵)
+
+### 熵变、温度和压强
+
+对式（3.1）求全微分，在 $a>0$ 时得到
+
+**式（3.3）**
+
+```math
+dS_{\rm 场}
+=B(a)\,d\ln\Omega
+-n_K(1-K)\,S_{\rm 场}\frac{da}{a}.
+```
+
+第一项来自状态数变化，第二项来自熵系数沿有界曲线变化。若 $U,V,a$ 可作为独立状态变量，并采用平衡热力学的熵表象，温度 $T$ 和压强 $p$ 分别由固定场强的能量偏导与体积偏导确定。
+
+**式（3.4）**
+
+```math
+\begin{aligned}
+\frac{1}{T}
+&=B(a)\left(\frac{\partial\ln\Omega}{\partial U}\right)_{V,a},\\[3pt]
+\frac{p}{T}
+&=B(a)\left(\frac{\partial\ln\Omega}{\partial V}\right)_{U,a}.
+\end{aligned}
+```
+
+两式相除，在温度对应的偏导非零时，公共系数 $B(a)$ 约掉。
+
+**式（3.5）**
+
+```math
+p=
+\frac{(\partial\ln\Omega/\partial V)_{U,a}}
+     {(\partial\ln\Omega/\partial U)_{V,a}}.
+```
+
+场强仍可通过微观状态数影响压强。若实际过程约束使 $a$ 随 $U$ 或 $V$ 改变，沿该约束求导时须计入对应的场强变化项。微观状态的计数规则和系数随场强变化的关系仍待检验。黑洞应用还需要给出事件视界及其附近的场状态如何计数。
+
+### 三、贝肯斯坦–霍金黑洞熵
+
+以下是广义相对论的黑洞熵对照。
 
 取视界耦合 $G_{\rm H}=c^2\gamma_{\rm H}$。在贝肯斯坦–霍金面积律适用时，
 
