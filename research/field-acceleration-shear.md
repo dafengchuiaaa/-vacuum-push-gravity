@@ -263,7 +263,80 @@ $$
 
 ## A 全空间全局光滑
 
-在 $\mathbb R^3$ 上，A 项要求无外力且初值光滑、无散并满足题设的衰减条件，证明对任意该类初值都存在全局光滑解。本稿的光滑性推导目前集中在 B 项的周期初值和充分条件。
+在 $\mathbb R^3$ 上，A 项要求无外力且初值光滑、无散并满足题设的衰减条件，证明对任意该类初值都存在全局光滑解。以下从原方程推导适用于全空间的延续充分条件。
+
+### 全空间的高波数延续条件
+
+采用 $\widehat{\mathbf u}(\boldsymbol\xi)=(2\pi)^{-3}\int e^{-i\mathbf x\cdot\boldsymbol\xi}\mathbf u(\mathbf x)\,d^3x$，使物理空间的乘积对应通常的频谱卷积。记
+
+$$
+H(t)=\int_{\mathbb R^3}|\widehat{\mathbf u}|^2\,d^3\xi,\qquad
+Y(t)=\int_{\mathbb R^3}|\boldsymbol\xi|^2|\widehat{\mathbf u}|^2\,d^3\xi .
+$$
+
+$H$、$Y$ 分别是按这一傅里叶归一化计的速度平方积分、涡量平方积分。由动能等式 $H'=-2\nu Y$。对任意分界波数 $N>0$，令
+
+$$
+X_{>N}=\int_{|\boldsymbol\xi|>N}\frac{|\widehat{\mathbf u}|}{|\boldsymbol\xi|}\,d^3\xi,\quad
+L_{>N}=\int_{|\boldsymbol\xi|>N}|\boldsymbol\xi|\,|\widehat{\mathbf u}|\,d^3\xi,\quad
+A_{\le N}=\int_{|\boldsymbol\xi|\le N}|\widehat{\mathbf u}|\,d^3\xi .
+$$
+
+B 项的压力投影配对逐对适用于连续波数。由 $A_{>N}^2\le X_{>N}L_{>N}$，
+
+$$
+X_{>N}'+(\nu-X_{>N}/2)L_{>N}
+\le A_{\le N}\sqrt{X_{>N}L_{>N}}+\tfrac12 A_{\le N}^2 .
+$$
+
+当 $X_{>N}<2\nu$ 时，将右侧混合项和耗散项配方，得到
+
+$$
+\left(\nu X_{>N}-\tfrac14 X_{>N}^2\right)'
+\le\tfrac{\nu}{2} A_{\le N}^2 .
+$$
+
+因此，从某个时刻 $t_0$ 开始，若 $X_{>N}(t_0)<2\nu$，并且
+
+$$
+\frac{\nu}{2}\int_{t_0}^T A_{\le N}^2\,dt
+<
+\left(\nu-\frac{X_{>N}(t_0)}2\right)^2,
+$$
+
+则到有限候选时刻 $T$，高波数始终在界内并保有统一余量。回到配方前的不等式，留出一部分耗散后可得 $\int_{t_0}^T L_{>N}\,dt<\infty$，从而 $\int_{t_0}^T (A_{\le N}+A_{>N})^2\,dt<\infty$。这个积分控制 $\int_{t_0}^T\|\mathbf u\|_\infty^2\,dt$。与共用的速度继续估计一样，对全空间原方程用 $-\Delta\mathbf u$ 作内积，可把涡量平方积分一直控制到 $T$，由全空间的局部 $H^1$ 继续理论延续光滑解。
+
+### 消去分界波数后的能量判据
+
+设 $h(t)=H(t)-H(T^-)$。将上面的低波数积分与高波数初值分别用同一份动能账估计。三维球坐标直接给出
+
+$$
+\int_{|\boldsymbol\xi|\le N}\frac{d^3\xi}{|\boldsymbol\xi|^2}=4\pi N,\qquad
+\int_{|\boldsymbol\xi|>N}\frac{d^3\xi}{|\boldsymbol\xi|^4}=\frac{4\pi}{N}.
+$$
+
+于是
+
+$$
+\frac{\nu}{2}\int_t^T A_{\le N}^2\,ds
+\le \pi N h(t),\qquad
+\frac{X_{>N}(t)^2}{4}\le\frac{\pi Y(t)}{N}.
+$$
+
+若 $T$ 是有限的最大光滑存在时间，延续条件必对每个 $N>0$ 都无法成立，因而
+
+$$
+\sqrt{\frac{\pi Y(t)}{N}}+\sqrt{\pi Nh(t)}\ge\nu .
+$$
+
+此时 $h(t)>0$，否则 $H'=-2\nu Y$ 会使解在余下时段为零。取 $N=\sqrt{Y(t)/h(t)}$，消去分界波数，得到
+
+$$
+\boxed{Y(t)\,[H(t)-H(T^-)]\ge\frac{\nu^4}{16\pi^2}.}
+$$
+
+再用 $(h^2)'=-4\nu Yh$ 从 $t$ 积分到 $T$，得到 $h(t)\ge \nu^{5/2}\sqrt{T-t}/(2\pi)$。因此只要能对任意有限候选时刻证明
+$\liminf_{t\uparrow T}Y(t)[H(t)-H(T^-)]=0$，或者证明 $H(t)-H(T^-)=o(\sqrt{T-t})$，就能由这条路线完成 A 项。现有总动能等式只保证 $h(t)\to0$ 及 $\int Y\,dt<\infty$，仍允许 $h(t)$ 与 $\sqrt{T-t}$ 同阶。是否能从实际三维动力学排除这种耗散速率，是这一判据留下的缺口。
 
 ## B 周期全局光滑
 
