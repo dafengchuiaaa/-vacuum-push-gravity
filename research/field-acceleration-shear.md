@@ -680,3 +680,24 @@ $$
 $$
 
 因此最初一段 $M$ 下降、$1-K_{\max}$ 上升。原方程能否在后续反复推高速度峰，并使 $q_j$ 的乘积在有限实际时间内趋零，仍需证明。
+
+## 十八、沿流体轨迹的形变接力
+
+设 $\dot X(t)=\mathbf u(X(t),t)$。记 $\mathsf J(t,s)$ 为沿该轨迹从时刻 $s$ 到 $t$ 的流映射导数，满足 $\partial_t\mathsf J(t,s)=(\nabla\mathbf u)(X(t),t)\mathsf J(t,s)$、$\mathsf J(s,s)=I$。流映射的链式法则给出
+
+$$
+\boxed{\mathsf J(t_3,t_1)=\mathsf J(t_3,t_2)\mathsf J(t_2,t_1).}
+$$
+
+沿同一轨迹，原涡量方程为 $\frac{d}{dt}\boldsymbol\omega(X(t),t)=(\nabla\mathbf u)\boldsymbol\omega+\nu\Delta\boldsymbol\omega$。左乘 $\mathsf J(t,s)^{-1}$ 积分，得到
+
+$$
+\boxed{
+\boldsymbol\omega(X(t),t)
+=\mathsf J(t,s)\boldsymbol\omega(X(s),s)
++\nu\int_s^t
+\mathsf J(t,\tau)\Delta\boldsymbol\omega(X(\tau),\tau)\,d\tau.
+}
+$$
+
+前一段形变所形成的涡量方向和幅值进入下一段，黏性扩散按同一流映射传递。上式沿同一条流体轨迹成立，可以用来计算沿途的拉伸继承。
