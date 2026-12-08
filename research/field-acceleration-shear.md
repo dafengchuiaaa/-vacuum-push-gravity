@@ -296,6 +296,106 @@ $$
 
 若这个有符号积分在有限候选时刻前有统一上界，则 $Y$ 有上界，解可以光滑延续。对被积项取正部可得到一个充分条件，其有限性等价于 $\ln(-E')$ 的正变差有限。
 
+### 能量时钟与净拉伸的正交分解
+
+取 $H=\|\mathbf u\|_2^2=2E/\rho$。守恒账是 $E(t)+\rho\nu\int_0^tY(s)\,ds=E(0)$。在非平凡光滑段上，直接用实际动能 $E$ 作时钟，得到
+
+$$
+t-t_0=\frac1{\rho\nu}\int_{E(t)}^{E(t_0)}\frac{de}{Y(e)},
+\qquad
+\frac{d(1/Y)}{dE}=\frac{2(\mathcal T-\nu Z)}{\rho\nu Y^3}.
+$$
+
+这里 $Y(e)$ 是同一个解在动能为 $e$ 时的涡量平方积分。有限时间失去光滑性要求 $Y\to\infty$，即这笔有符号的净拉伸积分使 $1/Y$ 降到零。
+
+记 $\mathbf L=\mathbf P(\mathbf u\times\boldsymbol\omega)$，其中 $\mathbf P$ 是全空间无散投影。用 $\nabla\cdot\boldsymbol\omega=0$ 分部积分，得到 $\mathcal T=\langle\mathbf L,\nabla\times\boldsymbol\omega\rangle$。取
+
+$$
+\mathbf R=\nabla\times\boldsymbol\omega-\frac YH\mathbf u .
+$$
+
+$\mathbf L$ 和 $\mathbf R$ 都与 $\mathbf u$ 正交。由于 $\langle\nabla\times\boldsymbol\omega,\mathbf u\rangle=Y$、$Z=\|\nabla\times\boldsymbol\omega\|_2^2$，有
+
+$$
+\mathcal T-\nu Z
+=\langle\mathbf L,\mathbf R\rangle-\nu\|\mathbf R\|_2^2-\nu\frac{Y^2}{H}.
+$$
+
+最后一项与 $H'/H$ 精确相消，故
+
+$$
+\boxed{
+\frac{d}{dt}\ln\frac YH
+=
+\frac{\|\mathbf L\|_2^2}{2\nu Y}
+-\frac{2\nu}{Y}\left\|\mathbf R-\frac{\mathbf L}{2\nu}\right\|_2^2 .
+}
+$$
+
+这是一条整体的有符号等式。等价地，可把右端乘 $-1/(\rho\nu Y)$ 写成对动能 $E$ 的导数。延续所需的是这笔净量的累计上界。
+
+### 全空间低波数与动能衰减
+
+题设的快速衰减与无散条件给出 $\widehat{\mathbf u}_0(0)=0$，且有限一阶矩给出 $|\widehat{\mathbf u}_0(\boldsymbol\xi)|\le C|\boldsymbol\xi|\int |x||\mathbf u_0(x)|\,dx$。在压力投影后的原方程中，非线性项是 $-\mathbf P\nabla\cdot(\mathbf u\otimes\mathbf u)$。用热半群积分，得到
+
+$$
+|\widehat{\mathbf u}(\boldsymbol\xi,t)|\le C|\boldsymbol\xi|\,B(t),
+\qquad
+B(t)=\int |x|\,|\mathbf u_0(x)|\,dx+\int_0^t H(s)\,ds .
+$$
+
+用 $1-e^{-a|\boldsymbol\xi|^2}\le a|\boldsymbol\xi|^2$ 代入动能积分，有 $H\le aY+C a^{-5/2}B^2$。配平两项消去积分参数 $a$，得 $Y\ge cH^{7/5}B^{-4/5}$。结合 $H'=-2\nu Y$、$B'=H$，
+
+$$
+\frac{dH^{3/5}}{dB}\le -c\nu B^{-4/5}.
+$$
+
+积分后，$B(t)$ 有只依赖初值和黏度的上界。代回又得到 $H(t)\le C(1+t)^{-5/2}$。这些估计在解的实际光滑存在区间内成立。它们控制总动能与低波数端，高波数集中仍需另作控制。
+
+### 涡量方向差与相邻轨迹的连续传动
+
+由全空间无散速度的涡量表示，记 $r=x-y$，可将有符号拉伸写为
+
+$$
+\boldsymbol\omega(x)\cdot S(x)\boldsymbol\omega(x)
+=\frac{3}{4\pi}\int_{\mathbb R^3}
+\frac{(\boldsymbol\omega(x)\cdot\widehat r)
+[(\boldsymbol\omega(y)\times\boldsymbol\omega(x))\cdot\widehat r]}
+{|r|^3}\,dy .
+$$
+
+平行涡量对的贡献为零。对两条轨迹 $X_a,X_b$，用第十八节原式写 $\omega_a=\mathsf J_a\eta_a$，其中 $\eta_a$ 包含初始涡量和拉回粒子标签后的黏性积分。由 $\det\mathsf J_a=1$，
+
+$$
+\begin{aligned}
+\omega_a\times\omega_b
+&=\mathsf J_a^{-\mathsf T}(\eta_a\times\eta_b)
++\omega_a\times[(\mathsf J_b-\mathsf J_a)\eta_b],\\
+\mathsf J_b(t)-\mathsf J_a(t)
+&=\int_0^t\mathsf J_b(t,s)
+[\nabla\mathbf u(X_b(s),s)-\nabla\mathbf u(X_a(s),s)]
+\mathsf J_a(s)\,ds .
+\end{aligned}
+$$
+
+也可直接对叉积求导。令 $W(x,y)=\omega(x)\times\omega(y)$、$A(x)=\nabla\mathbf u(x)$，$D_{x,y}$ 为同时沿两条轨迹的物质导数。原涡量方程给出
+
+$$
+[D_{x,y}-\nu(\Delta_x+\Delta_y)]W
+=-A(x)^{\mathsf T}W+\omega(x)\times[(A(y)-A(x))\omega(y)].
+$$
+
+在 $\iint |W|^2/|x-y|\,dx\,dy$ 的时间导数里，黏性项恰为
+$-2\nu\iint (|\nabla_xW|^2+|\nabla_yW|^2)/|x-y|\,dx\,dy$。
+核的拉普拉斯只在对角线有贡献，而 $W(x,x)=0$。这个加权量的耗散仍需与拉伸核的 $|x-y|^{-3}$ 权重接起来。
+
+### 当前续算入口
+
+A 项仍取任意合规全空间初值。主线从[实际动能时钟](#能量时钟与净拉伸的正交分解)出发，用相邻轨迹的连续传动估计有符号净拉伸。需要证明的是：在任意有限候选时刻前，$Y/H$ 的对数增长有统一上界。一个可检验的方向是保留无散非线性与黏性残差的抵消，或从相邻轨迹的实际梯度差推出对涡量方向差的控制。上述公式已给出精确代入，A 项的普遍延续结论仍待证明。
+
+<details>
+<summary>全场等式的辅助核验</summary>
+
 ### 全空间中可以出现动能负曲率
 
 整体压力功为零不足以令 $E''\ge0$。这一点可从第五节的周期算例在全空间构造出来。取其单位振幅、单位波数速度 $\mathbf V$，对应的周期向量势可取
@@ -359,6 +459,8 @@ p(\mathbf x,t)=\frac{\rho}{4\pi|\mathbf x|^3}
 $$
 
 对这里的 $\mathbf V_L$，第一速度分量的平方积分为 $L^3$ 阶，而第二分量只来自截断函数的导数、平方积分为 $O(L)$，所以 $M$ 不是单位矩阵的倍数。压强在支撑外出现非零的方向项。若上面的速度场真沿紧支撑形状连续收缩，则在支撑外的时空邻域里 $\mathbf u$ 和它的导数全为零，原动量方程却要求 $\nabla p=0$。这个矛盾排除了该场作为 NS 解。虽然压力在全局能量账里相消，它在空间中的传动约束仍然有效。这个计算排除了这里的紧支撑收缩形状，尚未控制一般解中的非紧支撑集中。
+
+</details>
 
 <details>
 <summary>局部能量矩和连续传动的补充推导</summary>
