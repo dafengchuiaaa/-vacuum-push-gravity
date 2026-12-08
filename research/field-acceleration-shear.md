@@ -372,6 +372,77 @@ $$
 
 $R=6$ 仍只对应 $A$ 的起步增减。
 
+#### 周期全局光滑只需控制高波数
+
+对一般周期初值，可先用随空间均值平移的坐标取速度的均值为零。沿用第十九节的无量纲变量，对任意固定分界波数 $N$，记
+
+$$
+X_{>N}=\sum_{|\mathbf m|>N}\frac{|\widehat{\mathbf v}_{\mathbf m}|}{|\mathbf m|},
+\qquad
+L_{>N}=\sum_{|\mathbf m|>N}|\mathbf m|\,|\widehat{\mathbf v}_{\mathbf m}|,
+\qquad
+A_{\le N}=\sum_{0<|\mathbf m|\le N}|\widehat{\mathbf v}_{\mathbf m}|.
+$$
+
+只对高波数求和，压力投影的配对估计仍给出
+$X_{>N}'+L_{>N}\le\tfrac12(A_{\le N}+A_{>N})^2$。
+由 $A_{>N}^2\le X_{>N}L_{>N}$，整理得
+
+$$
+X_{>N}'+(1-X_{>N}/2)L_{>N}
+\le
+A_{\le N}\sqrt{X_{>N}L_{>N}}+\tfrac12 A_{\le N}^2 .
+$$
+
+当 $X_{>N}<2$，将 $L_{>N}$ 和混合项配方。用 $1-X_{>N}/2$ 乘回去，右侧关于 $X_{>N}$ 的两项恰好抵消，留下
+
+$$
+\boxed{
+\left(X_{>N}-\frac{X_{>N}^2}{4}\right)'
+\le \frac12 A_{\le N}^2 .
+}
+$$
+
+因此，只要某个时刻 $s_0$ 满足 $X_{>N}(s_0)<2$，并且到候选时刻 $S$ 有
+
+$$
+\frac12\int_{s_0}^S A_{\le N}^2\,ds
+<
+\left(1-\frac{X_{>N}(s_0)}2\right)^2,
+$$
+
+高波数部分就会与界值 $2$ 保持严格距离。回到配方前的不等式，留出一部分耗散项，可得 $\int L_{>N}\,ds<\infty$，从而 $\int A_{>N}^2\,ds<\infty$。合上低波数部分，[共用的继续估计](#几何时钟速度时钟与逐轮间距)保证解可光滑越过有限的 $S$。
+
+记 $H=\sum_{\mathbf m}|\widehat{\mathbf v}_{\mathbf m}|^2$。总动能账还直接给出
+
+$$
+\frac12\int_{s_0}^S A_{\le N}^2\,ds
+\le
+\frac14\left(\sum_{0<|\mathbf m|\le N}|\mathbf m|^{-2}\right)
+[H(s_0)-H(S^-)] .
+$$
+
+因此每个固定的 $N$ 所对应的低波数影响，在逼近有限时刻时都趋于零。如果最大光滑存在时间 $S$ 有限，则对任意固定 $N$ 必须有
+
+$$
+\liminf_{s\uparrow S}X_{>N}(s)\ge 2.
+$$
+
+否则总能在足够靠近 $S$ 的时刻找到一个有固定余量的 $X_{>N}<2$，并应用上述继续估计。这个结论允许低波数振幅任意大。总动能还控制高波数的时间平均，但该平均目前没有给出临近候选时刻的统一高波数余量。对一般周期初值，要在这条路线完成 B 项，需要证明能在同一个分界波数和同一时间区间内同时满足这两项条件。
+
+
+还有一个不必固定分界波数的必要条件。记候选时刻前尚待耗散的动能差为 $h(s)=H(s)-H(S^-)$。格点按倍增壳层求和，有
+$\sum_{0<|\mathbf m|\le N}|\mathbf m|^{-2}\le C N$ 以及
+$\sum_{|\mathbf m|>N}|\mathbf m|^{-4}\le C/N$。
+若 $S$ 是有限的最大光滑存在时间，则可在每个接近 $S$ 的 $s$ 选 $N$ 与 $h(s)^{-1}$ 同阶，并取比例常数充分小。此时低波数的剩余积分上界严格小于 $1$，可以取到不超过 $1/4$，故由继续条件反推 $X_{>N}(s)\ge 1$。另一方面，
+
+$$
+X_{>N}(s)^2
+\le \frac{C}{N}\sum_{\mathbf m}|\mathbf m|^2|\widehat{\mathbf v}_{\mathbf m}(s)|^2 .
+$$
+
+所以 $h(s)\sum_{\mathbf m}|\mathbf m|^2|\widehat{\mathbf v}_{\mathbf m}(s)|^2$ 必须有统一正下界。用总动能等式从 $s$ 积分到 $S$，得到 $h(s)\ge c\sqrt{S-s}$。因此如果能直接从实际演化证明 $H(s)-H(S^-)=o(\sqrt{S-s})$，就可排除在 $S$ 爆破。
+
 #### 两项起步近似扩大光滑范围
 
 记 $\mathbf V$ 为 $R=1$ 时的初速度，$\mathcal N(\mathbf f,\mathbf h)=-\mathbf P[(\mathbf f\cdot\nabla)\mathbf h]$，$\mathbf W=\mathcal N(\mathbf V,\mathbf V)$ 为本节已算出的首批新分量。$\mathbf V$ 与 $\mathbf W$ 的拉普拉斯特征值分别为 $-3$ 和 $-4$。取
