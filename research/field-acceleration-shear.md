@@ -773,4 +773,65 @@ $$
 \boxed{U\le\sqrt{\frac83}\,\nu k}.
 $$
 
-按局部解对这族平滑初值的连续依赖，端点之上也存在一段全局光滑范围，其宽度尚未定量。$R=6$ 仍只对应 $A$ 的起步增减。以上估计没有给出发生爆破的振幅。
+$R=6$ 仍只对应 $A$ 的起步增减。
+
+### 两项起步近似扩大光滑范围
+
+记 $\mathbf V$ 为 $R=1$ 时的初速度，$\mathcal N(\mathbf f,\mathbf h)=-\mathbf P[(\mathbf f\cdot\nabla)\mathbf h]$，$\mathbf W=\mathcal N(\mathbf V,\mathbf V)$ 为本节已算出的首批新分量。$\mathbf V$ 与 $\mathbf W$ 的拉普拉斯特征值分别为 $-3$ 和 $-4$。取
+
+$$
+\mathbf a(s)=R e^{-3s}\mathbf V+R^2 g(s)\mathbf W,
+\qquad
+g(s)=\int_0^s e^{-4(s-r)}e^{-6r}\,dr
+=\frac{e^{-4s}-e^{-6s}}2 .
+$$
+
+这两个分量已经计入了初值与自身的非线性作用。将 $\mathbf a$ 代入方程，余项 $\mathbf r=\mathcal N(\mathbf a,\mathbf a)-(\partial_s-\Delta)\mathbf a$ 满足
+
+$$
+X(\mathbf r)\le R^3 e^{-3s}g(s)\,S+R^4g(s)^2\,Q,
+$$
+
+其中 $S=X(\mathcal N(\mathbf V,\mathbf W)+\mathcal N(\mathbf W,\mathbf V))$，$Q=X(\mathcal N(\mathbf W,\mathbf W))$。混合项在长度 $\sqrt3$ 与 $\sqrt{11}$ 的波数上分别有 $6$ 与 $18$ 个非零系数，系数平方和分别为 $3/64$ 与 $9/64$。因此
+
+$$
+S\le\frac{\sqrt6}{8}+\frac98\sqrt{\frac2{11}}<\frac45,
+\qquad
+Q\le\frac12 A(\mathbf W)^2=\frac9{16}.
+$$
+
+以下取 $0\le R\le2$、$0\le s\le1/8$。令 $B=X(\mathbf v-\mathbf a)$、$L_e=L(\mathbf v-\mathbf a)$。用上一小节的配对估计和 $A(\mathbf v-\mathbf a)^2\le B L_e$，得到
+
+$$
+B'+\left(1-\frac B2\right)L_e
+\le A(\mathbf a)\sqrt{B L_e}+X(\mathbf r).
+$$
+
+由 $g(s)\le(1-e^{-3s})/3$ 得 $A(\mathbf a)\le3\sqrt2$。当 $B\le1/8$ 时，对右端的乘积用杨氏不等式，得到
+
+$$
+B'+\frac1{16}L_e\le\frac{36}{7}B+X(\mathbf r).
+$$
+
+再用 $B(0)=0$、$g(s)\le s$ 和 $e^{9/14}<2$，得到
+
+$$
+B(s)\le 2\left(\frac{S}{16}+\frac{Q}{96}\right)<\frac18.
+$$
+
+严格不等式维持了上面的假设。该估计还控制 $\int L_e\,ds$，从而控制 $\int A(\mathbf v-\mathbf a)^2\,ds$。因此第十七节的继续估计保证解能到达 $s=1/8$。
+
+此时，
+
+$$
+X(\mathbf a(1/8))\le
+\sqrt6\,e^{-3/8}+\frac{3\sqrt2}{2}g(1/8)<\frac{15}{8}.
+$$
+
+最后一个不等式可用 $e^{-3/8}<7/10$ 和 $g(1/8)<7/100$ 得到。于是 $X(\mathbf v(1/8))<2$。等权八涡旋获得更大的全局光滑充分范围
+
+$$
+\boxed{U\le 2\nu k,\qquad \text{至迟在 }t=\frac1{8\nu k^2}\text{ 已进入 }X<2.}
+$$
+
+这个估计把未显式列出的全部波数放进同一个误差量 $B$。更高振幅仍需新的误差界或延续估计。
