@@ -423,6 +423,40 @@ $$
 
 因此上一小节的全空间继续条件可以直接用这些超额能量表示。需要控制的是各速度水平面上的净压力输入，能否在黏性损失之后仍把高速度区域的加权能量推到不可积。
 
+### 将连续形变接到高速区的压力做功
+
+第十八节的连续传动关系是 $\partial_t\mathsf J=(\nabla\mathbf u)\mathsf J$。在同一流体轨迹上，有 $\nabla\mathbf u=(\partial_t\mathsf J)\mathsf J^{-1}$。又因 $\det\mathsf J=1$，求导得到
+
+$$
+-\frac{\Delta p}{\rho}
+=\operatorname{tr}\!\left[\bigl((\partial_t\mathsf J)\mathsf J^{-1}\bigr)^2\right]
+=\operatorname{tr}\!\left[(\partial_t^2\mathsf J)\mathsf J^{-1}\right].
+$$
+
+这里两项都在轨迹当前位置取值。记此压强源为 $Q$，它满足 $|Q|\le|\nabla\mathbf u|^2$。令 $P_\lambda$ 为上一小节高速区 $\Omega_\lambda$ 的净压力输入。由全空间压强泊松式，连续形变对高速区的做功可直接写成
+
+$$
+P_\lambda(t)=
+\frac{\rho}{4\pi}
+\int_{\mathbb R^3} Q(\mathbf y,t)
+\int_{\Omega_\lambda(t)}
+\frac{\mathbf u(\mathbf x,t)\cdot(\mathbf x-\mathbf y)}
+{|\mathbf x-\mathbf y|^3}\,d^3x\,d^3y .
+$$
+
+对每个源点 $\mathbf y$，内层积分若扩到全空间即为零，因为核是标量势的梯度，速度无散。因此内层积分还等于在 $\Omega_\lambda^{\mathrm c}$ 上的相反积分。高速区收到的压力功与其余区域送出的功按源点逐项相消。
+
+这个等价式允许用速度不超过 $\sqrt{2\lambda}$ 的一侧作上界。对该侧的积分，在距源点 $\ell$ 处分开。近处至多为 $C\sqrt{\lambda}\,\ell$，远处由柯西–施瓦茨不等式至多为 $C\|\mathbf u\|_2/\sqrt\ell$。平衡这两项，连同 $|Q|\le|\nabla\mathbf u|^2$ 得到
+
+$$
+\boxed{
+|P_\lambda(t)|\le C\rho\,\lambda^{1/6}
+\|\mathbf u(t)\|_2^{2/3}\|\nabla\mathbf u(t)\|_2^2 .
+}
+$$
+
+把它代入超额动能等式，再用总动能账，即可用区间内的总动能下降量估计固定速度阈值的累计压力输入。这个上界无需知道全场速度峰。它带有 $\lambda^{1/6}$，对任意一个固定阈值有效，但还不能对所有阈值加权积分后控制 $\int_0^\infty\lambda E_\lambda\,d\lambda$。完成 A 项仍需利用上述传递式中的方向与符号，收紧高速尾部的压力输入估计。
+
 ## B 周期全局光滑
 
 在 $\mathbb T^3$ 上，B 项同样取无外力。以下结果给出具体初值族、短时上界和全局光滑的充分条件，任意周期初值的一般结论仍待证明。
