@@ -458,3 +458,75 @@ $$
 以同一个 $\mathbf b$ 为旋向基准，$\sigma_x\sigma_y\sigma_z=+1$ 和 $-1$ 各有四格，所以得到四个正转、四个反转的局部闭合涡旋。坐标原点是八格的交界，$\mathbf g(0)=0$，它与八个格中心的位置不同。
 
 这是周期三维向量场的闭合与旋向结论。合场在格中心有非零旋度，若将它解释为场力，需要从仓库的三维方向响应及实际源分布推出该结构，并验证它在后续演化中如何变化。无外力 NS 的有限时间爆破还需要证明，从符合题设的初始速度出发，解在某个有限时间内无法继续保持光滑。[三维方向响应](unified-field-natural-units.md#7三维矢量场与各向异性响应) · [Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
+
+## 十五、速度的有界表示、光速刻度与爆破判据
+
+记 $v=|\mathbf u|$，取参考速度 $v_*>0$。将所设的「表层速度趋零、中心速度趋于无穷」写成速度读出 $K_v$。取与第一节相同的指数记号 $n_K>0$，定义
+
+$$
+K_v=\frac{(v/v_*)^{n_K}}{1+(v/v_*)^{n_K}},\qquad
+v=v_*\left(\frac{K_v}{1-K_v}\right)^{1/n_K}.
+$$
+
+速度为零时取 $K_v=0$。这里的 $K_v$ 是由速度定义的无量纲量。第一节的场顺应率 $K(a)$ 按负载 $a$ 定义，局域候选读出取 $a=g/g_{\rm ref}$。若要把两个量定为相同，还需建立速度与场负载在演化中满足的关系。
+
+以光速为速度单位，写 $w=v/c$。则
+
+$$
+K_v=\left[1+\left(\frac{v_*}{cw}\right)^{n_K}\right]^{-1},
+\qquad
+K_v\big|_{v=c}=\left[1+\left(\frac{v_*}{c}\right)^{n_K}\right]^{-1}.
+$$
+
+若在速度读出中选 $v_*=c$，光速对应 $K_v=1/2$。再取参考长度 $L_0$，令 $\mathbf x=L_0\mathbf y$、$t=(L_0/c)s$、$\mathbf u=c\mathbf w$、$p=\rho c^2P$，无外力、恒定黏度的原方程写为
+
+$$
+\partial_s\mathbf w+(\mathbf w\cdot\nabla_{\mathbf y})\mathbf w
+=-\nabla_{\mathbf y}P+\frac{\nu}{cL_0}\Delta_{\mathbf y}\mathbf w,
+\qquad \nabla_{\mathbf y}\cdot\mathbf w=0 .
+$$
+
+在此重标度中，$|\mathbf w|=1$ 是有限的速度刻度。[Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
+
+在 $v>0$ 处，对速度读出求导给出
+
+$$
+d\ln(v/v_*)=\frac{dK_v}{n_KK_v(1-K_v)}
+=-\frac{1}{n_KK_v}\,d\ln(1-K_v).
+$$
+
+记 $\mathbf e=\mathbf u/v$ 为局部速度方向，$D_t=\partial_t+\mathbf u\cdot\nabla$ 为物质导数。将原动量方程投影到 $\mathbf e$，用 $\mathbf e\cdot\Delta\mathbf e=-|\nabla\mathbf e|^2$，得到
+
+$$
+D_t v=-\frac{\mathbf e\cdot\nabla p}{\rho}
++\nu\Delta v-\nu v|\nabla\mathbf e|^2.
+$$
+
+再用上面的速度换算，得到
+
+$$
+D_tK_v
+=\nu\Delta K_v
++\nu\frac{1/n_K-1+2K_v}{K_v(1-K_v)}|\nabla K_v|^2
+-n_KK_v(1-K_v)
+\left(\frac{\mathbf e\cdot\nabla p}{\rho v}+\nu|\nabla\mathbf e|^2\right).
+$$
+
+在 $v>0$ 的 $K_v$ 局部空间峰值处，$\nabla K_v=0$、$\Delta K_v\le0$。该点的 $D_tK_v$ 为正，当且仅当
+
+$$
+-\frac{\mathbf e\cdot\nabla p}{\rho v}
+>
+\nu|\nabla\mathbf e|^2
++\nu\frac{-\Delta K_v}{n_KK_v(1-K_v)}.
+$$
+
+左侧是压强沿速度方向带来的相对增速。右侧是速度方向变化和峰值扩散的两项黏性贡献。
+
+对当前周期算例，若能对符合题设的光滑初值证明存在有限 $T$ 使
+
+$$
+\limsup_{t\uparrow T}\ \sup_{\mathbf x}K_v(\mathbf x,t)=1,
+$$
+
+则原速度场在 $T$ 附近失去有限的统一上界，无法在周期域上光滑延续过 $T$。这给出无外力情形接到 D 项的判据。C 项对应全空间的题设。上面的换算与峰值判据已经推出，有限时间达到该极限仍需独立证明。尤其需要控制逐尺度的实际压力做功、黏性耗散和各轮用时。
