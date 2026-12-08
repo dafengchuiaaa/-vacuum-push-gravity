@@ -1011,3 +1011,131 @@ $$
 所有子区间的上界都小于 $1/2$，故误差估计持续成立，并控制 $\int L_e\,ds$。第十七节的继续估计保证解达到 $s=2/5$。在该时刻，同一指数估计给出 $X(\mathbf a)<1.473$，从而 $X(\mathbf v)<1.943<2$。这组验算及其覆盖的较小振幅，至迟在 $t=2/(5\nu k^2)$ 已进入光滑区。
 
 </details>
+
+## 二十、无外力爆破的起步构造与接力条件
+
+以下常黏度计算只使用周期、无外力的原动量方程。速度读出 $K_v$ 沿用第十五节。最后一小节单独检验变黏度交换模型。
+
+### 保留八格对称性的增能初值
+
+令 $\mathbf y=k\mathbf x$，$\mathbf V=\nabla_{\mathbf y}F\times(1,1,1)$。记 $\mathbf P$ 为无散投影，$\mathbf W=-\mathbf P[(\mathbf V\cdot\nabla_{\mathbf y})\mathbf V]$。由起步的波数计算，
+
+$$
+\mathbf W=\frac14
+\begin{pmatrix}
+\sin(2y_2)+\sin(2y_3)\\
+\sin(2y_3)+\sin(2y_1)\\
+\sin(2y_1)+\sin(2y_2)
+\end{pmatrix},
+\qquad
+\boxed{\mathbf u_0(\mathbf x)=U\,[\mathbf V(k\mathbf x)-\delta\mathbf W(k\mathbf x)]},
+\qquad 0<\delta\ll1 .
+$$
+
+这是显式三维周期光滑无散场。三维旋转 $R(x,y,z)=(-y,-x,-z)$ 满足 $F(R\mathbf x)=-F(\mathbf x)$、$R\mathbf b=-\mathbf b$，故 $\mathbf V(R\mathbf x)=R\mathbf V(\mathbf x)$。偶数个半周期平移同样保持 $\mathbf V$。这些变换把任一初始格映到其余各格，而且无散投影和非线性项与这些变换相容，所以 $\mathbf W$ 和新初值继承这些对称性。光滑解保持该对称性。八个随流整格具有相同动能和耗散，公共界面上的功相消，故每格的净界面功率为零。固定坐标面可有穿流，随流格的能量账仍成立。
+
+为计算新初值的速度峰，记 $\mathbf M=\mathcal C(\mathbf V,\mathbf W)$，其中 $\mathcal C$ 为第十九节的对称非线性。未扰动的速度峰都是非退化的，并彼此对称。具体地，令 $c_i=\cos(y_1+y_2+y_3-2y_i)$，则
+
+$$
+\mathbf V=\tfrac12(c_3-c_2,c_1-c_3,c_2-c_1).
+$$
+
+$|\mathbf V|^2$ 对每个 $c_i$ 严格凸，故最大点在 $c_i=\pm1$ 且符号不全相同处。换回 $\mathbf y$，即一个正弦为零、其余两个正弦的绝对值为一。周期盒上可用置换与半周期平移把这些峰互相映射。取置换矩阵 $P$ 及平移 $\pi\mathbf m$，其协变条件是 $\det(P)=(-1)^{m_1+m_2+m_3}$。代表峰点 $\mathbf y_*=(0,\pi/2,\pi/2)$ 的后两个坐标相同，因此可以在保持目标峰位置的同时选取置换的奇偶性。无散投影使新初值继承该组对称性。小扰动下，每个峰唯一延续，且由紧致性，所有全局峰仍在这些峰的邻域。
+
+记 $H=D^2(|\mathbf V|^2/2)(\mathbf y_*)$、$\mathbf G=\nabla(\mathbf V\cdot\mathbf W)(\mathbf y_*)$。在代表峰点，原式给出
+
+$$
+\mathbf V=(0,-1,1),\quad \mathbf W=0,\quad
+\mathbf M=(0,1/2,-1/2),\quad
+\mathbf G=(0,-1/2,1/2),\quad H\mathbf G=-2\mathbf G .
+$$
+
+扰动峰点移到 $\mathbf y_*+\delta H^{-1}\mathbf G+O(\delta^2)$。将其代入压力投影后的非线性功率，利用
+$\mathcal N(\mathbf V-\delta\mathbf W,\mathbf V-\delta\mathbf W)
+=\mathbf W-\delta\mathbf M+O(\delta^2)$，得到
+
+$$
+(\mathbf V-\delta\mathbf W)\cdot
+\mathcal N(\mathbf V-\delta\mathbf W,\mathbf V-\delta\mathbf W)
+=
+\delta\bigl(\mathbf G^{\mathsf T}H^{-1}\mathbf G-\mathbf V\cdot\mathbf M\bigr)+O(\delta^2)
+=\tfrac34\delta+O(\delta^2).
+$$
+
+速度峰处的对流导数为零。用 $\Delta_{\mathbf y}\mathbf V=-3\mathbf V$、$\Delta_{\mathbf y}\mathbf W=-4\mathbf W$ 换回实际时间，得到
+
+$$
+\boxed{\left.\frac{d}{dt}\ln M\right|_{0^+}
+=Uk\,[\tfrac38\delta+O(\delta^2)]-\nu k^2[3+O(\delta^2)].}
+$$
+
+因此先取充分小的正 $\delta$，再令 $U/(\nu k)$ 充分大，可使初始峰满足第十五节的压力正功不等式。峰点处 $\partial_t e(0)>0$，由连续性，在其附近选足够小的球，并令球边界初始速度为零，就有 $\Phi_B(0)-\mathcal D_B(0)=\int_B\partial_t e(0)\,d^3x>0$。
+
+### 从正功到第一轮的尺度下界
+
+第十六节只需要实际用时可求和。去掉第十七节的有限几何时钟条件后，如果仍沿用其梯度尺度界，候选窗口是 $\lambda^{5/2}\le\theta<1$，包含 $\theta=\lambda^2$。按标准 NS 标度 $|\mathbf u|\sim\nu/r$、$\Delta t\sim r^2/\nu$，同量级归一化球内动能满足 $E_B\sim\rho\nu^2r$。故完全同形时的能量比例是 $\lambda$，而 $\lambda^2$ 可以作为较弱的目标下界。
+
+令 $e_*$ 为新初值在代表峰点的动能密度。由初始严格正功和峰值的空间梯度为零，存在 $c,C>0$，使代表峰点 $\mathbf x_*$ 附近的小时间内有
+$e(t,\mathbf x)\ge e_*+ct-C|\mathbf x-\mathbf x_*|^2$。
+取足够大的固定 $\sigma$，使 $c\sigma/\nu>C$，再令 $t_1=\sigma r_0^2/\nu$。对充分小的 $r_0$，在 $B_{r_0}(\mathbf x_*)$ 上有 $e(t_1,\mathbf x)\ge e_*+c' r_0^2$，其中 $c'=c\sigma/\nu-C>0$。选择 $\lambda<1$ 且 $\lambda(e_*+c'r_0^2)>e_*$。从半径 $r_0$ 平滑改变取样球半径，到 $t_1$ 取 $\lambda r_0$，即可得到
+
+$$
+E_1>\lambda^2E_0,\qquad
+\int_0^{t_1}(\Phi_B-\mathcal D_B)\,dt>(\lambda^2-1)E_0 .
+$$
+
+首轮由实际方程得到，且用时与 $r_0^2/\nu$ 成正比。此处选取的 $\lambda$ 可依赖 $r_0$。事实上，若从同一个光滑峰点出发，先固定 $\lambda<1$，再令 $r_0\to0$、$t_1=\sigma r_0^2/\nu$，则由 $e$ 连续且 $e_*>0$，$E_1/E_0\to\lambda^3$。因此不能只靠不断缩小同一个光滑峰点附近的取样球得到固定的 $\eta>\lambda^3$。尚未证明首轮末态缩放后仍满足同一个正功和邻域条件，也未给出从第二轮起统一的 $\lambda,\eta,\theta$。
+
+### 涡心精确拉伸与速度峰的累计正功
+
+以一个涡心为原点，循环置换和中心反演在新初值中仍成立。涡心固定。记 $\widehat{\mathbf b}=\mathbf b/|\mathbf b|$，$s_\parallel=\widehat{\mathbf b}\cdot(\nabla\mathbf u)\widehat{\mathbf b}$。涡心速度梯度在轴向为 $s_\parallel$，在横向截面为均匀伸缩与转动的叠加，由不可压缩知横向伸缩率为 $-s_\parallel/2$。因此该点的流映射导数的三个奇异值为
+
+$$
+\boxed{
+\exp\!\left(\int_s^t s_\parallel\,d\tau\right),\qquad
+\exp\!\left(-\tfrac12\int_s^t s_\parallel\,d\tau\right),\qquad
+\exp\!\left(-\tfrac12\int_s^t s_\parallel\,d\tau\right).
+}
+$$
+
+这不要求一个有限管内仿射。沿任意轨迹，对任意非零方向 $\boldsymbol\xi$，$\frac{d}{dt}\ln|\mathsf J\boldsymbol\xi|=\mathbf n^{\mathsf T}S\mathbf n$，其中 $\mathbf n=\mathsf J\boldsymbol\xi/|\mathsf J\boldsymbol\xi|$。用 $S$ 的最小和最大特征值夹住右端，就得到该方向拉伸的两个指数界。新初值的 $s_\parallel(0)=\delta Uk$，因为 $\nabla_{\mathbf y}\mathbf W$ 在涡心的轴向特征值为 $-1$。$\nabla_{\mathbf y}\mathbf W$ 在该点对称，且 $\Delta_{\mathbf y}\mathbf W=-4\mathbf W$，故初始轴向涡量仍满足
+
+$$
+\omega_\parallel'(0)=(\delta Uk-3\nu k^2)\omega_\parallel(0).
+$$
+
+因此第一个小节的参数范围还可使涡心的轴向拉伸和涡量增长同时出现。拉伸能否持续取决于
+$\dot s_\parallel=-s_\parallel^2-\partial_\parallel^2 p/\rho+\nu\Delta s_\parallel$
+在涡心的积分。压强泊松方程只直接给压力 Hessian 的迹，轴向分量仍由三维解决定。对于可微时刻真实速度峰的增长，第十五节给出严格的累计账：
+
+$$
+\ln\frac{M(t_{j+1})}{M(t_j)}
+=\int_{t_j}^{t_{j+1}}
+\left[-\frac{\mathbf e\cdot\nabla p}{\rho M}
++\nu\left(\frac{\Delta v}{M}-|\nabla\mathbf e|^2\right)\right]_{\rm 峰点}dt .
+$$
+
+速度峰切换时可在几乎处处选代表该导数的峰点。若要维持标准尺度的峰值增益，每轮右端至少需要 $-\ln\lambda$。起步结果给出正号，尚未给出逐轮统一的这个下界。
+
+### 变黏度界面交换的失黏检验
+
+单独考虑第六节的封闭界面交换。假定有限个等质量层、每层至多 $N$ 个邻层、$\ell,\tau>0$ 固定，且沿用非负内能零点，满足 $U_i=T_i+H_i$、$H_i\ge0$、$U_i(0)>0$。在这个交换律中，耗散热分给两侧，每层收到的热量非负，所以 $T_i\le U_i$ 保持成立。由 $0\le\chi_{ij}\le1$，
+
+$$
+\dot U_i=-\sum_{j\sim i}\frac{\chi_{ij}}{\tau}(T_i-T_j)
+\ge -\frac N\tau U_i.
+$$
+
+总整体能量守恒，故有
+
+$$
+U_i(t)\ge U_i(0)e^{-Nt/\tau},
+\qquad
+\nu_{ij}(t)=\frac{\ell^2}{\tau}\frac{\min(U_i,U_j)}{\max(U_i,U_j)}
+\ge
+\frac{\ell^2}{\tau}\frac{\min_i U_i(0)}{\sum_i U_i(0)}e^{-Nt/\tau}>0 .
+$$
+
+当 $U_i>U_j$ 时，该界面自身对 $d_{ij}'$ 的贡献为 $2\chi_{ij}(T_j-T_i)/[\tau(U_i+U_j)]$。若高总能量的一侧动能较小，界面交换确实会暂时拉大 $d_{ij}$。但有限个流层仅靠这条内部交换律，不能在有限时间把 $d$ 推到 $1$。若各层初始内能都有正下界，逐层内能不减还给出一个与时间无关的黏度下界。上述结论依赖固定交换尺度，不能直接控制三维连续极限。连续方程中的黏度空间梯度及涡量积分缺口仍在。
+
+速度端直接用第十五节的 $D_t K_v=n_KK_v(1-K_v)D_t\ln v$，其中 $D_t v$ 由变黏度动量方程给出。场端则有 $D_t K(a)=-n_KK(a)[1-K(a)]D_t\ln a$。交换律给出了 $U_i$ 的演化和界面黏度，但没有给出方向场负载 $a$ 的演化，或它如何从同一三维源能量分布读出。将两个读出直接设成相等会额外要求 $a v=a_K v_*$。因此仍缺场负载的动力学匹配。
