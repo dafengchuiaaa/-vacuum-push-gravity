@@ -835,3 +835,69 @@ $$
 $$
 
 这个估计把未显式列出的全部波数放进同一个误差量 $B$。更高振幅仍需新的误差界或延续估计。
+
+### 加入混合项后的有限时间估计
+
+记 $\mathcal C(\mathbf f,\mathbf h)=\mathcal N(\mathbf f,\mathbf h)+\mathcal N(\mathbf h,\mathbf f)$。对前一小节的两个分量作一次压力投影，得到
+
+$$
+\mathbf M=\mathcal C(\mathbf V,\mathbf W)=-\frac14\mathbf V+\mathbf Z,
+\qquad \Delta\mathbf Z=-11\mathbf Z.
+$$
+
+其中 $\mathbf Z$ 含有 $18$ 个非零傅里叶系数，$\sum_{\mathbf m}|\widehat{\mathbf Z}_{\mathbf m}|^2=9/64$。将上一小节的近似 $x\mathbf V+y\mathbf W$ 中漏掉的 $xy\mathbf M$ 也积分进去，得到
+
+$$
+\begin{aligned}
+\mathbf a&=\alpha\mathbf V+y\mathbf W+z\mathbf Z,\qquad \alpha=x-d,\qquad x=Re^{-3s},\\
+y&=\frac{R^2}2(e^{-4s}-e^{-6s}),\\
+d&=\frac{R^3}8e^{-3s}\left(\frac1{12}-\frac{e^{-4s}}4+\frac{e^{-6s}}6\right),\\
+z&=\frac{R^3}8(e^{-7s}-2e^{-9s}+e^{-11s}).
+\end{aligned}
+$$
+
+此时 $(\partial_s-\Delta)\mathbf a=x^2\mathbf W+xy\mathbf M$。对 $0\le R\le13/4$，$\alpha$ 非负，且 $x,d,\alpha,y,z$ 都随 $R$ 单调不减。其中 $d/x\le R^2/96$，从而 $\partial_R\alpha\ge e^{-3s}(1-3R^2/96)>0$。只需用 $R=13/4$ 的系数给全部较小振幅作上界。
+
+对 $\mathcal C$ 的各项，合成波数 $\mathbf m=\mathbf p+\mathbf q$ 上的系数由
+$-i\mathbf P_{\mathbf m}[(\widehat{\mathbf f}_{\mathbf p}\cdot\mathbf m)\widehat{\mathbf h}_{\mathbf q}+(\widehat{\mathbf h}_{\mathbf q}\cdot\mathbf m)\widehat{\mathbf f}_{\mathbf p}]$ 求和。$\mathcal N(\mathbf f,\mathbf f)=\mathcal C(\mathbf f,\mathbf f)/2$。按此式计算有限卷积，以下小数均为向上取整的有理数。
+
+| 量 | 上界 |
+| --- | --- |
+| $A(\mathbf V),A(\mathbf W),A(\mathbf Z)$ | $2.122,\ 1.061,\ 1.591$ |
+| $X(\mathbf V),X(\mathbf W),X(\mathbf Z)$ | $1.225,\ 0.531,\ 0.480$ |
+| $X(\mathbf M),X(\mathcal C(\mathbf V,\mathbf Z))$ | $0.786,\ 1.180$ |
+| $X(\mathcal N(\mathbf W,\mathbf W)),X(\mathcal C(\mathbf W,\mathbf Z)),X(\mathcal N(\mathbf Z,\mathbf Z))$ | $0.133,\ 0.388,\ 0.301$ |
+
+记 $A_*=2.122\alpha+1.061y+1.591z$。由上表，近似余项的 $X$ 范数上界为
+
+$$
+J=0.531d(x+\alpha)+0.786dy+1.180\alpha z+0.133y^2+0.388yz+0.301z^2.
+$$
+
+沿用两项估计的误差 $B=X(\mathbf v-\mathbf a)$ 和 $L_e=L(\mathbf v-\mathbf a)$。当 $B\le1/2$ 时，有
+
+$$
+B'+\frac1{64}L_e\le K B+J,\qquad K=\frac{16}{47}A_*^2.
+$$
+
+取 $s_j=j/80$，$0\le j\le32$。用 $b_0=0$ 及
+
+$$
+b_{j+1}=\exp\!\left(\int_{s_j}^{s_{j+1}}K\,ds\right)
+\left(b_j+\int_{s_j}^{s_{j+1}}J\,ds\right)
+$$
+
+给每个子区间内的误差作上界。$K$、$J$ 均为指数项的有限和。对每项积分 $\int_a^b e^{-ms}\,ds=(e^{-ma}-e^{-mb})/m$，用 $e^{-u}$ 的 $40$、$41$ 次泰勒多项式给上下界，并按该项系数的符号取积分端点。每步外层的正指数参数 $u$ 小于 $1$，用 $\sum_{j=0}^{20}u^j/j!+2u^{21}/21!$ 作上界，每步结果再向上取到 $10^{-12}$。所得误差上界为
+
+| $s$ | $1/10$ | $1/5$ | $3/10$ | $2/5$ |
+| --- | --- | --- | --- | --- |
+| $B(s)$ 的上界 | $0.0248$ | $0.1376$ | $0.3084$ | $0.4692$ |
+
+所有子区间的上界都小于 $1/2$，故误差估计持续成立，并控制 $\int L_e\,ds$。第十七节的继续估计保证解达到 $s=2/5$。在该时刻，同一指数估计给出 $X(\mathbf a)<1.473$，从而 $X(\mathbf v)<1.943<2$。因此
+
+$$
+\boxed{U\le\frac{13}{4}\nu k,\qquad
+\text{至迟在 }t=\frac{2}{5\nu k^2}\text{ 已进入 }X<2.}
+$$
+
+这里用有限卷积和带误差界的标量积分来控制短时间演化，未显式列出的波数均由 $B$ 控制。该条件给出这一段振幅的全局光滑性，更大振幅的延续或爆破仍需判定。
