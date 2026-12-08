@@ -263,7 +263,10 @@ $$
 
 ## A 全空间全局光滑
 
-取 $\mathbb R^3$、无外力、恒密度 $\rho>0$、恒黏度 $\nu>0$。A 项要求任意满足题设衰减条件的光滑无散初值均有全局光滑解。本节在同一条推导中使用[共用动量方程](#方程压强和总动能)、[连续形变公式](#十八沿流体轨迹的形变接力)及[速度读出](#十五速度的有界表示光速刻度与爆破判据)。
+给定 $\nu>0$，取 $\mathbb R^3$ 上任意光滑、无散并满足
+$|\partial^\alpha u^\circ(x)|\le C_{\alpha K}(1+|x|)^{-K}$（任意 $\alpha,K$）的初值，外力取零。目标是构造 $\mathbb R^3\times[0,\infty)$ 上的光滑解，满足动量方程、无散条件、初值条件和全时动能上界。 [Fefferman 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf#page=2)
+
+以下等式在光滑解的存在区间内成立。
 
 ### 整体动能与涡量的连续传递
 
@@ -278,23 +281,6 @@ Y'=2(\mathcal T-\nu Z),\qquad
 E''=2\rho\nu(\nu Z-\mathcal T).
 }
 $$
-
-在 $Y>0$ 的非平凡演化上，$E$ 严格下降，可以用总动能来计时。把前两式相除，得到
-
-$$
-\frac{d\ln Y}{dE}
-=-\frac{2}{\rho\nu}\frac{\mathcal T-\nu Z}{Y^2}.
-$$
-
-保留做功的正负号，对上式求积分，
-
-$$
-\ln\frac{Y(t)}{Y(t_0)}
-=\frac{2}{\rho\nu}\int_{E(t)}^{E(t_0)}
-\frac{\mathcal T-\nu Z}{Y^2}\,dE .
-$$
-
-若这个有符号积分在有限候选时刻前有统一上界，则 $Y$ 有上界，解可以光滑延续。对被积项取正部可得到一个充分条件，其有限性等价于 $\ln(-E')$ 的正变差有限。
 
 ### 能量时钟与净拉伸的正交分解
 
@@ -334,24 +320,6 @@ $$
 
 这是一条整体的有符号等式。等价地，可把右端乘 $-1/(\rho\nu Y)$ 写成对动能 $E$ 的导数。延续所需的是这笔净量的累计上界。
 
-### 全空间低波数与动能衰减
-
-题设的快速衰减与无散条件给出 $\widehat{\mathbf u}_0(0)=0$，且有限一阶矩给出 $|\widehat{\mathbf u}_0(\boldsymbol\xi)|\le C|\boldsymbol\xi|\int |x||\mathbf u_0(x)|\,dx$。在压力投影后的原方程中，非线性项是 $-\mathbf P\nabla\cdot(\mathbf u\otimes\mathbf u)$。用热半群积分，得到
-
-$$
-|\widehat{\mathbf u}(\boldsymbol\xi,t)|\le C|\boldsymbol\xi|\,B(t),
-\qquad
-B(t)=\int |x|\,|\mathbf u_0(x)|\,dx+\int_0^t H(s)\,ds .
-$$
-
-用 $1-e^{-a|\boldsymbol\xi|^2}\le a|\boldsymbol\xi|^2$ 代入动能积分，有 $H\le aY+C a^{-5/2}B^2$。配平两项消去积分参数 $a$，得 $Y\ge cH^{7/5}B^{-4/5}$。结合 $H'=-2\nu Y$、$B'=H$，
-
-$$
-\frac{dH^{3/5}}{dB}\le -c\nu B^{-4/5}.
-$$
-
-积分后，$B(t)$ 有只依赖初值和黏度的上界。代回又得到 $H(t)\le C(1+t)^{-5/2}$。这些估计在解的实际光滑存在区间内成立。它们控制总动能与低波数端，高波数集中仍需另作控制。
-
 ### 涡量方向差与相邻轨迹的连续传动
 
 由全空间无散速度的涡量表示，记 $r=x-y$，可将有符号拉伸写为
@@ -384,86 +352,6 @@ $$
 [D_{x,y}-\nu(\Delta_x+\Delta_y)]W
 =-A(x)^{\mathsf T}W+\omega(x)\times[(A(y)-A(x))\omega(y)].
 $$
-
-在 $\iint |W|^2/|x-y|\,dx\,dy$ 的时间导数里，黏性项恰为
-$-2\nu\iint (|\nabla_xW|^2+|\nabla_yW|^2)/|x-y|\,dx\,dy$。
-核的拉普拉斯只在对角线有贡献，而 $W(x,x)=0$。这个加权量的耗散仍需与拉伸核的 $|x-y|^{-3}$ 权重接起来。
-
-### 当前续算入口
-
-A 项仍取任意合规全空间初值。主线从[实际动能时钟](#能量时钟与净拉伸的正交分解)出发，用相邻轨迹的连续传动估计有符号净拉伸。需要证明的是：在任意有限候选时刻前，$Y/H$ 的对数增长有统一上界。一个可检验的方向是保留无散非线性与黏性残差的抵消，或从相邻轨迹的实际梯度差推出对涡量方向差的控制。上述公式已给出精确代入，A 项的普遍延续结论仍待证明。
-
-<details>
-<summary>全场等式的辅助核验</summary>
-
-### 全空间中可以出现动能负曲率
-
-整体压力功为零不足以令 $E''\ge0$。这一点可从第五节的周期算例在全空间构造出来。取其单位振幅、单位波数速度 $\mathbf V$，对应的周期向量势可取
-
-$$
-\mathbf A=(0,-\cos x-\cos(x+y),\cos y),\qquad
-\nabla\times\mathbf A=\mathbf V .
-$$
-
-取非零、非负、光滑紧支撑函数 $\chi$，令
-$\mathbf V_L=\nabla\times[\chi(\mathbf x/L)\mathbf A(\mathbf x)]$。
-这给出全空间光滑紧支撑、严格无散的速度形状。$\mathbf V_L=\chi(\mathbf x/L)\mathbf V+O(L^{-1})$，在这里所需的空间导数下仍有同阶误差。将慢变因子按周期格求平均，可得
-
-$$
-\mathcal T(\mathbf V_L)
-=L^3\langle\mathcal T_{\rm 密度}(\mathbf V)\rangle\int\chi^3\,d^3x+O(L^2),
-\qquad
-Z(\mathbf V_L)
-=L^3\langle|\nabla\boldsymbol\omega_{\mathbf V}|^2\rangle\int\chi^2\,d^3x+O(L^2).
-$$
-
-第五节的符号积分给出 $\langle\mathcal T_{\rm 密度}(\mathbf V)\rangle>0$，故充分大的 $L$ 使 $\mathcal T(\mathbf V_L)>0$。再取初速 $U\mathbf V_L$，整体拉伸按 $U^3$ 增长，而耗散按 $U^2$ 增长。只要 $U\mathcal T(\mathbf V_L)>\nu Z(\mathbf V_L)$，便有 $E''(0)<0$。这个全空间算例说明，A 项需要控制负曲率的累计量；不能由整体压力功为零推出总动能曲线始终凸。
-
-### 两条全场等式允许的收缩与原动量方程的约束
-
-取上一小节构造的一个固定紧支撑速度形状 $\mathbf V_L$，选 $L$ 充分大，使 $\mathcal T_*=\mathcal T(\mathbf V_L)>0$。记
-$H_*=\|\mathbf V_L\|_2^2$、$Y_*=\|\nabla\times\mathbf V_L\|_2^2$ 和
-$Z_*=\|\nabla(\nabla\times\mathbf V_L)\|_2^2$。
-定义一条只用来检验全场等式的收缩速度场
-
-$$
-\mathbf u(\mathbf x,t)=\frac{a}{r(t)}\,\mathbf V_L\!\left(\frac{\mathbf x}{r(t)}\right),
-\qquad
-a=\nu\,\frac{Z_*+Y_*^2/H_*}{\mathcal T_*},
-\qquad
-r(t)^2=\frac{4\nu Y_*}{H_*}(T-t).
-$$
-
-由空间缩放直接得到
-
-$$
-E=\frac{\rho a^2H_*}{2}r,\qquad
-Y=\frac{a^2Y_*}{r},\qquad
-Z=\frac{a^2Z_*}{r^3},\qquad
-\mathcal T=\frac{a^3\mathcal T_*}{r^3}.
-$$
-
-代入 $\dot r=-2\nu Y_*/(H_*r)$，可同时核对
-$E'=-\rho\nu Y$ 和 $Y'=2(\mathcal T-\nu Z)$。
-这条无散速度场在每个 $t<T$ 都光滑，也同时满足两条整体等式，但 $Y$ 在 $T$ 前无界。因此只从这两条整体等式继续消元，不能排除有限时间集中。
-
-原动量方程给出了该收缩不具备的约束。以
-$M_{ij}(t)=\int u_i u_j\,d^3x$ 记二次速度张量，压力满足
-$-\Delta p=\rho\,\partial_i\partial_j(u_i u_j)$。
-对三维压强核在速度支撑之外展开，令 $\mathbf n=\mathbf x/|\mathbf x|$，则
-
-$$
-p(\mathbf x,t)=\frac{\rho}{4\pi|\mathbf x|^3}
-\bigl(3\,\mathbf n^{\mathsf T}M(t)\mathbf n-\operatorname{tr}M(t)\bigr)
-+O(|\mathbf x|^{-4}).
-$$
-
-对这里的 $\mathbf V_L$，第一速度分量的平方积分为 $L^3$ 阶，而第二分量只来自截断函数的导数、平方积分为 $O(L)$，所以 $M$ 不是单位矩阵的倍数。压强在支撑外出现非零的方向项。若上面的速度场真沿紧支撑形状连续收缩，则在支撑外的时空邻域里 $\mathbf u$ 和它的导数全为零，原动量方程却要求 $\nabla p=0$。这个矛盾排除了该场作为 NS 解。虽然压力在全局能量账里相消，它在空间中的传动约束仍然有效。这个计算排除了这里的紧支撑收缩形状，尚未控制一般解中的非紧支撑集中。
-
-</details>
-
-<details>
-<summary>局部能量矩和连续传动的补充推导</summary>
 
 ### 局部动能与连续形变
 
@@ -514,34 +402,11 @@ $$
 
 减去 $q(\mathbf y)^2$ 不改变等式，因为在固定源点 $\mathbf y$ 时，该项与无散速度配对后的积分为零。于是压力在全场的净功虽为零，在按局部动能加权后仍可留下净传递。
 
-同一项也可写成 $2\int p q\,\mathbf u\cdot\nabla q\,d^3x$。与第二项黏性损失配平方，得到等价的能量账：
+### 当前续算入口
 
-$$
-\frac{\rho}{3}F'
-+\rho\nu\int q^2|\nabla\mathbf u|^2\,d^3x
-+2\rho\nu\int q\left|\nabla q-\frac{p\mathbf u}{2\rho\nu}\right|^2\,d^3x
-=\frac{1}{\rho\nu}\int p^2q^2\,d^3x .
-$$
+对任意有限候选终点 $T$，沿[净拉伸正交分解](#能量时钟与净拉伸的正交分解)累计正负两项。若能从原方程证明该积分在 $t<T$ 时有统一上界，则 $Y/H$ 有上界；总动能账随即给出 $Y$ 的上界，光滑解可以越过 $T$。目前尚未从任意合规全空间初值推出这一累计上界，A 项仍待证明。
 
-### 由能量矩延续光滑解
-
-对原动量方程用 $-\Delta\mathbf u$ 作内积，非线性项由
-$\|\mathbf u\|_6\|\nabla\mathbf u\|_3\|\Delta\mathbf u\|_2$ 控制。利用
-$\|\nabla\mathbf u\|_3\le C\|\nabla\mathbf u\|_2^{1/2}\|\Delta\mathbf u\|_2^{1/2}$
-及杨氏不等式，得
-$\tfrac{d}{dt}\|\nabla\mathbf u\|_2^2\le C\nu^{-3}\|\mathbf u\|_6^4\|\nabla\mathbf u\|_2^2$。
-因此若在任意有限时段 $\int F^{2/3}\,dt<\infty$，即可继续光滑解。因为
-
-$$
-F=\frac{v_*^6}{8}
-\int_{\mathbb R^3}\left(\frac{K_v}{1-K_v}\right)^{6/n_K}d^3x ,
-$$
-
-这也是用完整 $K_v$ 分布写出的延续条件。上面的平方恒等式进一步给出：只要 $\int_0^T\int p^2q^2\,d^3x\,dt<\infty$，$F$ 在有限时刻 $T$ 前便有上界。目前尚未从任意合规初值的原方程得到这条时空界。
-
-此前的[末段动能耗散必要条件](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/95246bcf9088bb261c4454e418d920849c0601ef/research/field-acceleration-shear.md#消去分界波数后的能量判据)给出独立核对。固定速度水平的做功估计保留在[原推导记录](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/2fcc899c3993f2f43eee3d6d93e56a3bde8a3f16/research/field-acceleration-shear.md#对高速度区域的超额动能求导)。
-
-</details>
+此前的算例和估计见[整理前的 A 节](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/0cca2abff48b17c508bce3609d36fd23c9807933/research/field-acceleration-shear.md#L264)。
 
 ## B 周期全局光滑
 
