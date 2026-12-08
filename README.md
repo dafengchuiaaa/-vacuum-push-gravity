@@ -2,7 +2,7 @@
 
 # 空间推力 · 变 G 宇宙模型
 
-**从局域场强到宇宙膨胀的统一核查仓库**
+**空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
@@ -13,21 +13,32 @@
 
 </div>
 
-> **单位制**：符号总表与主公式采用 $c=\hbar=1$，能量以 GeV 计。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿引力耦合 $[G]=\mathrm{GeV}^{-2}$；自然单位下数值相同，但物理概念不同。正文中的观测值保留 km、eV、Hz、SI 等实用单位，便于与原始数据对照。
+> **单位制**：正文和大一统公式总表采用 $c=\hbar=k_B=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
-## 有界 K 公式
+## 场负载、场顺应率与通用场强
 
-**能量吸引，空间排斥。** $a$ 是归一到 $0\le a\le1$ 的无量纲场强系数，$\gamma_g$ 是同一场强的有量纲写法。$K$ 是场的无量纲密度系数，取值为 $0\le K\le1$。当对数赔率随对数场强均匀变化时，$K(a)=[1+(a/a_K)^{n_K}]^{-1}$。引力强度为 $G(a)=c^2\gamma_g(a)$。
+| 符号 | 含义 |
+|---|---|
+| $a$ | 无量纲场负载。局域候选读出取 $a=g/g_{\rm ref}$，其中 $g=\lVert\mathbf g\rVert$ 为测点加速度大小 |
+| $K(a)$ | 无量纲场顺应率，取值 $0<K<1$ |
+| $\gamma_g(a)$ | 有量纲的通用场强，满足 $G(a)=c^2\gamma_g(a)$ |
+| $\mathcal S(a)$ | 无量纲对数响应系数，表示驱动的相对变化传递到负载的比例 |
 
-$a_K$ 是 $K=1/2$ 时的场强。对 $0<K<1$，有
+在 $a>0$、$a_K>0$、$n_K>0$ 的支上，
 
 $$
-\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},
-\qquad
-\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K}.
+K(a)=\frac{1}{1+(a/a_K)^{n_K}},\qquad
+\frac{dK}{d\ln a}=-n_KK(1-K).
 $$
 
-第一式在 $K\to0$、$K\to1$ 时分别趋于负、正无穷。历史背景拟合另用宇宙尺度因子 $s=(1+z)^{-1}$，旧稿以 $a$ 记录该尺度。[历史有界 K 拟合](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+$a=a_K$ 时 $K=1/2$，对应顺应率在 $\ln a$ 坐标上的拐点。场负载的正支允许 $a>1$。在采用 $\gamma_g(a)=\gamma_{g,0}K(a)$ 的局域候选关系时，若正驱动与 $a/K(a)$ 成正比，则
+
+$$
+\mathcal S(a)=\left[\frac{d\ln[a/K(a)]}{d\ln a}\right]^{-1}
+=\frac{1}{1+n_K[1-K(a)]}.
+$$
+
+这里 $\gamma_{g,0}$ 为低负载极限场强。宇宙尺度因子写作 $s=(1+z)^{-1}$。背景耦合和局域读出分别定标，历史储能拟合有自己的尺度约定。[现行符号与定标](research/model-symbols.md#场强与相对强度的换算) · [历史有界 K 拟合](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
 
 ### 弱场引力与场强换算
 
@@ -39,9 +50,9 @@ $$
 
 ## 大一统研究
 
-**大一统研究已完成。**
+**本版已汇总弱场、热力与规范场的公式框架及量纲核验。**
 
-本项目从“能量吸引，空间排斥”出发，研究空间推力引力、量子引力、热力学与热场、超高能粒子场能否由共同的动力学描述。各科的算式、符号、量纲和候选耦合关系见下方入口。
+本项目从“能量吸引，空间排斥”出发，用超额能量描述静态弱场源，并研究热力、量子与规范场如何进入同一能量账。现行稿把电功、热内能与试体受力联立。在固定几何、单一紧致源主导的条件下，可以依据独立读出的净能量输入预测末态力。各分支的动力学与耦合条件见下方入口。[能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
 
 **[大一统公式总表](research/unified-field-natural-units.md)**采用 $c=\hbar=k_B=1$，汇集变 $G$ 弱场、热辐射与规范场作用量、GeV 量纲和 SI 换算。方向场部分给出三维推力与各向异性响应、四维规范场与热流，以及能动张量与变耦合引力方程。
 
@@ -55,7 +66,7 @@ $$
 | 热力学与热场 | 能量单位、热力加速度、场熵与热噪声 | [热力研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md) |
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/ultrahigh-energy-field/research/ultrahigh-energy-field.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
-| 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、场密度系数 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
+| 变 $G$ 主线 | 场负载 $a$、场顺应率 $K(a)$、通用场强 $\gamma_g(a)$ 与对数响应 $\mathcal S(a)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
 | 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
 | $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
@@ -72,7 +83,7 @@ $$
 
 均匀的方向推力在静态弱场的净力积分中相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙膨胀用同一历元的背景场强与总能量密度。
 
-既有储能对照采用有界密度系数 $K$，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
+既有储能对照采用有界储能刻度 $K$，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
 
 [有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
 
@@ -82,7 +93,7 @@ $$
 
 ### 宇宙学观测对照与定标
 
-历史距离对照固定 $G=G_0$，其常数背景采用观测定标的 $\Lambda$。后来的晚期距离、增长和早期热史试算采用了已撤回的场强换算，结果留在提交历史。现行背景保留 $G(a)=c^2\gamma_g(a)$。
+历史距离对照固定 $G=G_0$，其常数背景采用观测定标的 $\Lambda$。后来的晚期距离、增长和早期热史试算采用了已撤回的场强换算，结果留在提交历史。现行背景保留 $G_{\rm bg}(s)=c^2\gamma_{g,\rm bg}(s)$。
 
 ### 中子星支线 v2.2：有质量 DEF 的最小作用量
 
