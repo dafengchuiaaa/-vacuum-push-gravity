@@ -657,6 +657,27 @@ $$
 
 只要 $t_N$ 收敛于有限时间且这串乘积趋零，速度峰便会失去有限上界。个别 $q_j>1$ 并不排除后续增长。
 
+### 从速度峰到光滑延续
+
+在无外力、恒定正黏度下，速度峰处的黏性项对速率的贡献非正。由不可压缩条件，压强方程可写成 $-\Delta p/\rho=\partial_i\partial_j(u_i u_j)$。求压力梯度时，可在周期格林函数的三阶导数下将速度乘积换成相对于测点的速度差乘积，因为常数项和交叉项由不可压缩条件消去。以距离 $\ell$ 分开积分，近处由 $C\ell\|\nabla\mathbf u\|_\infty^2$ 控制，远处由 $CM^2/\ell$ 控制。取两项相当。周期盒中的平均速度为零，因而 $M\le Ck^{-1}\|\nabla\mathbf u\|_\infty$，可将分割距离限制在盒子尺度内。由此得到
+
+$$
+\frac{d}{dt}\ln M(t)\le C\|\nabla\mathbf u(t)\|_\infty
+$$
+
+在速度峰可微时成立，亦可用上右导数表述。对非零初速度，代入第十五节的速度读出并积分，
+
+$$
+\boxed{
+\ln\frac{K_{\max}(T)}{1-K_{\max}(T)}
+\le
+\ln\frac{K_{\max}(0)}{1-K_{\max}(0)}
++ Cn_K\int_0^T \|\nabla\mathbf u(t)\|_\infty\,dt .
+}
+$$
+
+若右端在有限候选时刻前有界，$M$ 也有界，第十七节的继续估计保证解能光滑越过该时刻。若逐轮半径、实际用时及 $1-K_{\max}$ 分别按 $\lambda,\theta,q$ 缩小，并且各轮满足 $\|\nabla\mathbf u\|_\infty\le C M/r$，则该轮对时间积分的贡献由 $C(\theta/(\lambda q^{1/n_K}))^j$ 控制。因此 $\theta<\lambda q^{1/n_K}$ 足以排除这条接力的有限时间爆破。把这条判据用于具体八涡旋解，仍需验证实际时间、速度读数和梯度尺度满足这些条件。
+
 ### 原方程实际时间中的速度峰起步
 
 对本节的等权初值，$M(0)=\sqrt{2}U$。峰值出现在一个正弦因子为零、另外两个的绝对值均为一的位置。在这些点 $\nabla p_0=0$，且 $\Delta\mathbf u_0=-3k^2\mathbf u_0$，故 $M'(0^+)=-3\nu k^2M(0)$。
@@ -856,7 +877,7 @@ z&=\frac{R^3}8(e^{-7s}-2e^{-9s}+e^{-11s}).
 \end{aligned}
 $$
 
-此时 $(\partial_s-\Delta)\mathbf a=x^2\mathbf W+xy\mathbf M$。对 $0\le R\le13/4$，$\alpha$ 非负，且 $x,d,\alpha,y,z$ 都随 $R$ 单调不减。其中 $d/x\le R^2/96$，从而 $\partial_R\alpha\ge e^{-3s}(1-3R^2/96)>0$。只需用 $R=13/4$ 的系数给全部较小振幅作上界。
+此时 $(\partial_s-\Delta)\mathbf a=x^2\mathbf W+xy\mathbf M$。
 
 对 $\mathcal C$ 的各项，合成波数 $\mathbf m=\mathbf p+\mathbf q$ 上的系数由
 $-i\mathbf P_{\mathbf m}[(\widehat{\mathbf f}_{\mathbf p}\cdot\mathbf m)\widehat{\mathbf h}_{\mathbf q}+(\widehat{\mathbf h}_{\mathbf q}\cdot\mathbf m)\widehat{\mathbf f}_{\mathbf p}]$ 求和。$\mathcal N(\mathbf f,\mathbf f)=\mathcal C(\mathbf f,\mathbf f)/2$。按此式计算有限卷积，以下小数均为向上取整的有理数。
@@ -877,27 +898,35 @@ $$
 沿用两项估计的误差 $B=X(\mathbf v-\mathbf a)$ 和 $L_e=L(\mathbf v-\mathbf a)$。当 $B\le1/2$ 时，有
 
 $$
-B'+\frac1{64}L_e\le K B+J,\qquad K=\frac{16}{47}A_*^2.
+B'+\frac1{64}L_e\le \frac{16}{47}A_*^2 B+J.
 $$
+
+令 $b'(s)=\tfrac{16}{47}A_*^2 b(s)+J(s)$、$b(0)=0$。只要在某个 $s_*$ 有
+
+$$
+\boxed{b(s_*)<\tfrac12,\qquad X(\mathbf a(s_*))+b(s_*)<2,}
+$$
+
+则 $b$ 的单调性保证整个起步区间内 $B\le b<1/2$，余项估计维持并使解达到 $s_*$。第二个不等式给出进入全局光滑区的时间 $t_*=s_*/(\nu k^2)$。这个判据可直接用于任意满足上述近似和余项估计的振幅。
+
+<details>
+<summary>一组已验证的短时计算</summary>
+
+取验证振幅 $R=3.25$。在 $0\le R\le3.25$ 内，$\alpha$ 非负且 $x,d,\alpha,y,z$ 随 $R$ 单调不减，因为 $d/x\le R^2/96$，从而 $\partial_R\alpha\ge e^{-3s}(1-3R^2/96)>0$。因而同一组上界也覆盖较小振幅。
 
 取 $s_j=j/80$，$0\le j\le32$。用 $b_0=0$ 及
 
 $$
-b_{j+1}=\exp\!\left(\int_{s_j}^{s_{j+1}}K\,ds\right)
+b_{j+1}=\exp\!\left(\frac{16}{47}\int_{s_j}^{s_{j+1}}A_*^2\,ds\right)
 \left(b_j+\int_{s_j}^{s_{j+1}}J\,ds\right)
 $$
 
-给每个子区间内的误差作上界。$K$、$J$ 均为指数项的有限和。对每项积分 $\int_a^b e^{-ms}\,ds=(e^{-ma}-e^{-mb})/m$，用 $e^{-u}$ 的 $40$、$41$ 次泰勒多项式给上下界，并按该项系数的符号取积分端点。每步外层的正指数参数 $u$ 小于 $1$，用 $\sum_{j=0}^{20}u^j/j!+2u^{21}/21!$ 作上界，每步结果再向上取到 $10^{-12}$。所得误差上界为
+给每个子区间内的误差作上界。$A_*^2$、$J$ 均为指数项的有限和。对每项积分 $\int_a^b e^{-ms}\,ds=(e^{-ma}-e^{-mb})/m$，用 $e^{-u}$ 的 $40$、$41$ 次泰勒多项式给上下界，并按该项系数的符号取积分端点。每步外层的正指数参数 $u$ 小于 $1$，用 $\sum_{j=0}^{20}u^j/j!+2u^{21}/21!$ 作上界，每步结果再向上取到 $10^{-12}$。所得误差上界为
 
 | $s$ | $1/10$ | $1/5$ | $3/10$ | $2/5$ |
 | --- | --- | --- | --- | --- |
 | $B(s)$ 的上界 | $0.0248$ | $0.1376$ | $0.3084$ | $0.4692$ |
 
-所有子区间的上界都小于 $1/2$，故误差估计持续成立，并控制 $\int L_e\,ds$。第十七节的继续估计保证解达到 $s=2/5$。在该时刻，同一指数估计给出 $X(\mathbf a)<1.473$，从而 $X(\mathbf v)<1.943<2$。因此
+所有子区间的上界都小于 $1/2$，故误差估计持续成立，并控制 $\int L_e\,ds$。第十七节的继续估计保证解达到 $s=2/5$。在该时刻，同一指数估计给出 $X(\mathbf a)<1.473$，从而 $X(\mathbf v)<1.943<2$。这组验算及其覆盖的较小振幅，至迟在 $t=2/(5\nu k^2)$ 已进入光滑区。
 
-$$
-\boxed{U\le\frac{13}{4}\nu k,\qquad
-\text{至迟在 }t=\frac{2}{5\nu k^2}\text{ 已进入 }X<2.}
-$$
-
-这里用有限卷积和带误差界的标量积分来控制短时间演化，未显式列出的波数均由 $B$ 控制。该条件给出这一段振幅的全局光滑性，更大振幅的延续或爆破仍需判定。
+</details>
