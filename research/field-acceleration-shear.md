@@ -263,199 +263,83 @@ $$
 
 ## A 全空间全局光滑
 
-在 $\mathbb R^3$ 上，A 项要求无外力且初值光滑、无散并满足题设的衰减条件，证明对任意该类初值都存在全局光滑解。以下从原方程推导适用于全空间的延续充分条件。
+取 $\mathbb R^3$、无外力、恒密度 $\rho>0$、恒黏度 $\nu>0$。A 项要求任意满足题设衰减条件的光滑无散初值均有全局光滑解。本节在同一条推导中使用[共用动量方程](#方程压强和总动能)、[连续形变公式](#十八沿流体轨迹的形变接力)及[速度读出](#十五速度的有界表示光速刻度与爆破判据)。
 
-### 全空间的高波数延续条件
+### 局部动能与连续形变
 
-采用 $\widehat{\mathbf u}(\boldsymbol\xi)=(2\pi)^{-3}\int e^{-i\mathbf x\cdot\boldsymbol\xi}\mathbf u(\mathbf x)\,d^3x$，使物理空间的乘积对应通常的频谱卷积。记
-
-$$
-H(t)=\int_{\mathbb R^3}|\widehat{\mathbf u}|^2\,d^3\xi,\qquad
-Y(t)=\int_{\mathbb R^3}|\boldsymbol\xi|^2|\widehat{\mathbf u}|^2\,d^3\xi .
-$$
-
-$H$、$Y$ 分别是按这一傅里叶归一化计的速度平方积分、涡量平方积分。由动能等式 $H'=-2\nu Y$。对任意分界波数 $N>0$，令
+记 $q=|\mathbf u|^2/2$。原动量方程给出
 
 $$
-X_{>N}=\int_{|\boldsymbol\xi|>N}\frac{|\widehat{\mathbf u}|}{|\boldsymbol\xi|}\,d^3\xi,\quad
-L_{>N}=\int_{|\boldsymbol\xi|>N}|\boldsymbol\xi|\,|\widehat{\mathbf u}|\,d^3\xi,\quad
-A_{\le N}=\int_{|\boldsymbol\xi|\le N}|\widehat{\mathbf u}|\,d^3\xi .
-$$
-
-B 项的压力投影配对逐对适用于连续波数。由 $A_{>N}^2\le X_{>N}L_{>N}$，
-
-$$
-X_{>N}'+(\nu-X_{>N}/2)L_{>N}
-\le A_{\le N}\sqrt{X_{>N}L_{>N}}+\tfrac12 A_{\le N}^2 .
-$$
-
-当 $X_{>N}<2\nu$ 时，将右侧混合项和耗散项配方，得到
-
-$$
-\left(\nu X_{>N}-\tfrac14 X_{>N}^2\right)'
-\le\tfrac{\nu}{2} A_{\le N}^2 .
-$$
-
-因此，从某个时刻 $t_0$ 开始，若 $X_{>N}(t_0)<2\nu$，并且
-
-$$
-\frac{\nu}{2}\int_{t_0}^T A_{\le N}^2\,dt
-<
-\left(\nu-\frac{X_{>N}(t_0)}2\right)^2,
-$$
-
-则到有限候选时刻 $T$，高波数始终在界内并保有统一余量。回到配方前的不等式，留出一部分耗散后可得 $\int_{t_0}^T L_{>N}\,dt<\infty$，从而 $\int_{t_0}^T (A_{\le N}+A_{>N})^2\,dt<\infty$。这个积分控制 $\int_{t_0}^T\|\mathbf u\|_\infty^2\,dt$。与共用的速度继续估计一样，对全空间原方程用 $-\Delta\mathbf u$ 作内积，可把涡量平方积分一直控制到 $T$，由全空间的局部 $H^1$ 继续理论延续光滑解。
-
-### 消去分界波数后的能量判据
-
-设 $h(t)=H(t)-H(T^-)$。将上面的低波数积分与高波数初值分别用同一份动能账估计。三维球坐标直接给出
-
-$$
-\int_{|\boldsymbol\xi|\le N}\frac{d^3\xi}{|\boldsymbol\xi|^2}=4\pi N,\qquad
-\int_{|\boldsymbol\xi|>N}\frac{d^3\xi}{|\boldsymbol\xi|^4}=\frac{4\pi}{N}.
-$$
-
-于是
-
-$$
-\frac{\nu}{2}\int_t^T A_{\le N}^2\,ds
-\le \pi N h(t),\qquad
-\frac{X_{>N}(t)^2}{4}\le\frac{\pi Y(t)}{N}.
-$$
-
-若 $T$ 是有限的最大光滑存在时间，延续条件必对每个 $N>0$ 都无法成立，因而
-
-$$
-\sqrt{\frac{\pi Y(t)}{N}}+\sqrt{\pi Nh(t)}\ge\nu .
-$$
-
-此时 $h(t)>0$，否则 $H'=-2\nu Y$ 会使解在余下时段为零。取 $N=\sqrt{Y(t)/h(t)}$，消去分界波数，得到
-
-$$
-\boxed{Y(t)\,[H(t)-H(T^-)]\ge\frac{\nu^4}{16\pi^2}.}
-$$
-
-再用 $(h^2)'=-4\nu Yh$ 从 $t$ 积分到 $T$，得到 $h(t)\ge \nu^{5/2}\sqrt{T-t}/(2\pi)$。因此只要能对任意有限候选时刻证明
-$\liminf_{t\uparrow T}Y(t)[H(t)-H(T^-)]=0$，或者证明 $H(t)-H(T^-)=o(\sqrt{T-t})$，就能由这条路线完成 A 项。现有总动能等式只保证 $h(t)\to0$ 及 $\int Y\,dt<\infty$，仍允许 $h(t)$ 与 $\sqrt{T-t}$ 同阶。是否能从实际三维动力学排除这种耗散速率，是这一判据留下的缺口。
-
-### 用速度读出检验动能衰减与能量集中
-
-A 项使用第十五节的速度读出 $K_v$。场顺应率 $K(a)$ 另依赖场负载。将速度换算直接代入 A 项的归一化动能，得到
-
-$$
-H(t)=\frac{v_*^2}{(2\pi)^3}
-\int_{\mathbb R^3}\left(\frac{K_v(\mathbf x,t)}{1-K_v(\mathbf x,t)}\right)^{2/n_K}\,d^3x .
-$$
-
-在 $v>0$ 处写 $\mathbf u=v\mathbf e$，则
-
-$$
-|\nabla\mathbf u|^2
-=
-v^2\left(
-\frac{|\nabla K_v|^2}{n_K^2 K_v^2(1-K_v)^2}
-+|\nabla\mathbf e|^2
-\right).
-$$
-
-因此 $H'$ 由速度读出的空间梯度和速度方向的变化共同决定。曲线 $K_v(v)$ 给出了能量权重。检验时间衰减还需实际解的 $K_v(\mathbf x,t)$ 和方向场。例如，对固定光滑无散形状 $\mathbf U$ 取初值 $\mathbf U(\mathbf x/\ell)$，经坐标缩放后的 $K_v$ 图样相同，但由动能等式得
-
-$$
--\frac{H'(0)}{H(0)}
-=\frac{2\nu}{\ell^2}\frac{\|\nabla\mathbf U\|_2^2}{\|\mathbf U\|_2^2}.
-$$
-
-这说明相同的读出图样可对应不同的耗散时间。候选奇点前的动能下降很快时，也需单独核对速度集中。上一小节的必要条件正要求可能失光滑时的末段动能下降至少达到平方根量级。
-
-用同一条速度曲线还能把光滑条件写成对高 $K_v$ 区域的直接检验。从动量方程取 $-\Delta\mathbf u$ 作内积，非线性项由
-$\|\mathbf u\|_6\|\nabla\mathbf u\|_3\|\Delta\mathbf u\|_2$ 控制。用
-$\|\nabla\mathbf u\|_3\le C\|\nabla\mathbf u\|_2^{1/2}\|\Delta\mathbf u\|_2^{1/2}$ 及杨氏不等式，可得
-$Y'\le C\nu^{-3}\|\mathbf u\|_6^4 Y$。所以只要对任意有限候选时刻 $T$ 有
-
-$$
-\boxed{
-\int_0^T\left[
-\int_{\mathbb R^3}
-\left(\frac{K_v}{1-K_v}\right)^{6/n_K}\,d^3x
-\right]^{2/3}dt<\infty ,
-}
-$$
-
-就能延续光滑解。这里对动能的积分使用 $2/n_K$，对光滑性的检验使用 $6/n_K$。需要从原演化估计的是高 $K_v$ 区域对后一个积分的贡献。仅知道动能随时间下降，尚未控制这部分。
-
-### 对高速度区域的超额动能求导
-
-记 $q=|\mathbf u|^2/2$。$K_v>1-\epsilon$ 等价于
-$q>\tfrac{v_*^2}{2}[(1-\epsilon)/\epsilon]^{2/n_K}$，因此可以直接用 $q$ 作阈值。对任意 $\lambda>0$，令
-
-$$
-\Omega_\lambda(t)=\{\mathbf x:q(\mathbf x,t)>\lambda\},
+D_tq=-\frac{\mathbf u\cdot\nabla p}{\rho}
++\nu\Delta q-\nu|\nabla\mathbf u|^2,
 \qquad
-E_\lambda(t)=\rho\int_{\mathbb R^3}(q-\lambda)_+\,d^3x .
+q=\frac{v_*^2}{2}\left(\frac{K_v}{1-K_v}\right)^{2/n_K}.
 $$
 
-从常黏度、无外力的原方程得到
+总动能 $E=\rho\int q\,d^3x$ 随黏性耗散下降。局部压力功则由连续形变提供。沿同一轨迹，由
+$\nabla\mathbf u=\dot{\mathsf J}\mathsf J^{-1}$ 和 $\det\mathsf J=1$ 得
 
 $$
-D_t q=-\frac{\mathbf u\cdot\nabla p}{\rho}
-+\nu\Delta q-\nu|\nabla\mathbf u|^2 .
+Q\equiv-\frac{\Delta p}{\rho}
+=\operatorname{tr}\!\left[(\dot{\mathsf J}\mathsf J^{-1})^2\right]
+=\operatorname{tr}\!\left[\ddot{\mathsf J}\mathsf J^{-1}\right].
 $$
 
-对 $E_\lambda$ 求时间导数时，超额动能 $q-\lambda$ 在移动边界上为零，故边界运动没有额外项。不可压缩使对流积分消失。在正则水平面上取 $\Omega_\lambda$ 的外法向 $\mathbf n$，沿该方向 $q$ 下降，所以 $\partial_{\mathbf n}q=-|\nabla q|$。于是
+以上等式中的流映射导数均在同一个粒子标签上取值，$Q$ 在该粒子当前位置取值。以下取全空间泊松方程的衰减压强。
 
-$$
-\boxed{
-\frac{dE_\lambda}{dt}
-=-\int_{\partial\Omega_\lambda}p\,\mathbf u\cdot\mathbf n\,dA
--\rho\nu\int_{\Omega_\lambda}|\nabla\mathbf u|^2\,d^3x
--\rho\nu\int_{\partial\Omega_\lambda}|\nabla q|\,dA .
-}
-$$
+### 全空间能量矩与净做功
 
-可用正部函数的平滑近似对非正则水平作积分表述。压力功与压力零点无关，因为 $\int_{\partial\Omega_\lambda}\mathbf u\cdot\mathbf n\,dA=0$。最后两项分别是区域内的黏性耗散与黏性越过速度水平面的扩散损失。对总动能求导时压力项消失，此处局部压力功保留下来。
-
-对阈值求导还有 $\partial_\lambda E_\lambda=-\rho|\Omega_\lambda|$，在可微点成立。对阈值积分则有
-
-$$
-\int_0^\infty \lambda E_\lambda(t)\,d\lambda
-=\frac{\rho}{6}\int_{\mathbb R^3} q(\mathbf x,t)^3\,d^3x .
-$$
-
-因此上一小节的全空间继续条件可以直接用这些超额能量表示。需要控制的是各速度水平面上的净压力输入，能否在黏性损失之后仍把高速度区域的加权能量推到不可积。
-
-### 将连续形变接到高速区的压力做功
-
-第十八节的连续传动关系是 $\partial_t\mathsf J=(\nabla\mathbf u)\mathsf J$。在同一流体轨迹上，有 $\nabla\mathbf u=(\partial_t\mathsf J)\mathsf J^{-1}$。又因 $\det\mathsf J=1$，求导得到
-
-$$
--\frac{\Delta p}{\rho}
-=\operatorname{tr}\!\left[\bigl((\partial_t\mathsf J)\mathsf J^{-1}\bigr)^2\right]
-=\operatorname{tr}\!\left[(\partial_t^2\mathsf J)\mathsf J^{-1}\right].
-$$
-
-这里两项都在轨迹当前位置取值。记此压强源为 $Q$，它满足 $|Q|\le|\nabla\mathbf u|^2$。令 $P_\lambda$ 为上一小节高速区 $\Omega_\lambda$ 的净压力输入。由全空间压强泊松式，连续形变对高速区的做功可直接写成
-
-$$
-P_\lambda(t)=
-\frac{\rho}{4\pi}
-\int_{\mathbb R^3} Q(\mathbf y,t)
-\int_{\Omega_\lambda(t)}
-\frac{\mathbf u(\mathbf x,t)\cdot(\mathbf x-\mathbf y)}
-{|\mathbf x-\mathbf y|^3}\,d^3x\,d^3y .
-$$
-
-对每个源点 $\mathbf y$，内层积分若扩到全空间即为零，因为核是标量势的梯度，速度无散。因此内层积分还等于在 $\Omega_\lambda^{\mathrm c}$ 上的相反积分。高速区收到的压力功与其余区域送出的功按源点逐项相消。
-
-这个等价式允许用速度不超过 $\sqrt{2\lambda}$ 的一侧作上界。对该侧的积分，在距源点 $\ell$ 处分开。近处至多为 $C\sqrt{\lambda}\,\ell$，远处由柯西–施瓦茨不等式至多为 $C\|\mathbf u\|_2/\sqrt\ell$。平衡这两项，连同 $|Q|\le|\nabla\mathbf u|^2$ 得到
+直接取 $F(t)=\int_{\mathbb R^3}q^3\,d^3x$。将局部动能式乘以 $\rho q^2$ 后积分，不可压缩使对流的全空间积分为零。得到
 
 $$
 \boxed{
-|P_\lambda(t)|\le C\rho\,\lambda^{1/6}
-\|\mathbf u(t)\|_2^{2/3}\|\nabla\mathbf u(t)\|_2^2 .
+\frac{\rho}{3}F'
+=-\int_{\mathbb R^3}q^2\mathbf u\cdot\nabla p\,d^3x
+-\rho\nu\int_{\mathbb R^3}q^2|\nabla\mathbf u|^2\,d^3x
+-2\rho\nu\int_{\mathbb R^3}q|\nabla q|^2\,d^3x .
 }
 $$
 
-把它代入超额动能等式，再用总动能账，即可用区间内的总动能下降量估计固定速度阈值的累计压力输入。这个上界无需知道全场速度峰。它带有 $\lambda^{1/6}$，对任意一个固定阈值有效，但还不能对所有阈值加权积分后控制 $\int_0^\infty\lambda E_\lambda\,d\lambda$。完成 A 项仍需利用上述传递式中的方向与符号，收紧高速尾部的压力输入估计。
+由压强泊松式和速度无散条件，压力项可写成源点与受功点间的连续传递：
+
+$$
+-\int q^2\mathbf u\cdot\nabla p\,d^3x
+=\frac{\rho}{4\pi}
+\iint_{\mathbb R^3\times\mathbb R^3}
+Q(\mathbf y)[q(\mathbf x)^2-q(\mathbf y)^2]\,
+\frac{\mathbf u(\mathbf x)\cdot(\mathbf x-\mathbf y)}
+{|\mathbf x-\mathbf y|^3}
+\,d^3x\,d^3y .
+$$
+
+减去 $q(\mathbf y)^2$ 不改变等式，因为在固定源点 $\mathbf y$ 时，该项与无散速度配对后的积分为零。于是压力在全场的净功虽为零，在按局部动能加权后仍可留下净传递。
+
+同一项也可写成 $2\int p q\,\mathbf u\cdot\nabla q\,d^3x$。与第二项黏性损失配平方，得到等价的能量账：
+
+$$
+\frac{\rho}{3}F'
++\rho\nu\int q^2|\nabla\mathbf u|^2\,d^3x
++2\rho\nu\int q\left|\nabla q-\frac{p\mathbf u}{2\rho\nu}\right|^2\,d^3x
+=\frac{1}{\rho\nu}\int p^2q^2\,d^3x .
+$$
+
+### 由能量矩延续光滑解
+
+对原动量方程用 $-\Delta\mathbf u$ 作内积，非线性项由
+$\|\mathbf u\|_6\|\nabla\mathbf u\|_3\|\Delta\mathbf u\|_2$ 控制。利用
+$\|\nabla\mathbf u\|_3\le C\|\nabla\mathbf u\|_2^{1/2}\|\Delta\mathbf u\|_2^{1/2}$
+及杨氏不等式，得
+$\tfrac{d}{dt}\|\nabla\mathbf u\|_2^2\le C\nu^{-3}\|\mathbf u\|_6^4\|\nabla\mathbf u\|_2^2$。
+因此若在任意有限时段 $\int F^{2/3}\,dt<\infty$，即可继续光滑解。因为
+
+$$
+F=\frac{v_*^6}{8}
+\int_{\mathbb R^3}\left(\frac{K_v}{1-K_v}\right)^{6/n_K}d^3x ,
+$$
+
+这也是用完整 $K_v$ 分布写出的延续条件。上面的平方恒等式进一步给出：只要 $\int_0^T\int p^2q^2\,d^3x\,dt<\infty$，$F$ 在有限时刻 $T$ 前便有上界。目前尚未从任意合规初值的原方程得到这条时空界。
+
+此前的[末段动能耗散必要条件](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/95246bcf9088bb261c4454e418d920849c0601ef/research/field-acceleration-shear.md#消去分界波数后的能量判据)给出独立核对。固定速度水平的做功估计保留在[原推导记录](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/2fcc899c3993f2f43eee3d6d93e56a3bde8a3f16/research/field-acceleration-shear.md#对高速度区域的超额动能求导)。
 
 ## B 周期全局光滑
 
