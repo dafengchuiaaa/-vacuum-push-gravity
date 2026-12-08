@@ -48,11 +48,11 @@ $$
 \gamma_g(a)=\frac{G(a)}{c^2}.
 ```
 
-## 大一统研究
+## 空间斥力场中的热场与高能粒子场
 
 **本版已汇总弱场、热力与规范场的公式框架及量纲核验。**
 
-本项目从“能量吸引，空间排斥”出发，用超额能量描述静态弱场源，并研究热力、量子与规范场如何进入同一能量账。现行稿把电功、热内能与试体受力联立。在固定几何、单一紧致源主导的条件下，可以依据独立读出的净能量输入预测末态力。各分支的动力学与耦合条件见下方入口。[能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
+本项目从“能量吸引，空间排斥”出发，用超额能量描述静态弱场源，并研究热力、量子与规范场如何进入同一能量账。现行稿把电功、热内能与试体受力联立。在固定几何、单一紧致源主导的条件下，可以依据独立读出的净能量输入预测末态力。热辐射、规范场及标量场的能量按同一参考背景进入总能动张量。研究正文已纳入本仓库，可从下方入口直接阅读。[共同能量源](research/unified-field-natural-units.md#热场和高能粒子场的共同能量源) · [能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
 
 **[大一统公式总表](research/unified-field-natural-units.md)**采用 $c=\hbar=k_B=1$，汇集变 $G$ 弱场、热辐射与规范场作用量、GeV 量纲和 SI 换算。方向场部分给出三维推力与各向异性响应、四维规范场与热流，以及能动张量与变耦合引力方程。
 
@@ -63,8 +63,8 @@ $$
 | 模块 | 内容 | 直达 |
 |---|---|---|
 | 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
-| 热力学与热场 | 能量单位、热力加速度、场熵与热噪声 | [热力研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md) |
-| 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/ultrahigh-energy-field/research/ultrahigh-energy-field.md) |
+| 热力学与热场 | 能量单位、热力加速度、场熵与热噪声 | [热力研究](research/thermal-research.md) |
+| 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 场负载 $a$、场顺应率 $K(a)$、通用场强 $\gamma_g(a)$ 与对数响应 $\mathcal S(a)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |

@@ -19,7 +19,7 @@ G_{\mathcal R}=\frac{1}{8\pi M_{\rm eff}^2},\qquad
 M_{\rm eff}^2=M_0^2-\xi_\phi\phi^2-\xi_{\rm H}\Phi^\dagger\Phi.
 $$
 
-$M_0$ 为作用量中的常数质量参数，$M_{\rm eff}$ 为有效约化普朗克质量，$\phi$ 为实标量，$\Phi$ 为带规范荷的标量多重态，$\xi_\phi$ 和 $\xi_{\rm H}$ 为无量纲非最小耦合。采用张量动能为正的分支时取 $M_{\rm eff}^2>0$。$G_{\mathcal R}$ 是曲率项的耦合。它与局域测得的 $G=c^2\gamma_g$ 及宇宙背景耦合的关系有待匹配。[超高能粒子场研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/ultrahigh-energy-field/research/ultrahigh-energy-field.md#四曲率耦合候选式)
+$M_0$ 为作用量中的常数质量参数，$M_{\rm eff}$ 为有效约化普朗克质量，$\phi$ 为实标量，$\Phi$ 为带规范荷的标量多重态，$\xi_\phi$ 和 $\xi_{\rm H}$ 为无量纲非最小耦合。采用张量动能为正的分支时取 $M_{\rm eff}^2>0$。$G_{\mathcal R}$ 是曲率项的耦合。它与局域测得的 $G=c^2\gamma_g$ 及宇宙背景耦合的关系有待匹配。[超高能粒子场研究](ultrahigh-energy-field.md#四曲率耦合候选式)
 
 ### （2）规范场、标量与对称性破缺
 
@@ -68,6 +68,24 @@ $\mathbf x$、$\mathbf y$ 分别为测点和源积分点，$r$ 为点源近似�
 
 与 $a/K(a)$ 成正比的正驱动有对数响应 $\mathcal S(a)=[1+n_K(1-K(a))]^{-1}$。单一紧致源主导时，它等于加速度大小对源超额能量的对数斜率，取导时固定源距和曲线参数。有限能量输入的力预测见[两态力律取比](model-symbols.md#从能量输入预测力的变化)。
 
+### 热场和高能粒子场的共同能量源
+
+对同一源区，在同一局域正交标架和参考背景下取超额能量密度。按互不重复的贡献拆分总能动张量，再代入空间斥力场（能量场）的静态弱场源项：
+
+$$
+\begin{aligned}
+\delta\varepsilon
+&=\sum_\alpha\left[\varepsilon_\alpha-\varepsilon_{\alpha,\rm bg}\right],
+\qquad \varepsilon_{\rm tot}=T_{\rm tot}^{00},\\
+E_{\rm ex}&=\int_V \delta\varepsilon\,d^3x,
+\qquad g_r=-\frac{\gamma_g(a)E_{\rm ex}}{r^2}.
+\end{aligned}
+$$
+
+$\alpha$ 可包含热内能、规范场、标量场、物质和相互作用。已计入热能的粒子或辐射在总能量中只计一次。热场与高能粒子场由此进入同一个引力源项。在局域乘法读出中，同一测点的各项共用由测点负载确定的通用场强。直接热力加速度和规范力分别依赖各自的动力学；相对论性应力、能流与曲率响应需使用其完整场方程。
+
+[热力学与热场](thermal-research.md) · [超高能粒子场与引力耦合](ultrahigh-energy-field.md) · [高能数值算例](ultrahigh-energy-benchmarks.md)
+
 ### （5）平衡热辐射与第一定律
 
 $$
@@ -81,7 +99,7 @@ Ts_{\rm th}&=\varepsilon_{\rm th}+p_{\rm th}-\sum_i\mu_i n_i,\qquad
 \end{aligned}
 $$
 
-$T$ 是温度，$g_*,g_{*n},g_{*s}$ 分别计能量、粒子数和熵的有效自由度。前三类密度的幂律系数适用于化学势可忽略的热平衡超相对论组分。$\beta$ 是逆温度，也是热平衡配分函数的虚时间周期。$U,S,V$ 为内能、熵和物理体积，$\mu_i,n_i,N_i$ 为第 $i$ 种成分的化学势、数密度和粒子数。热密度与相变能量密度都用 $\mathrm{GeV}^4$；相变潜热的数值须按相变热力学确定。[热力学与热场研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md)
+$T$ 是温度，$g_*,g_{*n},g_{*s}$ 分别计能量、粒子数和熵的有效自由度。前三类密度的幂律系数适用于化学势可忽略的热平衡超相对论组分。$\beta$ 是逆温度，也是热平衡配分函数的虚时间周期。$U,S,V$ 为内能、熵和物理体积，$\mu_i,n_i,N_i$ 为第 $i$ 种成分的化学势、数密度和粒子数。热密度与相变能量密度都用 $\mathrm{GeV}^4$；相变潜热的数值须按相变热力学确定。[热力学与热场研究](thermal-research.md)
 
 ### （6）宇宙背景
 
