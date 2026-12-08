@@ -775,6 +775,35 @@ $$
 
 如果涡心在一段时间里保持为 $|\omega_\parallel|$ 的局部极大点，且 $\omega_\parallel$ 在那里非零，则 $\omega_\parallel\Delta\omega_\parallel\le0$，故 $|\omega_\parallel|r_\perp^2$ 在这段时间内不增长。涡心是否长期保持这一极值性质，以及环量能否通过黏性从邻域补入，仍需由原方程控制。这里约束的是涡心附近的旋转分量，有限距离处的总速度峰 $M$ 还含其他分量。
 
+### 用总动能约束黏性环量转移
+
+在初始涡心周围取一组横向闭合回路，用一个光滑无散场 $\mathbf w_0$ 给它们分配权重。具体可在初始圆管的柱坐标中取 $\mathbf w_0=h(r_\perp,x_\parallel)\partial_\varphi\mathbf x$，其中 $h$ 在管内有紧支撑且与方位角无关。随流输运这个初始切向场，令 $\mathbf w(X(t),t)=\mathsf J(t,0)\mathbf w_0(X(0))$。不可压缩使 $\mathbf w$ 始终无散，且 $D_t\mathbf w=(\mathbf w\cdot\nabla)\mathbf u$。因此
+
+$$
+\mathcal I(t)=\int \mathbf u\cdot\mathbf w\,d^3x
+$$
+
+正是这组随流回路环量的加权积分，权重保留在初始回路标签上。对 $\mathcal I$ 求导，压力项和 $\mathbf w\cdot\nabla(|\mathbf u|^2/2)$ 都因 $\nabla\cdot\mathbf w=0$ 而消失，留下
+
+$$
+\mathcal I'(t)=-\nu\int \nabla\mathbf u:\nabla\mathbf w\,d^3x.
+$$
+
+用第三节的总动能等式和柯西–施瓦茨不等式，得到
+
+$$
+\boxed{
+|\mathcal I(T)-\mathcal I(0)|
+\le
+\sqrt{\frac{E(0)-E(T)}{\rho}}\,
+\left(\nu\int_0^T\|\nabla\mathbf w(t)\|_2^2\,dt\right)^{1/2}.
+}
+$$
+
+这条上界不需要判定每一点的涡量扩散方向。在有限时间内，只要随流回路族的切向场满足 $\nabla\mathbf w\in L^2(dt\,d^3x)$，黏性能够补入的加权环量就有上界。
+
+作为直接的几何检验，若管内形变为横向同比收缩、轴向同比伸长的仿射形变，设横向比例为 $\lambda(t)\le1$，则不可压缩给出轴向比例 $\lambda^{-2}$。$\mathbf w$ 是横向切向场，其横向导数的比例为 $\lambda/\lambda=1$，轴向导数的比例为 $\lambda/\lambda^{-2}=\lambda^3$。因此这样的收缩本身不会使 $\|\nabla\mathbf w\|_2$ 增长，有限时间内也不会让加权环量无界。实际等权八涡旋的有限管是否保持这一形变界，以及加权环量能否控制速度峰，仍需从原方程检验。
+
 ## 十九、等权八涡旋的振幅与全局光滑范围
 
 令 $\mathbf y=k\mathbf x$、$s=\nu k^2t$、$\mathbf v=\mathbf u/(\nu k)$，记 $R=U/(\nu k)$。则 $\mathbf v$ 在边长 $2\pi$ 的周期盒上满足无外力、黏度为 $1$ 的不可压缩 NS。采用展开 $\mathbf v(\mathbf y,s)=\sum_{\mathbf m}\widehat{\mathbf v}_{\mathbf m}(s)e^{i\mathbf m\cdot\mathbf y}$，并在下文以欧氏范数取傅里叶系数的模。初值具有六个非零系数，波数长度均为 $\sqrt3$，每个系数的模为 $\sqrt2 R/4$。零模为零。初值在任意两个坐标同时平移 $\pi$ 时不变，光滑演化保持该对称性，因此可出现的波数三个分量同奇偶，最小非零波数长度为 $\sqrt3$。
