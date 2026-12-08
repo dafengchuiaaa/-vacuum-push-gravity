@@ -372,7 +372,7 @@ $$
 
 因此在该外流模型下，$0<n_G\le\tfrac12$ 时，已得的平方下降界足以使做功屏障发散。若 $n_G=\tfrac12$ 且取 $K_G\propto h^2$ 的边界情形，发散是对数型。对于更大的 $n_G$，需要按上式核对实际外流速率。有限单位质量做功的过程在满足这些条件的薄层中达不到零厚度。
 
-这个结果是条件性的。需要从三维场方程验证薄层两端的向外通量、侧边通量及源能量与 $K_G$ 的对应关系，同时核对 $K_G\to0$ 附近弱场反推的适用范围。现行候选读出采用 $\gamma_g(a)=\gamma_{g,0}K(a)$，其薄层做功需用该关系和相应源密度重新计算。球形压缩界、球形薄壁解和上述外流极限均有各自的假设；三维任意初值的全局光滑性仍待证明。
+这个结果是条件性的。需要从三维场方程验证薄层两端的向外通量、侧边通量及源能量与 $K_G$ 的对应关系，同时核对 $K_G\to0$ 附近弱场反推的适用范围。现行候选读出采用 $\gamma_g(a)=\gamma_{g,0}K(a)$，其薄层做功需用该关系和相应源密度重新计算。球形压缩界、球形薄壁解和上述外流极限均有各自的假设。三维 NS 的公开爆破构造见第十三节。
 
 ## 十三、薄层判据核对与原题的拉伸估计
 
@@ -412,7 +412,7 @@ $$
 
 第七节的周期算例还给出了压强作用方向的直接检验。沿 $x=y=z$ 的单位对角线法向，写 $q=kx=ky=kz$，则法向速度梯度为 $Ak(\cos q-\sin q)$，绝对压强的法向二阶导数为 $2\rho A^2k^2\sin(2q)$。在 $q=\pi/3$ 与 $q=2\pi/3$ 处，速度梯度均为负，压强的二阶导数却分别为正和负。压强对相邻点的加速度差因而分别加强和抵抗夹逼。第七节的高波数结果也允许光滑初值触及候选空腔阈值。该阈值是单相模型的适用条件。
 
-### 三维周期 NS 原题的未决估计
+### 公开爆破构造与本节估计
 
 官方存在性问题的周期版本取无外力、恒定正黏度，未知量为速度和压强。动能账有黏性耗散项，方程未追踪温度、热流或相变。光速也是独立的物理限制。若能从原方程证明全场速度在任意有限时间区间内有统一上界，则可用已有的速度正则性判据。第十二节的端点限制 $v<c$ 没有给出全场上界。[Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) · [Prodi–Serrin 正则性判据](https://ems.press/content/serial-article-files/43640?nt=1#page=1)
 
@@ -423,4 +423,11 @@ Y(T)\le\frac{Y_0}{\sqrt{1-T/T_*}},\qquad
 \int_0^T B^4\,dt\le\frac{\nu^3}{8C}\ln\frac{1}{1-T/T_*}.
 $$
 
-$T_*$ 是这次上界的有效时间界。当前要解释的是：在能量有限且黏度恒正的原方程里，涡量拉伸是否还能集中得足够强，以致光滑解在有限时间内无法延续。沿现有推导，需要从原方程控制 $\int_0^T B^4\,dt$，或直接给涡量拉伸项一个足以维持有限时间涡量界的估计。
+$T_*$ 是本节上界的有效时间界。对第五节的具体初值，速度形如 $\mathbf u=(U(y,t),0,w(x,y,t))$，原方程给出 $U_t=\nu U_{yy}$、$w_t+U w_x=\nu(w_{xx}+w_{yy})$，压力可以取空间常数。最大值原理给出 $\|\mathbf u(t)\|_\infty\le\sqrt5 A$。所以这组无外力初值的涡量即使起初增长，仍可全局光滑演化。
+
+截至 2026 年 12 月 8 日，原题已有两条公开爆破路线：
+
+- 2026 年 9 月 8 日，OpenAI 发布三维不可压缩 NS 的有外力爆破论文和 Lean 形式化，报告符合 Clay 的 C、D 两项。构造从静止出发，外力光滑，动能始终有界。Zhen Lei 和 Xiao Ren 随后发布了有外力结果的自包含简化证明。[OpenAI 公告](https://openai.com/index/navier-stokes-solution/) · [Lei 与 Ren 预印本](https://arxiv.org/abs/2611.41379)
+- 2026 年 11 月 20 日，Levent Alpöge（Anthropic）和 Tristan Buckmaster（纽约大学）发布无外力爆破预印本和 Lean 代码，报告全空间与周期情形的构造。作者的公开仓库说明，区间算术证书及检验证书的计算尚未随仓库发布，打补丁后的 Lean 包在发布时也未重新构建。[作者发布仓库](https://github.com/tristanbuckmaster/navier-stokes) · [Terence Tao 的说明](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/)
+
+Clay 在 12 月 4 日更新中重申正在关注对 NS 声明的分析和检验，NS 题页仍标为 Active。本节的薄层估计和第五节初值的全局光滑性分别适用于各自条件。[Clay 12 月 4 日更新](https://www.claymath.org/news/millennium-prize-problems-update/) · [Clay NS 题页](https://www.claymath.org/millennium/navier-stokes-equation/)
