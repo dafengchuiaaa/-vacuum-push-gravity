@@ -600,3 +600,83 @@ Z=e^{2ikx}+e^{2iky}+e^{2ikz}.
 $$
 
 在 $\mathbf x=(0,\pi/(4k),\pi/(2k))$，原旋向的压力功率密度为 $-\mathbf u_0\cdot\nabla p_0=-3\rho U^3k/(4\sqrt 2)$，反向初值给出相反的值。由连续性，该点附近足够小的球也具有相反的净压力功。由此可见，要从原方程证明逐轮能量下界，还需控制速度方向与压强梯度的相关性。
+
+## 十七、三轴权重、穿面运动与时间配比
+
+### 三轴权重与初始分隔面
+
+在第十四节的几何构造中，写方向权重 $\mathbf K_{\rm dir}=(K_x,K_y,K_z)$，令 $\mathbf g=C\nabla F\times\mathbf K_{\rm dir}$。三轴等权恢复原构造。这里的方向权重用于几何配比。
+
+沿某个涡心 $\mathbf x_{\boldsymbol\sigma}$ 出发的单位方向 $\mathbf n$，设 $r$ 为离涡心的距离、$\sigma=\sigma_x\sigma_y\sigma_z$、$\mathbf n^{[3]}=(n_x^3,n_y^3,n_z^3)$。由 $F(\mathbf x_{\boldsymbol\sigma}+\boldsymbol\xi)=\sigma\prod_i\cos(k\xi_i)$ 展开，在方向权重光滑时有
+
+$$
+-\mathbf n\cdot\mathbf g(\mathbf x_{\boldsymbol\sigma}+r\mathbf n)
+=\frac{C\sigma k^4r^3}{3}\,
+\mathbf n\cdot\bigl(\mathbf n^{[3]}\times\mathbf K_{\rm dir}(\mathbf x_{\boldsymbol\sigma})\bigr)
++O(r^4).
+$$
+
+法向分量从三阶出现。对任意位置的 $\mathbf K_{\rm dir}$，$\mathbf g\cdot\nabla F=0$，因此改配比仍只在 $F$ 的等值面内改变场线方向。
+
+将等权构造用作无外力周期 NS 的初始速度 $\mathbf u_0=U\nabla_{(kx,ky,kz)}F\times(1,1,1)$，则初始闭合面可在演化中出现穿面速度。以 $x=0$ 为例，面上 $u_{0,x}=0$，故初始法向对流项和黏性项均为零。由第十六节的压强闭式，
+
+$$
+\left.\partial_tu_x\right|_{t=0,\,x=0}
+=-\left.\frac{\partial_xp_0}{\rho}\right|_{x=0}
+=\frac{U^2k}{4}\bigl[\sin(2ky)+\sin(2kz)\bigr].
+$$
+
+这一项沿同一面有正有负。固定分隔面的初始闭合属于几何场，随后的局部动能输运由 NS 演化决定。
+
+### 几何时钟、速度时钟与逐轮间距
+
+记 $M(t)=\|\mathbf u(t)\|_\infty$，几何尺度为涡核半径 $r(t)$。按 $ds_{\rm 几何}=\nu\,dt/r(t)^2$ 与 $ds_{\rm 速度}=M(t)^2\,dt/\nu$ 分别计时。第十五节的速度读出在 $v_*=c$ 时给出
+
+$$
+\frac{ds_{\rm 速度}}{ds_{\rm 几何}}
+=\left(\frac{rc}{\nu}\right)^2
+\left(\frac{K_{\max}}{1-K_{\max}}\right)^{2/n_K},
+\qquad K_{\max}(t)=\sup_{\mathbf x} K_v(\mathbf x,t).
+$$
+
+若每轮半径乘 $\lambda$、实际用时乘 $\theta$、$1-K_{\max}$ 乘 $q$，其中 $0<\lambda,\theta,q<1$，且每轮内各量与其端点量级一致，则两种内部用时分别按 $\theta/\lambda^2$ 和 $\theta/q^{2/n_K}$ 的比例变化。条件 $q^{2/n_K}\le\theta<\lambda^2$ 使外部时间和几何时钟的总用时有限，速度时钟的总用时无穷。速度时钟若有限，对 $Y=\|\nabla\mathbf u\|_2^2=\|\boldsymbol\omega\|_2^2$，由原动量方程与 $-\Delta\mathbf u$ 取内积可得
+
+$$
+Y'(t)\le \frac{M(t)^2}{\nu}Y(t),
+\qquad
+Y(t)\le Y(t_0)\exp\!\bigl[s_{\rm 速度}(t)-s_{\rm 速度}(t_0)\bigr].
+$$
+
+周期 NS 的 $H^1$ 继续判据于是排除该时刻的爆破。各轮比例可以变化。实际应用时，
+
+$$
+q_j=\frac{1+(M(t_j)/c)^{n_K}}{1+(M(t_{j+1})/c)^{n_K}},
+\qquad
+1-K_{\max}(t_N)=\bigl[1-K_{\max}(t_0)\bigr]\prod_{j=0}^{N-1}q_j.
+$$
+
+只要 $t_N$ 收敛于有限时间且这串乘积趋零，速度峰便会失去有限上界。个别 $q_j>1$ 并不排除后续增长。
+
+### 原方程实际时间中的速度峰起步
+
+对本节的等权初值，$M(0)=\sqrt{2}U$。峰值出现在一个正弦因子为零、另外两个的绝对值均为一的位置。在这些点 $\nabla p_0=0$，且 $\Delta\mathbf u_0=-3k^2\mathbf u_0$，故 $M'(0^+)=-3\nu k^2M(0)$。
+
+记 $Q=|\mathbf u|^2/2$。在代表点 $(0,\pi/(2k),\pi/(2k))$，原方程的傅里叶展开给出
+
+$$
+D_{\mathbf x}^2Q_0=U^2 k^2
+\begin{pmatrix}-2&1&1\\1&-2&0\\1&0&-2\end{pmatrix},
+\quad
+\nabla_{\mathbf x}Q_t(0)=U^3 k^2(0,-1/2,1/2),\quad
+Q_{tt}(0)=36\nu^2 k^4 U^2-U^4 k^2.
+$$
+
+沿移动峰值 $X(t)$ 使用 $\nabla Q(X(t),t)=0$，得到
+$\frac{d^2}{dt^2}Q(X(t),t)=Q_{tt}-(\nabla Q_t)^{\mathsf T}(D^2Q)^{-1}\nabla Q_t$。对初始最大点计算该修正项，得到同一短时展开：
+
+$$
+\ln\frac{M(t)}{M(0)}
+=-3\nu k^2t-\frac{3}{16}(Ukt)^2+O(t^3).
+$$
+
+因此最初一段 $M$ 下降、$1-K_{\max}$ 上升。原方程能否在后续反复推高速度峰，并使 $q_j$ 的乘积在有限实际时间内趋零，仍需证明。
