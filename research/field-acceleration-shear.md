@@ -2,31 +2,26 @@
 
 从整体能量的方向合成计算场强抵消份额，在相邻流层线性交换动量的假设下，得到不可压缩流体的黏性项。本文给出能量通量与涡量拉伸检验、真空薄壁的张力和演化、壁与液体的守恒接口，以及由能量流出控制零厚度极限的充分条件。
 
-## 一、场密度与场强系数
+## 一、场负载、场顺应率与通用场强
 
-$K$ 是无量纲场密度，$a$ 是无量纲场强系数。两处的场强系数差 $\Delta a=a_2-a_1$ 表现为黏性。$a$ 的取值由 $K$ 的允许范围及其换算关系决定。
-
-按[有界 K 原式](../README.md#有界-k-公式)，
+沿用主仓库的现行定义。$a$ 是无量纲场负载，$K(a)$ 是无量纲场顺应率，$\gamma_g(a)$ 是有量纲通用场强，满足 $G(a)=c^2\gamma_g(a)$。在 $a>0$、$a_K>0$、$n_K>0$ 的支上，
 
 $$
-\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},
-\qquad
-\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K}.
+\int_{1/2}^{K}\frac{du}{u(1-u)}=\ln\frac{K}{1-K},\qquad
+\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K},\qquad
+K(a)=\frac{1}{1+(a/a_K)^{n_K}},\qquad
+\frac{dK}{d\ln a}=-n_KK(1-K).
 $$
 
-其中 $a_K$ 为 $K=1/2$ 时的系数，$n_K$ 为无量纲指数。对 $0<K<1$、$a_K>0$、$n_K>0$ 的正分支，
+$a_K$ 是 $K=1/2$ 的特征负载。$a\to0^+$ 时 $K\to1$，$a\to+\infty$ 时 $K\to0$。正负载可以大于 $1$。该式也可反解为 $a=a_K[(1-K)/K]^{1/n_K}$。
 
-$$
-a=a_K\left(\frac{1-K}{K}\right)^{1/n_K},
-\qquad
-\frac{da}{a}=-\frac{dK}{n_KK(1-K)}.
-$$
+主仓库的局域候选读出采用 $g=\lVert\mathbf g\rVert$、$a=g/g_{\rm ref}$ 和 $\gamma_g(a)=\gamma_{g,0}K(a)$。$g_{\rm ref}>0$ 是参考加速度，$\gamma_{g,0}$ 是低负载极限场强。若正驱动与 $a/K(a)$ 成正比，对数响应系数为 $\mathcal S(a)=[1+n_K(1-K(a))]^{-1}$。这套局域关系需要物理定标。[现行符号与定标](model-symbols.md#场强与相对强度的换算)
 
-在该分支上，$K\to1^-$ 时 $a\to0^+$，$K\to0^+$ 时 $a\to+\infty$。
+采用 $c=\hbar=1$ 时，$a$、$K$、$\mathcal S$ 无量纲，$g$ 与 $g_{\rm ref}$ 的量纲为 $\mathrm{GeV}$，$\gamma_g$ 与 $G$ 的量纲为 $\mathrm{GeV}^{-2}$。流层整体能量 $U_i$ 的量纲为 $\mathrm{GeV}$，整体能量密度的量纲为 $\mathrm{GeV}^4$，运动黏度 $\nu$ 的量纲为 $\mathrm{GeV}^{-1}$。第二节中的黏度由抵消份额 $\chi$ 和交换尺度给出。[自然单位总表](unified-field-natural-units.md#四gev-量纲表)
 
 ## 二、由两层整体能量计算黏度
 
-取两个到测点等距、推力方向相反的流层。两层整体能量 $U_1,U_2$ 采用同一个能量零点；沿用弱场原式时，先扣除各自区域的共同参考背景。取 $U_1\ge U_2\ge0$、$U_1>0$，把第一层作为未抵消的参考。两层方向能量的合成量沿第一层的方向，大小为 $\Delta U=U_1-U_2$。在同一参考场强、距离与弱场耦合下，将合成响应换算为有效系数 $a_{\rm 合}$。设总能量 $U_{\rm 总}=U_1+U_2$、相对能量差 $d=\Delta U/U_{\rm 总}$，则
+取两个到测点等距、推力方向相反的流层。两层整体能量 $U_1,U_2$ 采用同一个能量零点；沿用弱场原式时，先扣除各自区域的共同参考背景。取 $U_1\ge U_2\ge0$、$U_1>0$，把第一层作为未抵消的参考。两层方向能量的合成量沿第一层的方向，大小为 $\Delta U=U_1-U_2$。在同一参考场强、距离与弱场耦合下，按同一参考加速度将合成响应换算为有效负载 $a_{\rm 合}$。设总能量 $U_{\rm 总}=U_1+U_2$、相对能量差 $d=\Delta U/U_{\rm 总}$，则
 
 $$
 r_a\equiv\frac{a_{\rm 合}}{a_1}=\frac{U_1-U_2}{U_1}=\frac{2d}{1+d},
@@ -34,9 +29,9 @@ r_a\equiv\frac{a_{\rm 合}}{a_1}=\frac{U_1-U_2}{U_1}=\frac{2d}{1+d},
 \chi\equiv1-r_a=\frac{U_2}{U_1}=\frac{1-d}{1+d}.
 $$
 
-若交换两层编号，统一取 $d=|U_1-U_2|/(U_1+U_2)$，以能量较大的一层为参考。若两层到测点的距离不同，在点源近似下，合成步骤使用沿方向投影的 $U_i/r_i^2$；以下能量比公式取等距条件。[弱场及能动张量公式](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ee0f871/research/unified-field-natural-units.md)
+若交换两层编号，统一取 $d=|U_1-U_2|/(U_1+U_2)$，以能量较大的一层为参考。若两层到测点的距离不同，在点源近似下，合成步骤使用沿方向投影的 $U_i/r_i^2$；以下能量比公式取等距和共同弱场耦合条件。若比较时两态分别采用 $\gamma_g(a)=\gamma_{g,0}K(a)$，需按主仓库的能量输入响应式重新取比。[弱场及能动张量公式](unified-field-natural-units.md) · [两态力律取比](model-symbols.md#从能量输入预测力的变化)
 
-将两个有效系数代入同一条有界 $K$ 曲线，得到
+将两个有效负载代入同一条有界顺应率曲线，得到
 
 $$
 K_{\rm 合}=\left[1+\frac{1-K_1}{K_1}r_a^{\,n_K}\right]^{-1},\qquad
@@ -52,7 +47,7 @@ $$
 \qquad 0\le\nu\le\nu_{\max}\equiv\frac{\ell^2}{\tau}.
 $$
 
-自然单位下 $[\ell]=[\tau]=\mathrm{GeV}^{-1}$，故 $[\nu]=\mathrm{GeV}^{-1}$。$K$ 或能量差决定区间中的位置，$\ell^2/\tau$ 需要指定交换尺度或独立定标。
+自然单位下 $[\ell]=[\tau]=\mathrm{GeV}^{-1}$，故 $[\nu]=\mathrm{GeV}^{-1}$。在这里，负载差通过抵消份额 $\chi=(a_1-a_{\rm 合})/a_1$ 进入黏度。$\chi$ 可由能量比或上述顺应率换算。$\ell^2/\tau$ 需要指定交换尺度或独立定标。
 
 ## 三、三维动量方程和动能账
 
@@ -175,17 +170,17 @@ $$
 
 这给出孤立两层的精确交换解。三维流动中，各界面共享流层的整体能量，须把各界面通量求和后再更新 $K$。
 
-对第三节的逐分量扩散方程，记 $\mathcal S=\int\boldsymbol\omega\cdot S\boldsymbol\omega\,dV$，其中 $S=(\nabla\mathbf u+\nabla\mathbf u^\mathsf T)/2$ 是形变率张量。令 $\nu_j$ 为方向 $j$ 上的界面交换系数，则周期边界下有
+对第三节的逐分量扩散方程，记 $\mathcal T_\omega=\int\boldsymbol\omega\cdot S\boldsymbol\omega\,dV$，其中 $S=(\nabla\mathbf u+\nabla\mathbf u^\mathsf T)/2$ 是形变率张量。令 $\nu_j$ 为方向 $j$ 上的界面交换系数，则周期边界下有
 
 $$
-\frac12Y'=\mathcal S-\int\sum_j\nu_j W_j\,dV,\qquad
+\frac12Y'=\mathcal T_\omega-\int\sum_j\nu_j W_j\,dV,\qquad
 W_j=\partial_j\mathbf u\cdot\partial_j(-\nabla^2\mathbf u),\qquad
 \nu_j=\nu_{\max}\frac{1-d_j}{1+d_j}.
 $$
 
 平均黏度相同的两种分布也可给出不同的涡量演化。以第五节初值、$k_0=1$ 为例，取各向同性的 $\nu_\pm(y)=\bar\nu\pm\epsilon\cos y$，两者均在允许区间内。符号积分给出 $\tfrac12Y'_\pm(0)=2\pi^3A^2(A-12\bar\nu\mp3\epsilon)$。在 $A=12\bar\nu$ 时，黏度的空间分布就可以改变初始增长的符号。
 
-周期不可压缩条件还给出 $\mathcal S=-4\int\lambda_1\lambda_2\lambda_3\,dV$，其中 $\lambda_1\ge\lambda_2\ge\lambda_3$ 是 $S$ 的三个特征值。净拉伸的正贡献来自 $\lambda_2>0$ 的区域。令 $B=\|\max(\lambda_2,0)\|_2$、$\nu_0>0$ 为各方向黏度的共同下界，$G_\nu=\max_j\|\nabla\nu_j\|_\infty$。用 $\mathcal S\le C B Y^{1/4}Z^{3/4}$ 和逐分量扩散的积分估计，有
+周期不可压缩条件还给出 $\mathcal T_\omega=-4\int\lambda_1\lambda_2\lambda_3\,dV$，其中 $\lambda_1\ge\lambda_2\ge\lambda_3$ 是 $S$ 的三个特征值。净拉伸的正贡献来自 $\lambda_2>0$ 的区域。令 $B=\|\max(\lambda_2,0)\|_2$、$\nu_0>0$ 为各方向黏度的共同下界，$G_\nu=\max_j\|\nabla\nu_j\|_\infty$。用 $\mathcal T_\omega\le C B Y^{1/4}Z^{3/4}$ 和逐分量扩散的积分估计，有
 
 $$
 \frac12Y'+\frac{\nu_0}{2}Z
@@ -265,14 +260,14 @@ $p_\infty$ 为远处液压。起初静止、且 $p_{\rm 泡}>p_\infty$ 时，临
 
 ## 九、真空端、标量场与表层张力
 
-在局部正则实标量模型中，先把其他场固定，取曲率系数 $F(\phi)=M_*^2-\xi_\phi\phi^2>0$、$\xi_\phi>0$。在近似均匀的弱场背景上，非相对论探针感受到张量引力及稳定标量交换。后者给出非负修正，并在 $F_\phi=0$ 时消失。故 $G_{\rm loc}\ge1/(8\pi M_*^2)$，在 $\phi=0$ 达到下限。采用固定参考归一化 $G_{\rm loc}=aG_{\rm ref}$ 和有界 $K$ 原式，有
+在局部正则实标量模型中，先把其他场固定，取曲率系数 $F(\phi)=M_*^2-\xi_\phi\phi^2>0$、$\xi_\phi>0$。在近似均匀的弱场背景上，非相对论探针感受到张量引力及稳定标量交换。后者给出非负修正，并在 $F_\phi=0$ 时消失。故 $G_{\rm loc}\ge1/(8\pi M_*^2)$，在 $\phi=0$ 达到下限。本节沿用旧的引力强度线性归一化 $a_G=G_{\rm loc}/G_{\rm ref}$，用 $K_G=[1+(a_G/a_{G,K})^{n_G}]^{-1}$ 表示该定标下的有界曲线。$a_{G,K}$、$n_G$ 是该曲线的参数。代入得到
 
 $$
-a_{\min}=\frac1{8\pi M_*^2G_{\rm ref}},\qquad
-K_{\max}=\frac1{1+(a_{\min}/a_K)^{n_K}}.
+a_{G,\min}=\frac1{8\pi M_*^2G_{\rm ref}},\qquad
+K_{G,\max}=\frac1{1+(a_{G,\min}/a_{G,K})^{n_G}}.
 $$
 
-在标量交换可忽略的定标尺度上，局域匹配给出 $\phi^2(K)=(M_*^2/\xi_\phi)[1-a_{\min}/a(K)]$。这是一条局域弱场匹配。它把场强下端 $a_{\min}$ 对应到 $K_{\max}$；后文研究的密度下端 $K=0$ 是有界式的另一端。
+在标量交换可忽略的定标尺度上，局域匹配给出 $\phi^2(K_G)=(M_*^2/\xi_\phi)[1-a_{G,\min}/a_G(K_G)]$。这是一条局域弱场匹配。它把旧定标中的引力强度下界对应到 $K_{G,\max}$。在同一弱场条件下，若改用第一节的候选读出 $G(a)=c^2\gamma_{g,0}K(a)$，取 $c=\hbar=1$，同一个引力强度下界会换算成 $K(a)\ge [8\pi M_*^2\gamma_{g,0}]^{-1}$。此换算要求两处的局域引力强度已经匹配。
 
 泡内取真空 $\phi=0$，液体侧标量值为 $\phi_\ell>0$。若 $V(0)$ 已包含泡内真空能密度，泡内压力为 $p_{\rm vac}=-V(0)$。在局域平直、静态平界面的标量近似下，取 $n$ 为沿法向的坐标。正则实标量的应力为
 
@@ -287,7 +282,7 @@ $$
 $$
 \boxed{\sigma_s=\frac{\phi_\ell^2}{6L_s}
 =\frac{M_*^2}{6\xi_\phi L_s}
-\left[1-\frac{a_{\min}}{a(K_\ell)}\right]} .
+\left[1-\frac{a_{G,\min}}{a_G(K_{G,\ell})}\right]} .
 $$
 
 第二个等号采用上述局域匹配。张力的数值还需要界面厚度或势的尺度。相共存势用于计算薄壁张力；若膨胀由两相真空能差驱动，以下将该张力作为薄壁近似的输入。
@@ -329,15 +324,15 @@ $$
 
 记面积 $A_{\rm 壁}=4\pi R^2$。壁能变化率为 $A_{\rm 壁}(p_{\rm vac}-q_\ell)\dot R$，液体收到的功率为 $A_{\rm 壁}q_\ell\dot R$，真空能变化率为 $-A_{\rm 壁}p_{\rm vac}\dot R$。三项之和为零。液体收到的界面功计入其整体能量，随体相通量更新 $K$ 和黏度。
 
-## 十一、压缩比例、保体积薄层与零密度边界
+## 十一、压缩比例与保体积薄层
 
-先取球对称同比压缩，初始半径 $R_0$、均匀初始超额能量密度 $\varepsilon_0$、初始向内速度 $H_0 R_0$。若壳内能量守恒，且其真空反推加速度至少为 $\gamma_{\min}\Delta E/R^2$，其中 $\Delta E=4\pi\varepsilon_0R_0^3/3$，则单位惯性质量的做功满足
+先取球对称同比压缩，初始半径 $R_0$、均匀初始超额能量密度 $\varepsilon_0$、初始向内速度 $H_{{\rm 压},0} R_0$，其中 $H_{{\rm 压},0}$ 为初始同比压缩率。若壳内能量守恒，且其真空反推加速度至少为 $\gamma_{\min}\Delta E/R^2$，其中 $\Delta E=4\pi\varepsilon_0R_0^3/3$，则单位惯性质量的做功满足
 
 $$
-\tfrac12 H_0^2R_0^2
+\tfrac12 H_{{\rm 压},0}^2R_0^2
 \ge \gamma_{\min}\Delta E\left(\frac1R-\frac1{R_0}\right),\qquad
 \boxed{\frac{R}{R_0}\ge
-\left(1+\frac{3H_0^2}{8\pi\gamma_{\min}\varepsilon_0}\right)^{-1}} .
+\left(1+\frac{3H_{{\rm 压},0}^2}{8\pi\gamma_{\min}\varepsilon_0}\right)^{-1}} .
 $$
 
 上式给出与初始尺寸无关的最小压缩比例。在同比径向流中，法向速度梯度 $|v|/R$ 因此有上界。保体积变形还允许一个方向变薄、其他方向变长，需要分别计算法向能量运输。
@@ -352,29 +347,29 @@ g_\perp=
 \ \sim\ 4\pi\gamma_g\varepsilon h .
 $$
 
-这里取反推朝外，积分给出反平方核的幅值。保体积变形若维持各层整体能量及参考值，第二节的能量比可以保持不变，故 $K(h)$ 无须随几何变薄而下降。沿有界式正分支，$K\to0^+$ 时 $a\sim a_KK^{-1/n_K}$。若源能量密度保持有限正值且 $\gamma_g$ 采用固定参考线性定标，$K(h)\sim h^p$ 给出的法向做功在 $p\ge2n_K$ 时发散。
+这里取反推朝外，积分给出反平方核的幅值。保体积变形若维持各层整体能量及参考值，第二节的能量比可以保持不变，故 $K(h)$ 无须随几何变薄而下降。沿第九节的旧线性定标，$K_G\to0^+$ 时 $a_G\sim a_{G,K}K_G^{-1/n_G}$。若源能量密度保持有限正值且 $\gamma_g\propto a_G$，$K_G(h)\sim h^p$ 给出的法向做功在 $p\ge2n_G$ 时发散。这个判据使用旧线性定标。
 
 ## 十二、能量外流给出的短层做功判据
 
-现在让参与反推的能量也随流层变薄而流出。设 $\mathcal E$ 为所跟踪的能量密度，总能量守恒，$\mathbf J$ 为相对流体的能量通量。不可压缩条件给出 $D_t\mathcal E=-\nabla\cdot\mathbf J$。若 $K$ 是 $\mathcal E$ 按固定能标的归一化，压薄速率 $s=-D_t\ln h>0$，则下降速率与流出的关系为
+以下沿用第九节的旧线性定标，考虑参与反推的能量随流层变薄而流出。设 $\mathcal E$ 为所跟踪的能量密度，总能量守恒，$\mathbf J$ 为相对流体的能量通量。不可压缩条件给出 $D_t\mathcal E=-\nabla\cdot\mathbf J$。若另假设 $K_G$ 与 $\mathcal E$ 按固定能量密度定标成正比，压薄速率 $s_h=-D_t\ln h>0$，则下降速率与流出的关系为
 
 $$
-\frac{D_t\ln K}{D_t\ln h}=\frac{\nabla\cdot\mathbf J}{\mathcal E\,s}.
+\frac{D_t\ln K_G}{D_t\ln h}=\frac{\nabla\cdot\mathbf J}{\mathcal E\,s_h}.
 $$
 
 取保体积对称薄层，两面各以速度 $v<c$ 向内收缩。假定侧边净相对通量为零、两端能量密度等于层内平均值，并且参与反推的能量在两端以速度 $c$ 单向流出。每一端相对移动边界的流出通量为 $(c+v)\mathcal E$。由于 $D_t h=-2v$，在这个外流极限内有
 
 $$
-\frac{d\ln K}{d\ln h}=1+\frac{c}{v}\ge2,\qquad
-K(h)\le K(h_0)\left(\frac{h}{h_0}\right)^2 .
+\frac{d\ln K_G}{d\ln h}=1+\frac{c}{v}\ge2,\qquad
+K_G(h)\le K_G(h_0)\left(\frac{h}{h_0}\right)^2 .
 $$
 
-这时第十一节法向反推里的源密度也要随 $K$ 一起更新。若 $\varepsilon\propto K$ 且 $\gamma_g\propto a(K)$，薄层极限给出 $g_\perp\sim hK^{1-1/n_K}$。对于 $K\sim h^p$，在 $0<n_K<1$ 下，压到 $h=0$ 的单位质量做功发散的条件为
+这时第十一节法向反推里的源密度也要随 $K_G$ 一起更新。若 $\varepsilon\propto K_G$ 且 $\gamma_g\propto a_G(K_G)$，薄层极限给出 $g_\perp\sim hK_G^{1-1/n_G}$。对于 $K_G\sim h^p$，在 $0<n_G<1$ 下，压到 $h=0$ 的单位质量做功发散的条件为
 
 $$
-\boxed{p\left(\frac1{n_K}-1\right)\ge2.}
+\boxed{p\left(\frac1{n_G}-1\right)\ge2.}
 $$
 
-因此在该外流模型下，$0<n_K\le\tfrac12$ 时，已得的平方下降界足以使做功屏障发散。若 $n_K=\tfrac12$ 且取 $K\propto h^2$ 的边界情形，发散是对数型。对于更大的 $n_K$，需要按上式核对实际外流速率。有限单位质量做功的过程在满足这些条件的薄层中达不到零厚度。
+因此在该外流模型下，$0<n_G\le\tfrac12$ 时，已得的平方下降界足以使做功屏障发散。若 $n_G=\tfrac12$ 且取 $K_G\propto h^2$ 的边界情形，发散是对数型。对于更大的 $n_G$，需要按上式核对实际外流速率。有限单位质量做功的过程在满足这些条件的薄层中达不到零厚度。
 
-这个结果是条件性的。需要从三维场方程验证薄层两端的向外通量、侧边通量及源能量与 $K$ 的对应关系，同时核对 $K\to0$ 附近弱场反推的适用范围。球形压缩界、球形薄壁解和上述外流极限均有各自的假设；三维任意初值的全局光滑性仍待证明。
+这个结果是条件性的。需要从三维场方程验证薄层两端的向外通量、侧边通量及源能量与 $K_G$ 的对应关系，同时核对 $K_G\to0$ 附近弱场反推的适用范围。现行候选读出采用 $\gamma_g(a)=\gamma_{g,0}K(a)$，其薄层做功需用该关系和相应源密度重新计算。球形压缩界、球形薄壁解和上述外流极限均有各自的假设；三维任意初值的全局光滑性仍待证明。
