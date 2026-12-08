@@ -319,6 +319,47 @@ $$
 
 第五节的符号积分给出 $\langle\mathcal T_{\rm 密度}(\mathbf V)\rangle>0$，故充分大的 $L$ 使 $\mathcal T(\mathbf V_L)>0$。再取初速 $U\mathbf V_L$，整体拉伸按 $U^3$ 增长，而耗散按 $U^2$ 增长。只要 $U\mathcal T(\mathbf V_L)>\nu Z(\mathbf V_L)$，便有 $E''(0)<0$。这个全空间算例说明，A 项需要控制负曲率的累计量；不能由整体压力功为零推出总动能曲线始终凸。
 
+### 两条全场等式允许的收缩与原动量方程的约束
+
+取上一小节构造的一个固定紧支撑速度形状 $\mathbf V_L$，选 $L$ 充分大，使 $\mathcal T_*=\mathcal T(\mathbf V_L)>0$。记
+$H_*=\|\mathbf V_L\|_2^2$、$Y_*=\|\nabla\times\mathbf V_L\|_2^2$ 和
+$Z_*=\|\nabla(\nabla\times\mathbf V_L)\|_2^2$。
+定义一条只用来检验全场等式的收缩速度场
+
+$$
+\mathbf u(\mathbf x,t)=\frac{a}{r(t)}\,\mathbf V_L\!\left(\frac{\mathbf x}{r(t)}\right),
+\qquad
+a=\nu\,\frac{Z_*+Y_*^2/H_*}{\mathcal T_*},
+\qquad
+r(t)^2=\frac{4\nu Y_*}{H_*}(T-t).
+$$
+
+由空间缩放直接得到
+
+$$
+E=\frac{\rho a^2H_*}{2}r,\qquad
+Y=\frac{a^2Y_*}{r},\qquad
+Z=\frac{a^2Z_*}{r^3},\qquad
+\mathcal T=\frac{a^3\mathcal T_*}{r^3}.
+$$
+
+代入 $\dot r=-2\nu Y_*/(H_*r)$，可同时核对
+$E'=-\rho\nu Y$ 和 $Y'=2(\mathcal T-\nu Z)$。
+这条无散速度场在每个 $t<T$ 都光滑，也同时满足两条整体等式，但 $Y$ 在 $T$ 前无界。因此只从这两条整体等式继续消元，不能排除有限时间集中。
+
+原动量方程给出了该收缩不具备的约束。以
+$M_{ij}(t)=\int u_i u_j\,d^3x$ 记二次速度张量，压力满足
+$-\Delta p=\rho\,\partial_i\partial_j(u_i u_j)$。
+对三维压强核在速度支撑之外展开，令 $\mathbf n=\mathbf x/|\mathbf x|$，则
+
+$$
+p(\mathbf x,t)=\frac{\rho}{4\pi|\mathbf x|^3}
+\bigl(3\,\mathbf n^{\mathsf T}M(t)\mathbf n-\operatorname{tr}M(t)\bigr)
++O(|\mathbf x|^{-4}).
+$$
+
+对这里的 $\mathbf V_L$，第一速度分量的平方积分为 $L^3$ 阶，而第二分量只来自截断函数的导数、平方积分为 $O(L)$，所以 $M$ 不是单位矩阵的倍数。压强在支撑外出现非零的方向项。若上面的速度场真沿紧支撑形状连续收缩，则在支撑外的时空邻域里 $\mathbf u$ 和它的导数全为零，原动量方程却要求 $\nabla p=0$。这个矛盾排除了该场作为 NS 解。虽然压力在全局能量账里相消，它在空间中的传动约束仍然有效。这个计算排除了这里的紧支撑收缩形状，尚未控制一般解中的非紧支撑集中。
+
 <details>
 <summary>局部能量矩和连续传动的补充推导</summary>
 
