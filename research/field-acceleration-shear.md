@@ -530,3 +530,73 @@ $$
 $$
 
 则原速度场在 $T$ 附近失去有限的统一上界，无法在周期域上光滑延续过 $T$。这给出无外力情形接到 D 项的判据。C 项对应全空间的题设。上面的换算与峰值判据已经推出，有限时间达到该极限仍需独立证明。尤其需要控制逐尺度的实际压力做功、黏性耗散和各轮用时。
+
+## 十六、移动涡核的局部能量与逐尺度爆破判据
+
+设 $\rho>0$、$\nu>0$ 为常数，$\mathbf u$ 在周期域上满足无外力不可压缩 NS。记 $e=\rho|\mathbf u|^2/2$，$S=(\nabla\mathbf u+\nabla\mathbf u^{\mathsf T})/2$。原动量方程与 $\rho\mathbf u$ 取内积，使用 $\nabla\cdot\mathbf u=0$，得到
+
+$$
+\partial_t e+\nabla\cdot[(e+p)\mathbf u-2\rho\nu S\mathbf u]
+=-2\rho\nu\,S:S.
+$$
+
+取移动球 $B(t)=B_{r(t)}(X(t))$，记球面外法向为 $\mathbf n$、球面速度为 $\mathbf v_{\partial B}=\dot X+\dot r\,\mathbf n$。对球内动能 $E_B=\int_B e\,dx$ 应用输运定理，得到
+
+$$
+\begin{aligned}
+\frac{dE_B}{dt}&=\Phi_B-\mathcal D_B,\\
+\Phi_B&=\int_{\partial B}
+[e(\mathbf v_{\partial B}-\mathbf u)-p\mathbf u+2\rho\nu S\mathbf u]\cdot\mathbf n\,dA,\\
+\mathcal D_B&=2\rho\nu\int_B S:S\,dx.
+\end{aligned}
+$$
+
+$\Phi_B$ 是经球面净输入的动能功率，依次计入相对球面的动能输运、压力功和黏性应力功。$\mathcal D_B$ 为球内黏性耗散。在 $E_B>0$、$r>0$ 时，由 $|B|\propto r^3$ 得
+
+$$
+\frac{d}{dt}\ln\frac{E_B}{|B|}
+=\frac{\Phi_B-\mathcal D_B}{E_B}-3\frac{\dot r}{r}.
+$$
+
+### 逐尺度条件与有限时间发散
+
+设 $t_j$ 是依次通过各尺度的时刻，$r_j=r(t_j)$、$E_j=E_B(t_j)$，且 $E_0>0$。若能对同一光滑演化给出固定常数 $0<\lambda,\theta<1$、$\lambda^3<\eta\le1$、$\tau>0$，使每一轮都满足
+
+$$
+r_{j+1}\le\lambda r_j,\qquad
+\int_{t_j}^{t_{j+1}}\bigl(\Phi_B-\mathcal D_B\bigr)\,dt
+\ge(\eta-1)E_j,\qquad
+0<t_{j+1}-t_j\le\tau\theta^j,
+$$
+
+则由动能账得到 $E_{j+1}\ge\eta E_j$，进而
+
+$$
+\frac{E_j}{|B(t_j)|}
+\ge
+\frac{E_0}{|B(t_0)|}\left(\frac{\eta}{\lambda^3}\right)^j
+\longrightarrow+\infty,\qquad
+T=\lim_j t_j\le t_0+\frac{\tau}{1-\theta}<\infty.
+$$
+
+因 $\sup_{B(t_j)}|\mathbf u|^2\ge 2E_j/(\rho |B(t_j)|)$，速度在 $T$ 前失去有限上界。按第十五节的速度读出，这等价于沿该时间序列 $\sup_{\mathbf x}K_v(\mathbf x,t_j)\to1$。上述条件一旦从符合题设的无外力周期演化推出，就足以证明 D 项的有限时间爆破。逐轮能量下界与时间上界仍需从原方程建立。[Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf#page=2)
+
+### 标量动能和 $K_v$ 无法单独确定压力送能方向
+
+取第十四节同一初始几何的两种旋向 $\mathbf u_0$ 和 $-\mathbf u_0$。两者在每一点的 $e$ 与 $K_v$ 相同。周期压强取零空间平均，由
+
+$$
+-\Delta p=\rho\sum_{i,j}\partial_i u_j\,\partial_j u_i
+$$
+
+可知两者的初始压强相同。对同一个固定球，压力输入 $-\int_{\partial B}p\,\mathbf u\cdot\mathbf n\,dA$ 在反转后变号，局部耗散 $\mathcal D_B$ 保持相同。
+
+这个变号在第十四节的具体初值中确实给出不同的压力功。写 $\mathbf u_0=U\nabla_{(kx,ky,kz)}F\times\mathbf b$，其中 $\mathbf b=(1,1,1)$ 是第十四节的方向向量。代入压强方程可得
+
+$$
+\frac{p_0}{\rho}
+=\frac{U^2}{16}\left(7-\left|Z-2\right|^2\right),\qquad
+Z=e^{2ikx}+e^{2iky}+e^{2ikz}.
+$$
+
+在 $\mathbf x=(0,\pi/(4k),\pi/(2k))$，原旋向的压力功率密度为 $-\mathbf u_0\cdot\nabla p_0=-3\rho U^3k/(4\sqrt 2)$，反向初值给出相反的值。由连续性，该点附近足够小的球也具有相反的净压力功。由此可见，要从原方程证明逐轮能量下界，还需控制速度方向与压强梯度的相关性。
