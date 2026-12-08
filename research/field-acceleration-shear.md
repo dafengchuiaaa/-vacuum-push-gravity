@@ -1153,14 +1153,7 @@ $$
 =\tfrac14\delta^2+O(\delta^3).
 $$
 
-因此首段加速的速度峰对数增益与涡心横向对数收缩之比为 $3/4+O(\delta)$，并且
-
-$$
-\boxed{\ln\frac{M(\tau_*)r_\perp(\tau_*)}{M(0)r_\perp(0)}
-=-\tfrac1{16}\delta^2+O(\delta^3).}
-$$
-
-这段加速真实存在，然而若用这个涡心横向随流尺度作标准 NS 缩放，它的速度增益低于保持 $Mr_\perp$ 不变所需的增益。这里的 $r_\perp$ 是涡心的无穷小横向随流尺度，全场速度峰可位于涡心之外。该计算约束这组修正初值的首段加速，后续演化仍需独立分析。
+这里分别记录全场速度峰的起步增长和涡心处的无穷小随流形变。两个量可能取自不同位置，不能用它们的乘积判定同一个聚焦核心的接力。
 
 ### 用已验证的传递项同时推动峰值和横向收缩
 
@@ -1205,16 +1198,46 @@ $$
 =\tfrac12\delta-\tau+O((\delta+\tau)^2).
 $$
 
-涡心第一段横向收缩到 $\tau_{\rm c}=\delta/2+O(\delta^2)$ 结束。速度峰在这一整段内上升，并且
+涡心第一段横向收缩到 $\tau_{\rm c}=\delta/2+O(\delta^2)$ 结束。速度峰在这一整段内上升。前向波数传递、全场峰值增长和涡心收缩在时间上并存。要检验这些变化是否组成同一个空间接力，应用第十六节的移动球能量账，直接追踪同一个区域的净做功和单位体积动能。
+
+### 剪切扰动的局部正功核验
+
+用户提供的 Gemini 构造取
+$\mathbf u_0=U[\mathbf V+\epsilon(\cos y_2+\cos y_3,0,0)]$，
+其中 $-1/\sqrt2<\epsilon<0$。该场无散。取 $\mathbf y_0=(0,\pi/2,\pi/2)$，则速度为 $U(0,-1,1)$，且 $\nabla_{\mathbf y}(|\mathbf u_0|^2/2)=0$。对 $|\mathbf u_0|^2/(2U^2)$ 求 Hessian，得
 
 $$
-\boxed{
-\ln\frac{M(\tau_{\rm c})r_\perp(\tau_{\rm c})}{M(0)r_\perp(0)}
-=\tfrac{89}{704}\delta^2+O(\delta^3)>0
-}
+\begin{pmatrix}
+-2&1&1\\
+1&\epsilon^2-2&\epsilon^2\\
+1&\epsilon^2&\epsilon^2-2
+\end{pmatrix}.
 $$
 
-对充分小的正 $\delta$ 成立。这给出了一个首段同时发生前向波数传递、峰值增长和横向收缩，并且峰值增益超过同段横向收缩的初值。$r_\perp$ 仍是涡心的无穷小随流尺度，$M$ 仍是全场峰值。接力还需证明同一个聚焦区域在收缩后保持这种传递关系，才能在各尺度上统一重复。
+其特征值为 $-2$ 及 $\epsilon^2-2\pm\sqrt{\epsilon^4+2}$，故 $\mathbf y_0$ 是严格局部速度峰。若直接使用 $|\mathbf u_0|^2/U^2$，特征值均乘 $2$。
+
+压强泊松方程中，剪切扰动的自作用为零。写 $p_0/(\rho U^2)=P_0+\epsilon P_1$，其中 $P_0$ 是等权初值的无量纲压强，则取
+
+$$
+P_1=
+\frac{\cos(y_1-y_2)-\cos(y_1-y_3)}2
++
+\frac{\cos(2y_2)\cos(y_1-y_3)-\cos(2y_3)\cos(y_1-y_2)}6.
+$$
+
+逐项取拉普拉斯可复得压强泊松方程的交叉源。于是
+$\nabla_{\mathbf x}p_0(\mathbf y_0/k)=\rho U^2 k(0,-2\epsilon/3,2\epsilon/3)$，
+$\Delta_{\mathbf x}\mathbf u_0(\mathbf y_0/k)=Uk^2(0,3,-3)$。
+由于峰点的动能梯度为零，
+
+$$
+\left.\partial_t\frac{|\mathbf u|^2}{2}\right|_{\mathbf y_0/k,\,0}
+=\frac43|\epsilon|U^3k-6\nu k^2U^2>0
+\quad\Longleftrightarrow\quad
+\frac{U}{\nu k}>\frac{9}{2|\epsilon|}.
+$$
+
+因此 $D_tK_v>0$ 在该峰点成立，而且足够小的球在初始球面速度为零时满足 $\Phi_B(0)-\mathcal D_B(0)>0$。这组初值的 $\mathbf y_0$ 是局部峰。比如在 $(-\pi/2,0,\pi/2)$，速度平方为 $U^2[(1-\epsilon)^2+1]>2U^2$。附加剪切也破坏了 $R(x,y,z)=(-y,-x,-z)$ 的协变性，所以这项局部构造不能沿用等权八格的全等结论。
 
 ### 变黏度界面交换的失黏检验
 
