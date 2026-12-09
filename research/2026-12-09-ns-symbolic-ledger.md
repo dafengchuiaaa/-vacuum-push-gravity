@@ -139,3 +139,28 @@ $$
 
 其中 $Y_{B_R}=\int_{B_R}|\omega|^2$，$Z_{B_R}=\int_{B_R}|\nabla\omega|^2$，$N_{B_R}=\int_{B_R}(\omega^{\mathsf T}S\omega-\nu|\nabla\omega|^2)$。故在满足该尺度不等式的光滑时刻，球内拉伸可被耗散压住；如果把它用作该球的局域拟能演化，还必须记球面通量。未得到贯穿候选终点的一致尺度，也不把旧周期支的具体旋转群强加给原非周期构造。
 
+### 八区归一：把邻区作用折回同一代表区
+
+这里的旋转是**同一个空间场的区域对应**，不是令材料点的涡量随时间相对应变旋转。设原八个区域确由 $Q_i\in SO(3)$ 从代表区 $D$ 生成（以共同旋转中心为坐标原点），除边界外互不重叠且覆盖全空间，原速度与涡量按 $Q_i$ 等变。在 $x,y\in D$ 中令 $r_i=x-Q_i y$，$\pi=p/\rho$，则原全空间核可直接折回：
+
+$$
+u(x)=\frac1{4\pi}\sum_i\int_D\frac{Q_i\omega(y)\times r_i}{|r_i|^3}\,dy,\qquad
+\pi(x)=\frac1{4\pi}\sum_i\int_D\frac{\operatorname{tr}(A(y)^2)}{|r_i|}\,dy .
+$$
+
+$\pi$ 采用全空间衰减解口径，$-\Delta\pi=\operatorname{tr}(A^2)$。全场 $Y,Z,\mathcal T$ 各等于代表区相应积分的八倍。不过代表区的 $S$ 与压强已含全部邻区作用；不能换成孤立单区的场。[原双点拉伸核](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/848b631844ad8205df35086017850e0c094ace8b/research/field-acceleration-shear.md#L296-L308)给出
+
+$$
+\frac{N}{8}=\frac3{4\pi}\operatorname{PV}\sum_i\iint_{D\times D}
+\frac{(\omega(x)\cdot r_i)[(Q_i\omega(y)\times\omega(x))\cdot r_i]}{|r_i|^5}\,dx\,dy
+-\nu\int_D|\nabla\omega|^2\,dx .
+$$
+
+若以逆元成对的有限群求和，可以将 $Q$ 的项和 $Q^{-1}$ 的项在交换积分变量后平均（若区域有稳定子，则用整个群求和并除以重复重数）。记 $a=\omega(x),\ b=Q\omega(y),\ r=x-Qy$，原核在这个有向配对下精确等价于
+
+$$
+\frac{[(a-b)\cdot r][(b\times a)\cdot r]}{2|r|^5}.
+$$
+
+对于同一个光滑等变场，接近共享面时 $b=\omega(Qy)$，故 $a-b=O(|r|)$，且 $b\times a=b\times(a-b)$。因此配对核在趋近 $x=Qy$ 时是 $O(|r|^{-1})$，在三维局部可积。这是一份代表区里保留邻区贴面作用后的消项，不把邻区作用设成零，也不把区域旋转强加给任意初值。候选终点前的全时统一累计估计仍需从原解取得。
+
