@@ -87,33 +87,6 @@ $$
 
 前一段形变所形成的涡量方向和幅值进入下一段，黏性扩散按同一流映射传递。上式沿同一条流体轨迹成立，可以用来计算沿途的拉伸继承。
 
-### 十四、三轴叠加的八涡旋闭合几何
-
-取波数 $k>0$、幅度系数 $C>0$，在边长 $2\pi/k$ 的周期盒中定义
-$$
-F(x,y,z)=\sin(kx)\sin(ky)\sin(kz),\qquad
-\mathbf g_i=C\,\nabla F\times\mathbf e_i\quad(i=x,y,z),\qquad
-\mathbf g=\sum_i\mathbf g_i=C\,\nabla F\times\mathbf b,\quad
-\mathbf b=\mathbf e_x+\mathbf e_y+\mathbf e_z.
-$$
-三个分量沿三条穿过原点的坐标轴规定旋转方向。$F$ 无量纲，若 $\mathbf g$ 取加速度单位，则 $C$ 的量纲为加速度乘长度。合场可写成 $\mathbf g=C\nabla\times(F\mathbf b)$，所以 $\nabla\cdot\mathbf g=0$。例如，$g_x=C(\partial_yF-\partial_zF)$ 含因子 $\sin(kx)$，在 $x=0,\pm\pi/k$ 上法向分量为零。其余两个方向同理，三个坐标面将周期盒分成八个互不穿越的区域。
-
-场线满足 $\mathbf g\cdot\nabla F=0$ 和 $\mathbf g\cdot\mathbf b=0$。因此它们沿 $F$ 的等值面与垂直于 $\mathbf b$ 的平面的交线运动。八格中心为
-$$
-\mathbf x_{\boldsymbol\sigma}
-=\frac{\pi}{2k}(\sigma_x,\sigma_y,\sigma_z),\qquad
-\sigma_x,\sigma_y,\sigma_z\in\{-1,1\}.
-$$
-在这些点，$F(\mathbf x_{\boldsymbol\sigma})=\sigma_x\sigma_y\sigma_z$，$\nabla F=0$，且 Hessian 为 $D^2 F=-k^2F\,I$。限制到通过该点且垂直于 $\mathbf b$ 的平面上，$F$ 有非退化极值，靠近该点的正则等值线是闭合回路。合场在格中心附近满足
-$$
-\mathbf g(\mathbf x_{\boldsymbol\sigma}+\boldsymbol\xi)
-=Ck^2\sigma_x\sigma_y\sigma_z\,\mathbf b\times\boldsymbol\xi
-+O(|\boldsymbol\xi|^2).
-$$
-以同一个 $\mathbf b$ 为旋向基准，$\sigma_x\sigma_y\sigma_z=+1$ 和 $-1$ 各有四格，所以得到四个正转、四个反转的局部闭合涡旋。坐标原点是八格的交界，$\mathbf g(0)=0$，它与八个格中心的位置不同。
-
-这是周期三维向量场的闭合与旋向结论。合场在格中心有非零旋度，若将它解释为场力，需要从仓库的三维方向响应及实际源分布推出该结构，并验证它在后续演化中如何变化。无外力 NS 的有限时间爆破还需要证明，从符合题设的初始速度出发，解在某个有限时间内无法继续保持光滑。[三维方向响应](unified-field-natural-units.md#7三维矢量场与各向异性响应) · [Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
-
 ### 十五、速度的有界表示、光速刻度与爆破判据
 
 记 $v=|\mathbf u|$，取参考速度 $v_*>0$。将所设的「表层速度趋零、中心速度趋于无穷」写成速度读出 $K_v$。取与第一节相同的指数记号 $n_K>0$，定义
@@ -411,6 +384,33 @@ $$
 ## B 周期全局光滑
 
 在 $\mathbb T^3$ 上，B 项同样取无外力。以下结果给出具体初值族、短时上界和全局光滑的充分条件，任意周期初值的一般结论仍待证明。
+
+### 十四、三轴叠加的八涡旋闭合几何
+
+取波数 $k>0$、幅度系数 $C>0$，在边长 $2\pi/k$ 的周期盒中定义
+$$
+F(x,y,z)=\sin(kx)\sin(ky)\sin(kz),\qquad
+\mathbf g_i=C\,\nabla F\times\mathbf e_i\quad(i=x,y,z),\qquad
+\mathbf g=\sum_i\mathbf g_i=C\,\nabla F\times\mathbf b,\quad
+\mathbf b=\mathbf e_x+\mathbf e_y+\mathbf e_z.
+$$
+三个分量沿三条穿过原点的坐标轴规定旋转方向。$F$ 无量纲，若 $\mathbf g$ 取加速度单位，则 $C$ 的量纲为加速度乘长度。合场可写成 $\mathbf g=C\nabla\times(F\mathbf b)$，所以 $\nabla\cdot\mathbf g=0$。例如，$g_x=C(\partial_yF-\partial_zF)$ 含因子 $\sin(kx)$，在 $x=0,\pm\pi/k$ 上法向分量为零。其余两个方向同理，三个坐标面将周期盒分成八个互不穿越的区域。
+
+场线满足 $\mathbf g\cdot\nabla F=0$ 和 $\mathbf g\cdot\mathbf b=0$。因此它们沿 $F$ 的等值面与垂直于 $\mathbf b$ 的平面的交线运动。八格中心为
+$$
+\mathbf x_{\boldsymbol\sigma}
+=\frac{\pi}{2k}(\sigma_x,\sigma_y,\sigma_z),\qquad
+\sigma_x,\sigma_y,\sigma_z\in\{-1,1\}.
+$$
+在这些点，$F(\mathbf x_{\boldsymbol\sigma})=\sigma_x\sigma_y\sigma_z$，$\nabla F=0$，且 Hessian 为 $D^2 F=-k^2F\,I$。限制到通过该点且垂直于 $\mathbf b$ 的平面上，$F$ 有非退化极值，靠近该点的正则等值线是闭合回路。合场在格中心附近满足
+$$
+\mathbf g(\mathbf x_{\boldsymbol\sigma}+\boldsymbol\xi)
+=Ck^2\sigma_x\sigma_y\sigma_z\,\mathbf b\times\boldsymbol\xi
++O(|\boldsymbol\xi|^2).
+$$
+以同一个 $\mathbf b$ 为旋向基准，$\sigma_x\sigma_y\sigma_z=+1$ 和 $-1$ 各有四格，所以得到四个正转、四个反转的局部闭合涡旋。坐标原点是八格的交界，$\mathbf g(0)=0$，它与八个格中心的位置不同。
+
+这是周期三维向量场的闭合与旋向结论。合场在格中心有非零旋度，若将它解释为场力，需要从仓库的三维方向响应及实际源分布推出该结构，并验证它在后续演化中如何变化。无外力 NS 的有限时间爆破还需要证明，从符合题设的初始速度出发，解在某个有限时间内无法继续保持光滑。[三维方向响应](unified-field-natural-units.md#7三维矢量场与各向异性响应) · [Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
 
 ### 五、对涡量拉伸的检验
 
