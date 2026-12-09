@@ -2,7 +2,69 @@
 
 本文按 [Clay 官方题面](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) 的 A、B、C、D 四项整理常黏度研究。先给共用方程，再按全空间或周期域、全局光滑或有限时间爆破解读结果。变黏度场模型与空腔另列。原小节编号继续用于引用。
 
-[共用方程](#共用方程与符号) · [A 全空间光滑](#a-全空间全局光滑) · [B 周期光滑](#b-周期全局光滑) · [C 全空间爆破](#c-全空间爆破) · [D 周期爆破](#d-周期爆破) · [变黏度与空腔](#变黏度场模型与空腔)
+[方程总表](#速度场强黏度与能量方程总表) · [共用方程](#共用方程与符号) · [A 全空间光滑](#a-全空间全局光滑) · [B 周期光滑](#b-周期全局光滑) · [C 全空间爆破](#c-全空间爆破) · [D 周期爆破](#d-周期爆破) · [变黏度与空腔](#变黏度场模型与空腔)
+
+## 速度、场强、黏度与能量：方程总表
+
+### 1. 速度与压力（A、B 原方程）
+
+恒密度、恒定运动黏度 $\nu>0$、无外力：
+$$
+D_t\mathbf u=-\frac{\nabla p}{\rho}+\nu\Delta\mathbf u,\qquad
+D_t=\partial_t+\mathbf u\cdot\nabla,\qquad
+\nabla\cdot\mathbf u=0,\qquad \mathbf u(\cdot,0)=\mathbf u_0,
+\qquad -\Delta p=\rho\sum_{i,j}\partial_i u_j\,\partial_j u_i.
+$$
+全空间取衰减压力，周期域取零均值压力。[共用方程](#共用方程与符号) · [A 项](#a-全空间全局光滑) · [B 项](#b-周期全局光滑)
+
+### 2. 速率、场负载与三维场强
+
+$$
+v=|\mathbf u|,\qquad
+K_v=\frac{(v/v_*)^{n_K}}{1+(v/v_*)^{n_K}},\qquad
+v=v_*\left(\frac{K_v}{1-K_v}\right)^{1/n_K},
+\qquad D_tK_v=n_KK_v(1-K_v)D_t\ln v\quad(v>0).
+$$
+$$
+a=\frac{\lVert\mathbf g\rVert}{g_{\rm ref}},\qquad
+\ln\frac{1-K}{K}=n_K\ln\frac a{a_K},\qquad
+K(a)=\frac{1}{1+(a/a_K)^{n_K}},\qquad
+\gamma_g(a)=\gamma_{g,0}K(a).
+$$
+$K_v$ 是速率读出，$K(a)$ 是场负载的顺应率，不直接等同。静态线性弱场的三维源积分为
+$$
+\mathbf g_{\rm lin}(\mathbf x)=\gamma_g\int
+\delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y.
+$$
+[速度原式（十五）](#十五速度的有界表示光速刻度与爆破判据) · [场负载（一）](#一场负载场顺应率与通用场强) · [三维源积分](model-symbols.md) · [周期八涡旋几何（十四）](#十四三轴叠加的八涡旋闭合几何)
+
+### 3. 传递黏性与速度峰
+
+等距、共同弱场耦合的两层，设 $U_{\rm 总}=U_i+U_j$、$\Delta U=U_i-U_j$，交换间距 $\ell$，交换时间 $\tau$：
+$$
+\chi_{ij}=\frac{U_{\rm 总}-|\Delta U|}{U_{\rm 总}+|\Delta U|},\qquad
+\nu_{ij}=\frac{\ell^2}{\tau}\chi_{ij},\qquad
+\mathbf g_{i\gets j}=\frac{\chi_{ij}}{\tau}(\mathbf u_j-\mathbf u_i).
+$$
+对等质量流层，记 $T_i=m|\mathbf u_i|^2/2$。第 $j$ 层的交换力对第 $i$ 层的功率为
+$$
+m\mathbf u_i\cdot\mathbf g_{i\gets j}
+=\frac{\chi_{ij}}{\tau}(T_j-T_i)
+-\frac{m\chi_{ij}}{2\tau}|\mathbf u_j-\mathbf u_i|^2 .
+$$
+**速度最大的层，来自每个邻层的交换功率都不为正。** 这个结论与八格界面净功相消分开记。三维邻层交换的连续近似为 $\sum_{j=1}^3\partial_j(\nu\,\partial_j\mathbf u)$；恒 $\nu$ 时为 $\nu\Delta\mathbf u$。[两层黏度（二）](#二由两层整体能量计算黏度) · [三维交换（三）](#三三维动量方程和动能账) · [八格界面净功原记录](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/0cca2abff48b17c508bce3609d36fd23c9807933/research/field-acceleration-shear.md#L1070-L1084)
+
+### 4. 局部做功与总动能
+
+以下为 A 项在光滑存在区间内的原方程恒等式：
+$$
+q=\frac{|\mathbf u|^2}{2},\qquad
+D_tq=-\frac{\mathbf u\cdot\nabla p}{\rho}+\nu\Delta q-\nu|\nabla\mathbf u|^2,
+\qquad
+E=\rho\int q\,d^3x,\qquad E'=-\rho\nu\|\nabla\mathbf u\|_2^2.
+$$
+走速度路线时，从这条局部动能账接原构造。传递黏性和八格界面净功的上述结果可直接引用；完整方程的局部做功仍应按其原式核对。[全空间局部动能](#局部动能与连续形变)
+
 
 ## 共用方程与符号
 
