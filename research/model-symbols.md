@@ -14,6 +14,8 @@
 
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
+[热力与力场的符号和量纲](#热力与力场的符号和量纲)
+
 > [!IMPORTANT]
 > **能量吸引，空间排斥。** 空间斥力场（能量场）是同一个场。$a$ 是无量纲场负载，$K(a)$ 是无量纲场顺应率，$\gamma_g(a)$ 是有量纲的通用场强。$G(a)=c^2\gamma_g(a)$。对数响应系数 $\mathcal S(a)$ 定义见[现行局域读出](#场强与相对强度的换算)。
 >
@@ -52,6 +54,28 @@
 - **共形因子与加速度分开。** 无下标的 $\mathcal A(\chi)$ 是 DEF 共形因子，$\mathcal A_{\rm J}=F_{\rm J}^{-1/2}$ 是 Jordan 共形因子；$\mathcal A_{\rm bg}$、$\mathcal A_{\rm loc}$、$\mathcal A_\Lambda$、$\mathcal A_{\rm push}$ 均为相对加速度或加速度贡献。
 - **量纲核查结果：** 弱场、有界 $K$、GR 背景、距离、增长、球壳与双盘公式的量纲彼此一致；已补全符号表和逐公式字符注释。
 - **DEF 归一化已核对：** 当前作用量把 $\chi$ 定义为无量纲标量场，因此 $\beta_s$ 也是无量纲耦合，$\beta_s=-5$ 的写法与作用量一致。若改取 canonical 标量场，则须同时重写动能项和耦合归一化；本次不改变原物理定义。
+
+## 热力与力场的符号和量纲
+
+已有物理量优先沿用学界常用记号。同一公式里遇到重名时，用下标说明物理含义。模型新增的量在首次出现时列出定义、量纲、适用条件和定标方法。量纲一致只说明式子可比较，物理关系仍由推导或独立数据检验。
+
+| 符号 | 含义与用法 | SI 单位 |
+|---|---|---|
+| $T(\mathbf x,t)$、$\nabla T$ | 温度场、温度梯度。能量单位中的温度为 $k_BT_{\rm SI}$ | $\mathrm{K}$、$\mathrm{K/m}$ |
+| $\mathbf q_{\rm th}$、$\kappa_{\rm th}$ | 热流密度、热导率。各向同性傅里叶定律为 $\mathbf q_{\rm th}=-\kappa_{\rm th}\nabla T$。下标 ${\rm th}$ 指传导热流 | $\mathrm{W/m^2}$、$\mathrm{W/(m\,K)}$ |
+| $k_B$、$\beta$ | 玻尔兹曼常数、统计力学中的逆能量温度 $\beta=1/(k_BT_{\rm SI})$ | $\mathrm{J/K}$、$\mathrm{J^{-1}}$ |
+| $U$、$H$、$G_{\rm Gibbs}$ | 内能、焓、吉布斯自由能。固定压强时 $\Delta U=\Delta H-p\Delta V$。下标 ${\rm Gibbs}$ 用来与引力强度 $G(a)$ 区分 | $\mathrm{J}$ |
+| $\mathbf F$、$\mathbf E$、$\mathbf g$ | 机械力、电场强度、引力加速度。电力为 $q\mathbf E$，引力为 $m\mathbf g$；此处标量 $q$ 是试探电荷 | $\mathrm{N}$、$\mathrm{N/C}$、$\mathrm{m/s^2}$ |
+| $\phi$ | 静电势，$\mathbf E=-\nabla\phi$。对静电力，试探电荷的势能为 $q\phi$ | $\mathrm V$ |
+| $\nabla(1/T)$、$A$ | 非平衡热力学的传热驱动力，以及玻璃结构变量 $\xi$ 的热力学亲和力 $A=-(\partial G_{\rm Gibbs}/\partial\xi)_{T,p}$ | $\mathrm{K^{-1}m^{-1}}$；$\xi$ 无量纲时 $A$ 以 $\mathrm J$ 计 |
+| $\mathbf F_T$、$S_T$ | 热泳有效力、索雷特系数。在所引胶体实验的模型下，$z$ 分量为 $F_{T,z}=-k_BT_{\rm SI}S_T\,\partial_z T_{\rm SI}$ | $\mathrm N$、$\mathrm{K^{-1}}$ |
+| $\tau_\alpha$、$\Delta G^\ddagger$ | 玻璃的结构松弛时间、重排的有效活化自由能。$\Delta G^\ddagger/(k_BT_{\rm SI})$ 是无量纲能垒 | $\mathrm s$、$\mathrm J$（每次重排） |
+
+以上记号见[传热学](https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=64)、[电场定义](https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field)、[传热驱动力](https://doi.org/10.1007/s11669-024-01139-2)、[热泳实验式（10）、（13）](https://arxiv.org/abs/1412.6339)、[玻璃结构变量与亲和力](https://doi.org/10.1016/j.jnoncrysol.2007.07.042)及[玻璃松弛的有效活化自由能](https://pmc.ncbi.nlm.nih.gov/articles/PMC5848698/)。
+
+用能量比表示无量纲驱动有现成例子。等离子体的 $\Gamma=E_{\rm C}/(k_BT_{\rm SI})$ 比较库仑能和热能。磁流体的朗之万参数 $\xi=\mu_0mH/(k_BT_{\rm SI})$ 比较磁能和热能，其中 $m$ 是粒子磁矩，$H$ 是磁场强度。磁矩相同且相互作用可忽略时，归一化磁化强度为 $M/M_s=\coth\xi-1/\xi$，可用实测磁化曲线检验。$K(a)$ 的数学形式与归一化的 Hill 抑制曲线相同，具体应用中的驱动量、响应量和参数各自由该系统确定。[等离子体耦合参数](https://doi.org/10.1063/5.0204226) · [磁流体磁化实验](https://doi.org/10.1021/acsomega.0c00964) · [Hill 抑制曲线](https://www.graphpad.com/guides/prism/latest/curve-fitting/reg_dr_inhibit_variable.htm)
+
+在本模型中，$a$、$a_K$、$n_K$ 和 $K(a)$ 均无量纲。玻璃化试算用 $[U-U(0)]/(Nk_BT_{\rm SI})$ 作为热场负载的候选读出，$U(0)$ 是同一材料的共同 $0\,\mathrm K$ 内能基准，$N$ 是所选结构单元数。分子和分母均为焦耳。这个比值与有量纲的候选热力响应系数 $\gamma_{\rm th}$ 分开书写。后者在 $g_{\rm th}=\gamma_{\rm th}\Delta E/r^2$ 中的单位为 $\mathrm{m/kg}$，自然单位下为 $\mathrm{GeV^{-2}}$。验证玻璃化中的 $K(a)$ 还需独立确定如何从可测响应约束 $K$。[热力学与热场研究](thermal-research.md#二热场与热力加速度) · [有界曲线与局域定标](#场强与相对强度的换算)
 
 ## 弱场引力定标
 
