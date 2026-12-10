@@ -385,3 +385,46 @@ $$
 $$
 
 其中 $\delta\mathcal G_{\hat\mu\hat\nu}$ 表示相对于背景的爱因斯坦张量扰动。计算整个装置的引力响应还需加入板和支架的能量与应力。板间能量密度随 $d^{-4}$ 变化，积分得到的单位面积能量随 $d^{-3}$ 变化。[完整卡西米尔装置的引力计算](https://doi.org/10.1103/PhysRevD.76.025004)
+
+## 十一、弱场输运与静态极限
+
+### 沿射线传播
+
+源项沿用静态能量账，$\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm vac}$。在局域弱场中，假设源造成的推力减弱以速率 $v$ 沿直线传播。$\hat{\mathbf n}$ 沿传播方向，$\ell$ 为从测点回溯的路径长度。取远端无入射扰动的边界条件，推迟的能量柱密度为
+
+$$
+\Sigma_E(t,\mathbf x,\hat{\mathbf n})
+=\int_0^\infty
+\delta\varepsilon(t-\ell/v,\mathbf x-\ell\hat{\mathbf n})\,d\ell .
+\tag{11.1}
+$$
+
+沿传播方向求导时，积分中的输运算符等于 $-\partial_\ell$。远端边界项为零，测点端留下源项，得到
+
+$$
+\frac{1}{v}\frac{\partial\Sigma_E}{\partial t}
++\hat{\mathbf n}\cdot\nabla\Sigma_E=\delta\varepsilon .
+\tag{11.2}
+$$
+
+输运项和源项的 SI 单位都是 $\mathrm{J/m^3}$。传播方向的推力减小，因此净加速度由柱密度的一阶角矩取负得到
+
+$$
+\mathbf g(t,\mathbf x)=-\gamma_g(a)
+\int_{4\pi}\hat{\mathbf n}\,\Sigma_E(t,\mathbf x,\hat{\mathbf n})\,d\Omega .
+\tag{11.3}
+$$
+
+### 静态平方反比
+
+静态时，式（11.1）不再依赖推迟时间。以 $\mathbf y=\mathbf x-\ell\hat{\mathbf n}$ 换元，体积微元为 $d^3y=\ell^2\,d\ell\,d\Omega$，式（11.3）回到仓库的静态弱场积分。对于超额总能量为 $\Delta E$ 的点源，距离 $r$ 处的加速度朝向源心，其大小为
+
+$$
+g(r)=\frac{\gamma_g(a)\Delta E}{r^2}
+=\frac{G(a)\Delta E}{c^2r^2}.
+\tag{11.4}
+$$
+
+平方反比适用于在同一背景读出 $\gamma_g(a)$ 的局域线性弱场。各背景的 $G(a)=c^2\gamma_g(a)$ 保留其演化。若局域负载随位置显著改变场强，需要同时计入 $\gamma_g(a)$ 的空间变化。
+
+有限速率下的直线传播是候选动力学假设。$v$ 尚未确定，是否等于光速 $c$ 仍待推导。扰动的能量、动量和独立传播模式也需要动力学确定。[弱场输运符号与量纲](model-symbols.md#弱场输运符号)

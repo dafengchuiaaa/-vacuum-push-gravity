@@ -58,7 +58,7 @@
 $$
 \begin{aligned}
 \delta\varepsilon(\mathbf y)&=\varepsilon_{\rm tot}(\mathbf y)-\varepsilon_{\rm vac},\\
-\Sigma_E(\mathbf x,\hat{\mathbf n})&=\int_0^\infty \delta\varepsilon(\mathbf x+s\hat{\mathbf n})\,ds,\qquad
+\Sigma_E(\mathbf x,\hat{\mathbf n})&=\int_0^\infty \delta\varepsilon(\mathbf x-\ell\hat{\mathbf n})\,d\ell,\qquad
 \Delta E=\int_{\rm source}\delta\varepsilon\,d^3y,\\
 \mathbf g_{\rm lin}(\mathbf x)&=\gamma_g\int\delta\varepsilon(\mathbf y)
 \frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y\\
@@ -72,7 +72,7 @@ $$
 | 字符 | 含义 | 量纲或单位 |
 |---|---|---|
 | $\mathbf x,\mathbf y$ | 探测器位置、源积分点位置 | GeV⁻¹ |
-| $\hat{\mathbf n},s$ | 从探测器指向源的单位方向、沿射线的距离 | 无量纲、GeV⁻¹ |
+| $\hat{\mathbf n},\ell$ | 沿传播方向的单位向量、从测点沿射线向上游回溯的距离 | 无量纲、GeV⁻¹ |
 | $\varepsilon_{\rm tot},\varepsilon_{\rm vac},\delta\varepsilon$ | 总能量密度、均匀背景密度、源超额能量密度 | GeV⁴ |
 | $\Sigma_E$ | 沿射线的能量柱密度 | GeV³ |
 | $\Delta E$ | 源区超额总能量 | GeV |
@@ -91,6 +91,23 @@ $$
 其中 $r$ 为源心到探测器的距离（GeV⁻¹），$M$ 为普通砝码质量（GeV），$\Delta E\simeq Mc^2$ 为超额能量（GeV）；$|\mathbf g|$ 为加速度幅值（GeV）。由 $|\mathbf g|=\gamma_g(a)\Delta E/r^2$ 可得 $\gamma_g(a)=|\mathbf g|r^2/\Delta E$，单位为 GeV⁻²；$G(a)=\gamma_g(a)c^2$ 在自然单位下与 $\gamma_g(a)$ 同单位、同数值。
 
 $G=c^2\gamma_g$ 适用于同一环境。扭秤定标其所处环境的场强，今日背景场强另行定标。
+
+### 弱场输运符号
+
+弱场输运沿用静态定标中的 $\delta\varepsilon$、$\Sigma_E$、$\gamma_g(a)$ 和 $G(a)=c^2\gamma_g(a)$。方向向量 $\hat{\mathbf n}$ 沿传播方向，因此上游源位置为 $\mathbf x-\ell\hat{\mathbf n}$。历史档案中的射线方向按各节定义读取。路径长度用 $\ell$，宇宙尺度因子用 $s$。[输运方向约定](https://web.stanford.edu/group/ctr/ResBriefs03/ripoll.pdf#page=3)
+
+| 符号 | 含义 | SI 单位 |
+|---|---|---|
+| $t,\mathbf x$ | 测点时刻与位置 | s、m |
+| $\hat{\mathbf n},d\Omega$ | 传播方向的单位向量、立体角微元 | 1、sr |
+| $\ell,r$ | 沿射线回溯的距离、源心到测点的距离 | m |
+| $v,c$ | 扰动传播速率、真空光速 | m/s |
+| $\delta\varepsilon,\Sigma_E$ | 超额能量密度、沿射线的超额能量柱密度 | J/m³、J/m² |
+| $\Delta E$ | 源区超额总能量 | J |
+| $\mathbf g,g$ | 引力加速度向量及其大小 | m/s² |
+| $\gamma_g(a),G(a)$ | 斥力场强、引力强度 | m/kg、m³/(kg·s²) |
+
+输运式两侧均为 $\mathrm{J/m^3}$。在局域线性弱场中，候选式静态极限给出 $g=\gamma_g(a)\Delta E/r^2$。传播速率 $v$ 尚未确定，其与 $c$ 的关系有待动力学给出。[弱场输运式与静态检验](quantum-research.md#十一弱场输运与静态极限)
 
 ## 场强与相对强度的换算
 
