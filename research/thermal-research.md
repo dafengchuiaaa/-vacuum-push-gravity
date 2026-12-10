@@ -1,6 +1,6 @@
 # 热力学与热场研究
 
-本文以能量表达温度，汇总热力学基准公式、热场加速度候选式和热噪声实验数据。空间斥力场（能量场）的符号沿用[物理公式总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/model-symbols.md)，量子能量式见[量子研究分支](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md)。
+本文以能量表达温度，汇总热力学基准公式、热场加速度候选式和热噪声实验数据。空间斥力场（能量场）的符号沿用[统一符号与量纲](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/f8d436139dfdf778e4ac80fc0823861d93f8139f/research/model-symbols.md#热力与力场的符号和量纲)，量子能量式见[量子研究分支](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md)。
 
 ## 一、单位制与基础算式
 
