@@ -64,6 +64,7 @@
 | $T(\mathbf x,t)$、$\nabla T$ | 温度场、温度梯度。能量单位中的温度为 $k_BT_{\rm SI}$ | $\mathrm{K}$、$\mathrm{K/m}$ |
 | $\mathbf q_{\rm th}$、$\kappa_{\rm th}$ | 热流密度、热导率。各向同性傅里叶定律为 $\mathbf q_{\rm th}=-\kappa_{\rm th}\nabla T$。下标 ${\rm th}$ 指传导热流 | $\mathrm{W/m^2}$、$\mathrm{W/(m\,K)}$ |
 | $k_B$、$\beta$ | 玻尔兹曼常数、统计力学中的逆能量温度 $\beta=1/(k_BT_{\rm SI})$ | $\mathrm{J/K}$、$\mathrm{J^{-1}}$ |
+| $S$、$\Omega$、$P_i$ | 熵、可访问的微观状态数、微观状态概率。等概率时 $S_{\rm SI}=k_{B,\rm SI}\ln\Omega$，一般概率分布用 $S_{\rm SI}=-k_{B,\rm SI}\sum_i P_i\ln P_i$ | $\mathrm{J/K}$、无量纲、无量纲 |
 | $U$、$H$、$G_{\rm Gibbs}$ | 内能、焓、吉布斯自由能。固定压强时 $\Delta U=\Delta H-p\Delta V$。下标 ${\rm Gibbs}$ 用来与引力强度 $G(a)$ 区分 | $\mathrm{J}$ |
 | $\mathbf F$、$\mathbf E$、$\mathbf g$ | 机械力、电场强度、引力加速度。电力为 $q\mathbf E$，引力为 $m\mathbf g$；此处标量 $q$ 是试探电荷 | $\mathrm{N}$、$\mathrm{N/C}$、$\mathrm{m/s^2}$ |
 | $\phi$ | 静电势，$\mathbf E=-\nabla\phi$。对静电力，试探电荷的势能为 $q\phi$ | $\mathrm V$ |

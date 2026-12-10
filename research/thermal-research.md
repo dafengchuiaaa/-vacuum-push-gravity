@@ -4,7 +4,7 @@
 
 ## 一、单位制与基础算式
 
-主表采用自然单位 $c=\hbar=k_B=1$ 的记法，即以 $\mathrm{GeV}$ 计能量、质量和温度，以能量的倒数计长度和时间，以 $k_{B,\mathrm{SI}}$ 为单位表示熵。涉及实验值时保留 SI 单位。$k_{B,\mathrm{SI}}=1.380649\times10^{-23}\,\mathrm{J/K}$ 是固定的单位换算常数；下文的模型候选熵系数单独记为 $b$。[BIPM 开尔文定义](https://www.bipm.org/en/si-base-units/kelvin)
+主表采用自然单位 $c=\hbar=k_B=1$ 的记法，即以 $\mathrm{GeV}$ 计能量、质量和温度，以能量的倒数计长度和时间，以 $k_{B,\mathrm{SI}}$ 为单位表示熵。涉及实验值时保留 SI 单位。$k_{B,\mathrm{SI}}=1.380649\times10^{-23}\,\mathrm{J/K}$ 是 SI 定义常数。[BIPM 开尔文定义](https://www.bipm.org/en/si-base-units/kelvin)
 
 | 自然单位中的量 | 对应 SI 数值 |
 | --- | --- |
@@ -61,7 +61,7 @@ $g_{\rm 热}$ 为热力加速度，$\gamma_{\rm 热}$ 为有量纲热场强，$\
 
 热能是总能动张量中能量的一部分。对空间斥力场的静态弱场模型，保留在源内的热能变化通过 $\int_V\delta_{21}T^{00}_{\rm tot}\,d^3x$ 进入源超额能量。若体积和组成固定、总热容为 $C_V$，热内能的变化可由 $\int_{T_1}^{T_2}C_V(T)\,dT$ 读出。使用候选局域读出时，场顺应率作用于测点的引力耦合。上面的候选热力加速度另用 $\gamma_{\rm 热}$，求取它需要直接给出热力响应。[共同能量源](unified-field-natural-units.md#热场和高能粒子场的共同能量源) · [力变化预测](model-symbols.md#从能量输入预测力的变化)
 
-## 三、场顺应率与候选熵
+## 三、场顺应率与统计熵
 
 $a$ 为无量纲场负载，$K(a)$ 为场顺应率，$a_K$ 是 $K=1/2$ 对应的特征负载，$n_K$ 为曲线指数。局域弱场的候选读出与对数响应系数 $\mathcal S(a)$ 见[现行约定](model-symbols.md#场强与相对强度的换算)。有界曲线的表达式为
 
@@ -83,19 +83,17 @@ $$
 
 旧背景拟合中同形曲线使用宇宙尺度因子，并曾采用 $dU/U=2K\,dV/V$ 的储能刻度假设。其参数和储能关系对应背景拟合的定义。[《有界 K》原始记录](2026-12-06-bounded-k.md)
 
-候选场熵写为 $S=b(a)\ln\Omega(U,V,a)$。$b$ 是无量纲熵系数，$\Omega$ 是给定宏观条件下的可区分微观状态数。微观计数规则及 $b$ 与 $K$ 的定量关系待确定。全微分为
+### 标准统计熵
+
+在微观状态等概率的微正则系综中，$\Omega$ 是给定宏观约束下可访问的微观状态数，采用玻尔兹曼熵。对一般的微观状态概率 $P_i$，采用吉布斯统计熵。
 
 $$
-dS=b\,d\ln\Omega+\ln\Omega\,db.
+S_{\rm SI}=k_{B,\rm SI}\ln\Omega,
+\qquad
+S_{\rm SI}=-k_{B,\rm SI}\sum_i P_i\ln P_i.
 $$
 
-若 $U,V,a$ 可独立变化，且自然单位下采用熵表象定义温度与压强，固定 $a$ 时有 $1/T=b\,\partial_U\ln\Omega$ 和 $p/T=b\,\partial_V\ln\Omega$。温度对应的偏导非零时，共同乘子约去，得到
-
-$$
-p=\frac{\partial_V\ln\Omega}{\partial_U\ln\Omega}.
-$$
-
-若过程约束使 $a$ 随 $U$ 或 $V$ 变化，需先代入约束再求偏导，保留 $\Omega$ 和 $b$ 各自随 $a$ 变化的贡献。
+自然单位下分别写作 $S=\ln\Omega$ 和 $S=-\sum_i P_i\ln P_i$。对平衡态，在粒子数及其余外部参数固定时，$1/T=(\partial S/\partial U)_{V,N}$，$p/T=(\partial S/\partial V)_{U,N}$。[MIT 统计物理讲义，第 3 讲](https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/mitres_8_010su18_lec3.pdf#page=2)
 
 ## 四、热噪声实验
 

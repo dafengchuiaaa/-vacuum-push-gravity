@@ -65,7 +65,7 @@ $$
 | 模块 | 内容 | 直达 |
 |---|---|---|
 | 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
-| 热力学与热场 | 能量单位、热力加速度、场熵与热噪声 | [热力研究](research/thermal-research.md) |
+| 热力学与热场 | 能量单位、热力加速度、统计熵与热噪声 | [热力研究](research/thermal-research.md) |
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 场负载 $a$、场顺应率 $K(a)$、通用场强 $\gamma_g(a)$ 与对数响应 $\mathcal S(a)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
