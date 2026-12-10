@@ -44,7 +44,7 @@
 
 导热强度用 $\lVert\mathbf q\rVert$ 表示。静止各向同性介质中，$\mathbf q=-\kappa\nabla T$。在本文的热辐射实验中，$u$ 表示真空中辐射的局部能量密度。候选加速度取点源模型的幅值 $|g_{\rm th}|=\gamma_{\rm th}\Delta E/r^2$。[热学定义和候选式](thermal-research.md#二导热强度与候选热致加速度)
 
-热容对数式的观测量是定压热容 $C_p$（$\mathrm{J/K}$），摩尔定压热容写作 $C_{p,m}$（$\mathrm{J/(mol\,K)}$）。$K=C_p/C_{p,\mathrm{ref}}$ 是无量纲热容比，分子与分母取相同基准，各相分别定标。[热容比与对数式](thermal-research.md#热容比与分相定标)
+热容对数式的观测量是定压热容 $C_p$（$\mathrm{J/K}$），摩尔定压热容写作 $C_{p,m}$（$\mathrm{J/(mol\,K)}$）。$K=C_p/C_{p,\mathrm{ref}}$ 是无量纲热容比，分子与分母取相同基准，各相分别定标。热学负载 $a$ 是当前热场强度与用同一口径定标的最大热场强度之比。[热容比与对数式](thermal-research.md#热容比与分相定标)
 
 ## 仓库内容分类与阅读路径
 
