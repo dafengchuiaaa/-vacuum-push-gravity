@@ -2,6 +2,8 @@
 
 本文以能量表达温度，汇总热力学基准公式、热场加速度候选式和热噪声实验数据。空间斥力场（能量场）的符号沿用[统一符号与量纲](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/fcf5029a5c1b6ff3727363e36663c982dbb66882/research/model-symbols.md#热力与力场的符号和量纲)，量子能量式见[量子研究分支](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md)。
 
+玻璃化的量热、热泳力和悬臂实验见[玻璃化量热与热力响应核验](glass-transition-thermal-response.md)。
+
 ## 一、单位制与基础算式
 
 主表采用自然单位 $c=\hbar=k_B=1$ 的记法，即以 $\mathrm{GeV}$ 计能量、质量和温度，以能量的倒数计长度和时间，以 $k_{B,\mathrm{SI}}$ 为单位表示熵。涉及实验值时保留 SI 单位。$k_{B,\mathrm{SI}}=1.380649\times10^{-23}\,\mathrm{J/K}$ 是 SI 定义常数。[BIPM 开尔文定义](https://www.bipm.org/en/si-base-units/kelvin)
