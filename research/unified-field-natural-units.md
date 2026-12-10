@@ -149,14 +149,14 @@ $i,j$ 为三维空间指标，$\gamma_g^{ij}$ 是方向响应张量，量纲为 
 
 $A_\mu^A$ 是时空协变矢量，$\mu=0,1,2,3$。式（2）的 $F_{\mu\nu}^A$ 为反对称张量。相对于给定局域正交参考系，$F_{0i}^A$ 对应电型分量，$F_{ij}^A$ 对应磁型分量。阿贝尔方程可写作 $\partial_\mu F^{\mu\nu}=J^\nu$（平直时空），其中 $J^\nu$ 为电荷四流，量纲为 $\mathrm{GeV}^3$。非阿贝尔式使用规范协变导数。
 
-介质局域静止系中的熵四流可写作 $S^\mu=(s_{\rm th},\mathbf J_S)$。近局域热平衡的傅里叶热传导可用
+介质局域静止系中的熵四流可写作 $S^\mu=(s_{\rm th},\mathbf J_S)$。温度场记为 $T(\mathbf x,t)$，热流密度记为 $\mathbf q_{\rm th}$。近局域热平衡的傅里叶热传导可用
 
 $$
-J_Q^i=-\kappa_{\rm th}^{ij}\partial_j T,\qquad
-\mathbf J_Q=-\kappa_{\rm th}\nabla T\quad\text{（各向同性）}.
+q_{\rm th}^i=-\kappa_{\rm th}^{ij}\partial_j T,\qquad
+\mathbf q_{\rm th}=-\kappa_{\rm th}\nabla T\quad\text{（各向同性）}.
 $$
 
-$\mathbf J_S$ 是熵流密度，$\mathbf J_Q$ 是热流密度，$\kappa_{\rm th}^{ij}$ 是热导率张量。热流为单位时间穿过单位面积的能量，故 $[\mathbf J_Q]=\mathrm{GeV}^4$，而 $[\nabla T]=\mathrm{GeV}^2$、$[\kappa_{\rm th}^{ij}]=\mathrm{GeV}^2$。这条传导关系取局域静止系的近似，完备的相对论输运仍须指定动力学。
+$\mathbf J_S$ 是熵流密度，$\kappa_{\rm th}^{ij}$ 是热导率张量。热流密度为单位时间穿过单位面积的能量，故 $[\mathbf q_{\rm th}]=\mathrm{GeV}^4$，而 $[\nabla T]=\mathrm{GeV}^2$、$[\kappa_{\rm th}^{ij}]=\mathrm{GeV}^2$。下标 ${\rm th}$ 标出总能流中的传导热流。此式取局域静止系的近似，完备的相对论输运仍须指定动力学。[傅里叶定律](https://web.mit.edu/course/16/16.unified/www/FALL/thermodynamics/notes/node116.html)
 
 ### （9）能动张量与变耦合引力
 
@@ -185,7 +185,7 @@ $$
 
 | 量纲 | 代表物理量 |
 | --- | --- |
-| $\mathrm{GeV}^4$ | 拉格朗日密度 $\mathcal L$、能量密度 $\varepsilon,\delta\varepsilon$、标量势 $\mathcal V$、压强 $p$、能动张量 $T_{\mu\nu}$、热流 $\mathbf J_Q$ |
+| $\mathrm{GeV}^4$ | 拉格朗日密度 $\mathcal L$、能量密度 $\varepsilon,\delta\varepsilon$、标量势 $\mathcal V$、压强 $p$、能动张量 $T_{\mu\nu}$、热流密度 $\mathbf q_{\rm th}$ |
 | $\mathrm{GeV}^3$ | 能量柱密度 $\Sigma_E$、熵密度与熵流 $s_{\rm th},S^\mu$、粒子数密度 $n_i$、规范电荷流 $J^\mu$、费米子双线性 $\bar\psi\psi$ |
 | $\mathrm{GeV}^2$ | 曲率 $R$、爱因斯坦张量 $\mathcal G_{\mu\nu}$、规范场强 $F_{\mu\nu}^A$、能标平方 $M_{\rm eff}^2,v_0^2$、热导率 $\kappa_{\rm th}^{ij}$、噪声功率 $P_{\rm noise}$、相对加速度 $\ddot s/s$ 或单位长度的潮汐加速度 |
 | $\mathrm{GeV}^{3/2}$ | 正则归一化费米子场 $\psi$ |

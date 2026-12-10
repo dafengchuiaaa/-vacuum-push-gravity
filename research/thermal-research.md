@@ -37,6 +37,12 @@ $$
 
 ## 二、热场与热力加速度
 
+### 温度场与热传导
+
+温度场记为 $T(\mathbf x,t)$，温度梯度记为 $\nabla T$，热流密度记为 $\mathbf q_{\rm th}$。在近局域热平衡的各向同性介质中，傅里叶定律为 $\mathbf q_{\rm th}=-\kappa_{\rm th}\nabla T$，其中 $\kappa_{\rm th}$ 是热导率。[传热学记号](https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=64) · [公式总表中的张量形式](unified-field-natural-units.md#8四维方向规范场强与热流)
+
+### 候选热力加速度
+
 仓库的局域弱场点源式为 $|\mathbf g|\simeq\gamma_g(a)\Delta E/r^2$。沿用其点源形式，把响应场换成热场，可写出候选式。
 
 $$
