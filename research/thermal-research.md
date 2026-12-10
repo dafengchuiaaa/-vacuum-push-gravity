@@ -1,10 +1,10 @@
 # 热力学与热场研究
 
-本文以能量表达温度，汇总热力学基准公式、热场加速度候选式和热噪声实验数据。斥力场符号沿用[物理公式总表](model-symbols.md)，量子能量式见[量子研究分支](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md)。
+本文以能量表达温度，汇总热力学基准公式、热场加速度候选式和热噪声实验数据。空间斥力场（能量场）的符号沿用[物理公式总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/model-symbols.md)，量子能量式见[量子研究分支](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md)。
 
 ## 一、单位制与基础算式
 
-主表采用自然单位 $c=\hbar=k_B=1$ 的记法，即以 $\mathrm{GeV}$ 计能量、质量和温度，以能量的倒数计长度和时间，以 $k_{B,\mathrm{SI}}$ 为单位表示熵。涉及实验值时保留 SI 单位。$k_{B,\mathrm{SI}}=1.380649\times10^{-23}\,\mathrm{J/K}$ 是固定的单位换算常数；下文的模型候选熵系数单独记为 $k_b$。[BIPM 开尔文定义](https://www.bipm.org/en/si-base-units/kelvin)
+主表采用自然单位 $c=\hbar=k_B=1$ 的记法，即以 $\mathrm{GeV}$ 计能量、质量和温度，以能量的倒数计长度和时间，以 $k_{B,\mathrm{SI}}$ 为单位表示熵。涉及实验值时保留 SI 单位。$k_{B,\mathrm{SI}}=1.380649\times10^{-23}\,\mathrm{J/K}$ 是固定的单位换算常数；下文的模型候选熵系数单独记为 $b$。[BIPM 开尔文定义](https://www.bipm.org/en/si-base-units/kelvin)
 
 | 自然单位中的量 | 对应 SI 数值 |
 | --- | --- |
@@ -37,6 +37,12 @@ $$
 
 ## 二、热场与热力加速度
 
+### 温度场与热传导
+
+温度场记为 $T(\mathbf x,t)$，温度梯度记为 $\nabla T$，热流密度记为 $\mathbf q_{\rm th}$。在近局域热平衡的各向同性介质中，傅里叶定律为 $\mathbf q_{\rm th}=-\kappa_{\rm th}\nabla T$，其中 $\kappa_{\rm th}$ 是热导率。[传热学记号](https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=64) · [公式总表中的张量形式](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/unified-field-natural-units.md#8四维方向规范场强与热流)
+
+### 候选热力加速度
+
 仓库的局域弱场点源式为 $|\mathbf g|\simeq\gamma_g(a)\Delta E/r^2$。沿用其点源形式，把响应场换成热场，可写出候选式。
 
 $$
@@ -51,9 +57,13 @@ $$
 
 $g_{\rm 热}$ 为热力加速度，$\gamma_{\rm 热}$ 为有量纲热场强，$\Delta E$ 为源能量差，$r$ 为热源中心到响应测点的距离。两条反解各要求分母非零。以焦耳和米计时，$\gamma_{\rm 热}$ 的单位为 $\mathrm{m/kg}$；在 $c=\hbar=1$ 时，$[r]=\mathrm{GeV}^{-1}$、$[g_{\rm 热}]=\mathrm{GeV}$、$[\gamma_{\rm 热}]=\mathrm{GeV}^{-2}$。热场是否遵循 $1/r^2$、能量如何进入实验源项以及如何测量响应，仍需独立检验。
 
-## 三、有界场密度与候选熵
+### 热能作为空间斥力场的源
 
-$a$ 是归一化场强系数，$K$ 是场的无量纲密度系数，$a_K$ 是 $K=1/2$ 对应的场强，$n_K$ 是无量纲指数。原式如下。
+热能是总能动张量中能量的一部分。对空间斥力场的静态弱场模型，保留在源内的热能变化通过 $\int_V\delta_{21}T^{00}_{\rm tot}\,d^3x$ 进入源超额能量。若体积和组成固定、总热容为 $C_V$，热内能的变化可由 $\int_{T_1}^{T_2}C_V(T)\,dT$ 读出。使用候选局域读出时，场顺应率作用于测点的引力耦合。上面的候选热力加速度另用 $\gamma_{\rm 热}$，求取它需要直接给出热力响应。[共同能量源](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/unified-field-natural-units.md#热场和高能粒子场的共同能量源) · [力变化预测](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/model-symbols.md#从能量输入预测力的变化)
+
+## 三、场顺应率与候选熵
+
+$a$ 为无量纲场负载，$K(a)$ 为场顺应率，$a_K$ 是 $K=1/2$ 对应的特征负载，$n_K$ 为曲线指数。局域弱场的候选读出与对数响应系数 $\mathcal S(a)$ 见[现行约定](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/model-symbols.md#场强与相对强度的换算)。有界曲线的表达式为
 
 $$
 \int_{1/2}^{K}\frac{du}{u(1-u)}
@@ -69,21 +79,23 @@ $$
 K(a)=\frac{1}{1+(a/a_K)^{n_K}}.
 $$
 
+玻璃化量热中，固定组成和压强时用 $\Delta U=\Delta H-p\Delta V$ 由焓差求内能差。样品体积变化用于计算这一项的体积功。热场应用仍需给出内能与场负载 $a$ 的定标关系。有界曲线给出定标后由 $a$ 计算的 $K(a)$。验证曲线需要独立约束场顺应率的观测量。
+
 旧背景拟合中同形曲线使用宇宙尺度因子，并曾采用 $dU/U=2K\,dV/V$ 的储能刻度假设。其参数和储能关系对应背景拟合的定义。[《有界 K》原始记录](2026-12-06-bounded-k.md)
 
-候选场熵写为 $S=k_b(a)\ln\Omega(U,V,a)$。$k_b$ 是无量纲熵系数，$\Omega$ 是给定宏观条件下的可区分微观状态数。微观计数规则及 $k_b$ 与 $K$ 的定量关系待确定。全微分为
+候选场熵写为 $S=b(a)\ln\Omega(U,V,a)$。$b$ 是无量纲熵系数，$\Omega$ 是给定宏观条件下的可区分微观状态数。微观计数规则及 $b$ 与 $K$ 的定量关系待确定。全微分为
 
 $$
-dS=k_b\,d\ln\Omega+\ln\Omega\,dk_b.
+dS=b\,d\ln\Omega+\ln\Omega\,db.
 $$
 
-若 $U,V,a$ 可独立变化，且自然单位下采用熵表象定义温度与压强，固定 $a$ 时有 $1/T=k_b\,\partial_U\ln\Omega$ 和 $p/T=k_b\,\partial_V\ln\Omega$。温度对应的偏导非零时，共同乘子约去，得到
+若 $U,V,a$ 可独立变化，且自然单位下采用熵表象定义温度与压强，固定 $a$ 时有 $1/T=b\,\partial_U\ln\Omega$ 和 $p/T=b\,\partial_V\ln\Omega$。温度对应的偏导非零时，共同乘子约去，得到
 
 $$
 p=\frac{\partial_V\ln\Omega}{\partial_U\ln\Omega}.
 $$
 
-若过程约束使 $a$ 随 $U$ 或 $V$ 变化，需先代入约束再求偏导，保留 $\Omega$ 和 $k_b$ 各自随 $a$ 变化的贡献。
+若过程约束使 $a$ 随 $U$ 或 $V$ 变化，需先代入约束再求偏导，保留 $\Omega$ 和 $b$ 各自随 $a$ 变化的贡献。
 
 ## 四、热噪声实验
 
@@ -100,4 +112,4 @@ $$
 | NIM/NIST 联合实验 | $1.3806497\pm0.0000037$ |
 | NIST 博尔德实验 | $1.3806429\pm0.0000069$ |
 
-两篇论文用实测热噪声谱与量子电压参考谱的比值，结合电阻及温度定标得到表中数值。报告值的相对差为 $4.93$ ppm，按两组误差不相关估算，合成标准不确定度约 $5.67$ ppm。这组数据没有热力加速度、热源到响应点的距离或模型场强系数 $a$，目前只能用于核对已发表的热噪声读数。热噪声能量尺度与热场加速度式中源能量的联系仍待建立。[联合实验 §4.5](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923355) · [NIST 实验](https://www.nist.gov/publications/boltzmann-constant-determination-based-johnson-noise-thermometry)
+两篇论文用实测热噪声谱与量子电压参考谱的比值，结合电阻及温度定标得到表中数值。报告值的相对差为 $4.93$ ppm，按两组误差不相关估算，合成标准不确定度约 $5.67$ ppm。这组数据没有热力加速度、热源到响应点的距离或确定场负载 $a$ 所需的测点信息，目前只能用于核对已发表的热噪声读数。热噪声能量尺度与热场加速度式中源能量的联系仍待建立。[联合实验 §4.5](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923355) · [NIST 实验](https://www.nist.gov/publications/boltzmann-constant-determination-based-johnson-noise-thermometry)
