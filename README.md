@@ -41,7 +41,7 @@ $$
 
 | 模块 | 内容 | 直达 |
 |---|---|---|
-| 热力学与热场 | 自然单位、热力加速度、候选场熵与热噪声实验 | [热力研究](research/thermal-research.md) |
+| 热力学与热场 | 自然单位、热力加速度、统计熵与热噪声实验 | [热力研究](research/thermal-research.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 斥力场强 $\gamma_g(a)$、场密度系数 $K(a)$ 与引力强度 $G(a)=c^2\gamma_g(a)$ | [弱场引力定标](research/model-symbols.md#弱场引力定标) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |

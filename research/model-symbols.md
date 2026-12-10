@@ -28,7 +28,7 @@
 
 > **单位制：** 本页主表默认 $c=\hbar=1$，以能量 GeV 为基准。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿耦合 $[G]=\mathrm{GeV}^{-2}$，能量 $[\Delta E]=\mathrm{GeV}$，长度 $[r]=\mathrm{GeV}^{-1}$，加速度 $[\mathbf g]=\mathrm{GeV}$。SI 单位只在需要与观测数据对照时保留。
 
-热力与力场的学界常用记号、模型候选量和 SI 量纲见[统一符号总表现行说明](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/f8d436139dfdf778e4ac80fc0823861d93f8139f/research/model-symbols.md#热力与力场的符号和量纲)。
+热力与力场的学界常用记号、模型候选量和 SI 量纲见[统一符号总表现行说明](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/fcf5029a5c1b6ff3727363e36663c982dbb66882/research/model-symbols.md#热力与力场的符号和量纲)。
 
 ## 仓库内容分类与阅读路径
 
