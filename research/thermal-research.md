@@ -37,31 +37,31 @@ $$
 U_{\rm th}=\int_V \varepsilon_{\rm th}(\mathbf x)\,d^3x .
 $$
 
-## 二、热场与热力加速度
+## 二、导热强度与候选热致加速度
 
-### 温度场与热传导
+### 导热热流密度
 
-温度场记为 $T(\mathbf x,t)$，温度梯度记为 $\nabla T$，热流密度记为 $\mathbf q_{\rm th}$。在近局域热平衡的各向同性介质中，傅里叶定律为 $\mathbf q_{\rm th}=-\kappa_{\rm th}\nabla T$，其中 $\kappa_{\rm th}$ 是热导率。[传热学记号](https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=64) · [公式总表中的张量形式](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/unified-field-natural-units.md#8四维方向规范场强与热流)
+用导热热流密度 $\mathbf q$ 表示能量传输的方向，用 $|\mathbf q|$ 表示导热强度，SI 单位为 $\mathrm{W/m^2}$。温度场 $T(\mathbf x,t)$ 描述介质的局部温度。在近局域热平衡的静止各向同性介质中，傅里叶定律为 $\mathbf q=-\kappa\nabla T$，其中 $\kappa$ 是热导率。各向异性介质用热导率张量。真空中的热辐射由辐射能量密度 $u$（$\mathrm{J/m^3}$）等辐射量描述。[传热学记号](https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=64)
 
-### 候选热力加速度
+球对称稳态下，若热源之外的介质没有体热源或热汇，则穿过任意同心球面的传热率 $P$ 相同，积分给出 $|\mathbf q|=P/(4\pi r^2)$。这里 $P$ 的单位是瓦，储存内能的变化 $\Delta U$ 的单位是焦耳。
 
-仓库的局域弱场点源式为 $|\mathbf g|\simeq\gamma_g(a)\Delta E/r^2$。沿用其点源形式，把响应场换成热场，可写出候选式。
+玻璃化量热对照用热容估算候选加速度的温度斜率。热泳对照使用温度梯度和热泳力。钨筒对照拟合探针加速度中的辐射项与内能项。这些数据对照各自使用上述观测量，尚无一组对导热热流密度做过独立定标并用它预测探针加速度。
+
+### 候选热致加速度
+
+在远离紧致热源的点源近似下，待检验的探针加速度贡献取幅值
 
 $$
-g_{\rm 热}=\gamma_{\rm 热}\frac{\Delta E}{r^2}.
+|g_{\rm th}|=\gamma_{\rm th}\frac{\Delta E}{r^2}.
 $$
 
-$$
-\gamma_{\rm 热}=\frac{g_{\rm 热}r^2}{\Delta E},
-\qquad
-\Delta E=\frac{g_{\rm 热}r^2}{\gamma_{\rm 热}}.
-$$
+这里 $\Delta E=\Delta U>0$ 是同一静止热源两个状态间保留的内能增量，$r$ 是源心到测点的距离。探针加速度幅值和耦合系数的 SI 单位分别为 $\mathrm{m/s^2}$ 和 $\mathrm{m/kg}$。在 $c=\hbar=1$ 时，$[g_{\rm th}]=\mathrm{GeV}$，$[\gamma_{\rm th}]=\mathrm{GeV}^{-2}$。平方反比与耦合系数均需独立检验，公式本身只给出加速度幅值。
 
-$g_{\rm 热}$ 为热力加速度，$\gamma_{\rm 热}$ 为有量纲热场强，$\Delta E$ 为源能量差，$r$ 为热源中心到响应测点的距离。两条反解各要求分母非零。以焦耳和米计时，$\gamma_{\rm 热}$ 的单位为 $\mathrm{m/kg}$；在 $c=\hbar=1$ 时，$[r]=\mathrm{GeV}^{-1}$、$[g_{\rm 热}]=\mathrm{GeV}$、$[\gamma_{\rm 热}]=\mathrm{GeV}^{-2}$。热场是否遵循 $1/r^2$、能量如何进入实验源项以及如何测量响应，仍需独立检验。
+钨筒实验测得的铯原子加速度与热辐射导致的交流斯塔克能级位移梯度相容。在固定几何下，其温度曲线接近 $T^4$。检验随钨内能变化的额外加速度，须同时纳入热源和腔壁辐射、反射、残余气体和装置漂移。公开分箱图不足以独立定标 $\gamma_{\rm th}$。[Haslinger 等，图 2 与实验方法](https://doi.org/10.1038/s41567-017-0004-9)
 
 ### 热能作为空间斥力场的源
 
-热能是总能动张量中能量的一部分。对空间斥力场的静态弱场模型，保留在源内的热能变化通过 $\int_V\delta_{21}T^{00}_{\rm tot}\,d^3x$ 进入源超额能量。若体积和组成固定、总热容为 $C_V$，热内能的变化可由 $\int_{T_1}^{T_2}C_V(T)\,dT$ 读出。使用候选局域读出时，场顺应率作用于测点的引力耦合。上面的候选热力加速度另用 $\gamma_{\rm 热}$，求取它需要直接给出热力响应。[共同能量源](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/unified-field-natural-units.md#热场和高能粒子场的共同能量源) · [力变化预测](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/fcf5029a5c1b6ff3727363e36663c982dbb66882/research/model-symbols.md#从能量输入预测力的变化)
+热能是总能动张量中能量的一部分。对空间斥力场的静态弱场模型，保留在源内的热能变化通过 $\int_V\delta_{21}T^{00}_{\rm tot}\,d^3x$ 进入源超额能量。若体积和组成固定、总热容为 $C_V$，热内能的变化可由 $\int_{T_1}^{T_2}C_V(T)\,dT$ 读出。使用候选局域读出时，场顺应率作用于测点的引力耦合。额外热致加速度的耦合系数 $\gamma_{\rm th}$ 需要独立定标。[共同能量源](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/ab3a613d07cc803ccd70f9bd6fb77dd08e687636/research/unified-field-natural-units.md#热场和高能粒子场的共同能量源) · [力变化预测](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/fcf5029a5c1b6ff3727363e36663c982dbb66882/research/model-symbols.md#从能量输入预测力的变化)
 
 ## 三、场顺应率与统计熵
 

@@ -30,6 +30,20 @@
 
 热力与力场的学界常用记号、模型候选量和 SI 量纲见[统一符号总表现行说明](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/fcf5029a5c1b6ff3727363e36663c982dbb66882/research/model-symbols.md#热力与力场的符号和量纲)。
 
+## 导热、热辐射与探针响应
+
+| 物理量 | 符号 | SI 单位 |
+| --- | --- | --- |
+| 温度场 | $T(\mathbf x,t)$ | $\mathrm K$ |
+| 温度梯度 | $\nabla T$ | $\mathrm{K/m}$ |
+| 导热热流密度及其大小 | $\mathbf q$、$\lVert\mathbf q\rVert$ | $\mathrm{W/m^2}$ |
+| 热导率 | $\kappa$ | $\mathrm{W/(m\,K)}$ |
+| 辐射能量密度 | $u$ | $\mathrm{J/m^3}$ |
+| 候选热致加速度 | $g_{\rm th}$ | $\mathrm{m/s^2}$ |
+| 候选热致加速度的耦合系数 | $\gamma_{\rm th}$ | $\mathrm{m/kg}$ |
+
+导热强度用 $\lVert\mathbf q\rVert$ 表示。静止各向同性介质中，$\mathbf q=-\kappa\nabla T$。在本文的热辐射实验中，$u$ 表示真空中辐射的局部能量密度。候选加速度取点源模型的幅值 $|g_{\rm th}|=\gamma_{\rm th}\Delta E/r^2$。[热学定义和候选式](thermal-research.md#二导热强度与候选热致加速度)
+
 ## 仓库内容分类与阅读路径
 
 | 类别 | 主要内容 | 阅读入口 |
