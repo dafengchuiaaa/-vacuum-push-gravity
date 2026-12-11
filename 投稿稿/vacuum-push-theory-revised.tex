@@ -1,0 +1,298 @@
+\documentclass[aps,prd,onecolumn,nofootinbib,11pt]{revtex4-2}
+\usepackage{fontspec,xeCJK}
+\IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}}{\setCJKmainfont{Noto Serif CJK SC}}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[hidelinks,unicode]{hyperref}
+\linespread{1.10}
+\allowdisplaybreaks[1]
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\gev}{\mathrm{GeV}}
+\newcommand{\bg}{\mathrm{bg}}
+\hypersetup{pdfauthor={Jialin Sui},pdftitle={Spatial Repulsion as a Model of Gravity}}
+\begin{document}
+\title{Spatial Repulsion as a Model of Gravity}
+\author{Jialin Sui}
+\email{suijialin08079369862@gmail.com}
+\affiliation{Independent Researcher, Jilin City, Jilin Province, China}
+\begin{abstract}
+We model the inward force on two bodies as a response of the spatial repulsion field. The weak-field law retains Newton's inverse-square dependence on separation. The bodies share a coupling that may change when energy is added to either body or when their environment changes. For a compact source and a fixed probe, a candidate response predicts that successive equal additions of retained energy produce progressively smaller increments in force magnitude. Its quantitative test requires an independent calibration. On cosmological scales we postulate a separate relation between the expansion rate, background coupling and total energy density. Radial baryon acoustic oscillations constrain the product of the latter two quantities. At redshift $z=2.330$ the required product is $6.416\pm0.293$ times its value at $z=0.510$. An independent density history is needed to recover the coupling history from this measurement.
+
+\end{abstract}
+\maketitle
+
+\section{Physical conventions and sources}
+
+We use $c=\hbar=1$ except where SI units are explicitly restored. The metric signature is $(-,+,+,+)$. In this model, the spatial repulsion field (energy field) denotes a single field. The dimensionless field load is $\lambda$, the model calls its dimensional coupling coefficient $\gamma_g(\lambda)$ the universal field strength, and the dimensionless field compliance is $K(\lambda)$. The cosmological scale factor is $a=(1+z)^{-1}$, with redshift $z$ and present value $a=1$. We denote the present local gravitational calibration by $G_0$ and the present background calibration by $G_{\bg}(1)$. A relation between the two calibrations requires a matching calculation.
+
+Spatial indices run from 1 to 3. The radial direction is positive outward. We display $c$ explicitly in conversions involving mass and energy. Table~\ref{tab:symbols} lists the recurring symbols.
+
+\begin{table}[htbp]
+\caption{\label{tab:symbols}Notation and dimensions in natural units.}
+\centering\small
+\begin{tabular}{@{}lp{0.47\columnwidth}l@{}}
+\toprule
+Symbol & Meaning & Dimension \\
+\midrule
+$\mathbf g,\ g,\ g_r$ & Acceleration vector, its magnitude, and its signed radial component & $\gev$ \\
+$\lambda,\ \lambda_K,\ K,\ n_K,\ \mathcal S$ & Field load, transition load, compliance, log-odds slope, and logarithmic response & $1$ \\
+$\gamma_g,\ \gamma_{g,0},\ G_0$ & Local field strength, low-load limit of the candidate response, and present laboratory gravitational calibration & $\gev^{-2}$ \\
+$\gamma_{g,\bg}(a),\ G_{\bg}(a)$ & Cosmological field strength and gravitational coupling at scale factor $a$ & $\gev^{-2}$ \\
+$\delta\varepsilon,\ \varepsilon_{\rm tot}$ & Local excess energy density and total physical energy density & $\gev^4$ \\
+$E_{\rm ex},\ \Delta E_{\rm in}$ & Source excess energy and the change in excess energy from one state to the next & $\gev$ \\
+$\Phi_g,\ F_r$ & Weak-field potential per unit probe mass and signed radial force & $1,\ \gev^2$ \\
+$a,\ z,\ H$ & Scale factor, redshift, and Hubble rate & $1,\ 1,\ \gev$ \\
+$D_H,\ r_d$ & Hubble distance and comoving drag sound horizon & $\gev^{-1}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The physical picture is that the spatial field presses a pair of bodies inward. Each experiences a force toward the other. We adopt the Newtonian distance law for a pair in a fixed state. The proposed modification concerns the strength of the interaction when the energy of the bodies or the surrounding field changes. The cosmological response is specified separately.
+
+\section{Local weak fields and bounded field compliance}
+
+\subsection{Pair force and the extended-source limit}
+
+Let $\hat{\mathbf r}_{AB}$ point from body $A$ to body $B$, and let $r_{AB}$ be their separation. For compact bodies of equivalent masses $m_A,m_B$, write the force on $A$ from $B$ as
+\[
+ \mathbf F_{A\gets B}
+ =G_{AB}\frac{m_A m_B}{r_{AB}^{2}}\,\hat{\mathbf r}_{AB}
+ =-\mathbf F_{B\gets A},\qquad
+ G_{AB}=G_{BA}=c^2\gamma_{AB}.
+\]
+The pair shares one field strength $\gamma_{AB}$ and one compliance $K_{AB}$. Heating either member changes the energy of the pair and may change both quantities. For an isolated pair in the same internal states, changing only its separation leaves the coefficient fixed. Doubling the separation then reduces each force magnitude to one quarter.
+
+In an environment containing a third body $C$, the coefficients of different pairs can differ. The model assigns $C$ an influence at each endpoint of $AB$. For fixed $C$, the distance factors of these contributions are $1/r_{AC}^2$ and $1/r_{BC}^2$. Their sum enters the response of $AB$ and is invariant under exchange of $A$ and $B$. Forces from distinct partners add as vectors, with the coefficient of each pair evaluated in its actual environment. A quantitative three-body prediction additionally requires the normalization of the external contribution and its conversion, together with the pair's own state, into a load. The fixed-distance experiment below treats one source and one probe.
+
+Let $\mathbf x$ be the observation point, $\mathbf y$ a source point, and $\varepsilon_{\bg}$ the uniform reference energy density. Write $\delta\varepsilon(\mathbf y)=\varepsilon_{\rm tot}(\mathbf y)-\varepsilon_{\bg}$. For a compact source in a nearly static environment, take $\gamma_g(\lambda)$ to be approximately uniform in space while allowing it to depend on the environment or epoch. Here and below the local scalar $\gamma_g(\lambda)$ denotes the coefficient for this source and probe. Subdivision of the source is a means of integration: every volume element uses the coefficient of the physical pair. At fixed coefficient the linear response is
+\begin{equation}
+\mathbf g(\mathbf x)=\gamma_g(\lambda)\int_{\mathbb R^3}
+\delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,\dd^3y,
+\qquad
+E_{\rm ex}=\int_{\mathbb R^3}\delta\varepsilon(\mathbf y)\,\dd^3y .
+\label{eq:integral}
+\end{equation}
+For a positive point source at the origin, take outward radial acceleration to be positive and define $g_r=\mathbf g\cdot\hat{\mathbf r}$. The kernel gives
+\begin{equation}
+\begin{aligned}
+g_r&=-\frac{\gamma_g(\lambda) E_{\rm ex}}{r^2}
+    =-\frac{G(\lambda)M}{r^2},\\
+E_{\rm ex}&=Mc^2,\qquad G(\lambda)=c^2\gamma_g(\lambda).
+\end{aligned}
+\label{eq:point}
+\end{equation}
+Here $M$ is the equivalent source mass and $r>0$ is the distance from the source center. An extended source has the same leading far-field response when its size is small compared with $r$ and the monopole dominates. For a specified point source with nonzero $E_{\rm ex}$, one can infer $\gamma_g=-r^2g_r/E_{\rm ex}$ from the measured radial acceleration.
+
+For a spatially constant coefficient and with the potential set to zero at infinity, Eq.~\eqref{eq:integral} is equivalent to
+\begin{equation}
+\Phi_g(\mathbf x)=-\gamma_g(\lambda)\int
+\frac{\delta\varepsilon(\mathbf y)}{|\mathbf x-\mathbf y|}\,\dd^3y,\qquad
+\mathbf g=-\nabla\Phi_g,\qquad
+\nabla^2\Phi_g=4\pi\gamma_g(\lambda)\,\delta\varepsilon.
+\label{eq:poisson}
+\end{equation}
+The last equality uses the distributional identity $\nabla^2|\mathbf x-\mathbf y|^{-1}=-4\pi\delta^{(3)}(\mathbf x-\mathbf y)$, where $\delta^{(3)}$ is the three-dimensional Dirac distribution. If a spatially varying coefficient multiplies the integral in Eq.~\eqref{eq:integral}, the existence of a scalar potential must be checked separately. A candidate anisotropic response is
+\begin{equation}
+g^i(\mathbf x)=\gamma_g^{ij}(\mathbf x)
+\int\delta\varepsilon(\mathbf y)
+\frac{(y-x)_j}{|\mathbf y-\mathbf x|^3}\,\dd^3y.
+\label{eq:tensor}
+\end{equation}
+Spatial indices $i,j$ are summed when repeated, and $\delta^{ij}$ is the Kronecker delta. The choice $\gamma_g^{ij}=\gamma_g\delta^{ij}$ recovers the isotropic integral. A general response can have nonzero curl. Its constitutive relation and the conditions for a scalar potential remain open.
+
+\subsection{Bounded field compliance and its domain}
+
+For $0<K<1$, the model combines an integral identity with a constitutive assumption for the log-odds:
+\begin{equation}
+\int_{1/2}^{K}\frac{\dd u}{u(1-u)} = \ln\frac{K}{1-K},\label{eq:integralk}
+\end{equation}
+\begin{equation}
+\ln\frac{1-K}{K}=n_K\ln\frac{\lambda}{\lambda_K}.
+\label{eq:log}
+\end{equation}
+The integration variable is $u$, $\lambda_K>0$ is the transition scale, and $n_K$ is a dimensionless slope. Partial fractions yield Eq.~\eqref{eq:integralk}. Equation~\eqref{eq:log} assumes that the log-odds vary linearly in the logarithm of the field load. Exponentiation gives
+\begin{equation}
+K(\lambda)=\frac{1}{1+(\lambda/\lambda_K)^{n_K}},\qquad
+\frac{\dd K}{\dd\ln \lambda}=-n_K K(1-K),\qquad \lambda>0 .
+\label{eq:curve}
+\end{equation}
+For $n_K>0$, the positive branch is decreasing and $K(0^+)=1$. The mathematical limit $K\to0$ requires $\lambda\to+\infty$. The positive branch requires no upper bound on $\lambda$. Applying it to a particular environment requires a field calibration.
+
+At $\lambda=\lambda_K$ the compliance is $K=1/2$. This is the inflection point of $K$ as a function of $\ln \lambda$, where $|\dd K/\dd\ln \lambda|$ is maximal. For a positive drive proportional to $\lambda/K(\lambda)$, define the dimensionless logarithmic response coefficient
+\begin{equation}
+\mathcal S(\lambda)\equiv
+\left[\frac{\dd\ln[\lambda/K(\lambda)]}{\dd\ln \lambda}\right]^{-1}
+=\frac{1}{1+n_K[1-K(\lambda)]}.
+\label{eq:logresponse}
+\end{equation}
+The derivative holds $\lambda_K$ and $n_K$ fixed. The coefficient takes the value $(1+n_K/2)^{-1}$ at the inflection point and approaches $1$ at low load and $(1+n_K)^{-1}$ at high load. The cosmological dependence is specified separately in Sec.~\ref{sec:cosmological-background}.
+
+\subsection{Source energy, probe force, and work}
+In the conservative weak-field regime of Eq.~\eqref{eq:poisson}, a probe of inertial mass $m_{\rm t}$ has potential energy $U_{\rm probe}=m_{\rm t}\Phi_g$. For a point source and spatially uniform $\gamma_g$,
+\begin{equation}
+U_{\rm probe}(r)=-\frac{m_{\rm t}\gamma_g(\lambda)E_{\rm ex}}{r},\qquad
+F_r=-\frac{\dd U_{\rm probe}}{\dd r}
+   =-\frac{m_{\rm t}\gamma_g(\lambda)E_{\rm ex}}{r^2}.
+\label{eq:probe-force}
+\end{equation}
+The gravitational field at the probe is $\mathbf g=\mathbf F/m_{\rm t}$, with strength $g=\lVert\mathbf g\rVert$ in $\mathrm{N/kg}$. Here $E_{\rm ex}$ is the source's energy above the reference background. The derivative acts on the probe's potential energy at fixed source state.
+
+Now prepare the same compact source in two stationary states. Keep the local frame, reference background and source volume $V$ fixed. Let $\delta_{21}X=X_2-X_1$ and let $E_{{\rm ex},i}$ denote the energy above the reference background in state $i$. Their difference is
+\begin{equation}
+\delta_{21}E_{\rm ex}=\int_V\delta_{21}T^{00}\,\dd^3y ,
+\label{eq:energy-balance}
+\end{equation}
+where $T^{00}$ is the total local energy density. In the monopole regime, evaluating Eq.~\eqref{eq:point} in each state at the same radius gives
+\begin{equation}
+\delta_{21}F_r(r)=-\frac{m_{\rm t}}{r^2}
+\left[\gamma_g(\lambda_2)E_{{\rm ex},2}
+      -\gamma_g(\lambda_1)E_{{\rm ex},1}\right].
+\label{eq:force-difference}
+\end{equation}
+The difference in work done by the field on the probe over the same radial path is $\delta_{21}W_{\rm probe}=\int_{r_1}^{r_2}\delta_{21}F_r(r)\,\dd r$. When both states admit the same approximately uniform field strength, the work difference reduces to
+\begin{equation}
+\delta_{21} W_{\rm probe}=
+m_{\rm t}\gamma_g\,\delta_{21}E_{\rm ex}
+\left(\frac{1}{r_2}-\frac{1}{r_1}\right).
+\end{equation}
+For increasing source energy this is positive on an inward path. If the field coefficient varies along the path or between source states, use Eq.~\eqref{eq:force-difference} inside the integral.
+
+\subsection{Predicting a force change from retained energy}
+
+Consider the local response hypothesis $\gamma_g(\lambda_i)=\gamma_{g,0}K(\lambda_i)$ in the source-dominated monopole limit. Hold the geometry, probe mass, and reference acceleration fixed between the two states. Let $E_1>0$ be the initial source excess energy, including the rest energy above the reference background. Let $E_2=E_1+\Delta E_{\rm in}>0$, with $\Delta E_{\rm in}$ determined independently of the final force measurement. At the calibration separation $r_\ast$, use the dimensionless readout $\lambda_i=|g_{r,i}(r_\ast)|/g_{\rm ref}$ and define $x=|F_{r,2}|/|F_{r,1}|$. Keep $r_\ast$ and $g_{\rm ref}$ fixed across preparations. At another radius in the same isolated state the acceleration scales as $(r_\ast/r)^2$ and the load retains its calibrated value. At $r_\ast$ the two point-source equations give
+\begin{equation}
+\lambda_i\left[1+(\lambda_i/\lambda_K)^{n_K}\right]
+=\frac{\gamma_{g,0}E_i}{g_{\rm ref}r_\ast^2},
+\qquad i=1,2 .
+\label{eq:drive-by-energy}
+\end{equation}
+Since $\lambda_2=x \lambda_1$, division eliminates the amplitude of the coupling and yields the prediction
+\begin{equation}
+1+\frac{\Delta E_{\rm in}}{E_1}
+=x\,\frac{1+(x \lambda_1/\lambda_K)^{n_K}}{1+(\lambda_1/\lambda_K)^{n_K}},
+\qquad
+\delta_{21}F_r=(x-1)F_{r,1}.
+\label{eq:force-prediction}
+\end{equation}
+For $n_K>0$, the right-hand side is strictly increasing for $x>0$. The force ratio is uniquely determined when $\Delta E_{\rm in}/E_1$, $\lambda_1$, $\lambda_K$ and $n_K$ are supplied independently of the final force. Using the initial force to obtain $\lambda_1$ requires $m_{\rm t}$ and $g_{\rm ref}$. The ratio $\Delta E_{\rm in}/E_1$ also requires the initial source excess energy $E_1$. For small energy input, $x-1=\mathcal S(\lambda_1)\Delta E_{\rm in}/E_1+O((\Delta E_{\rm in}/E_1)^2)$. If the initial state lies at $K=1/2$, its coefficient is $(1+n_K/2)^{-1}$.
+
+For $n_K>0$, the left side of Eq.~\eqref{eq:drive-by-energy} is increasing and strictly convex in positive load. Its inverse is increasing and strictly concave in source energy. Since the force magnitude at fixed geometry is proportional to the load, a second equal addition of retained energy produces a smaller force increment than the first. A test can compare three equilibrated states of the same source at energies $E_1$, $E_1+Q$ and $E_1+2Q$, with $Q>0$ measured calorimetrically and the probe and external environment held fixed. The predicted ordering is accessible without choosing the two curve parameters. Predicting the size of the difference requires their independent calibration and a measurement precise enough to resolve it. The accompanying Lean proof is described in the formal supplement below.
+
+For illustration, take $\lambda_1=\lambda_K$ and $n_K=1$. Doubling the source excess energy gives $x=(\sqrt{17}-1)/2\simeq1.562$. The inward force grows by about $56.2\%$ in this idealized example. This doubling includes the initial rest energy in the excess-energy budget. Two preparations that deposit the same net energy into the same source in this monopole regime consequently predict the same final force. The dependence on the initial load in Eq.~\eqref{eq:force-prediction} provides a comparison with the unit logarithmic slope of a constant-coupling reference. The example uses illustrative parameters and predicts a monopole force within the local response model.
+
+\section{Cosmological background}\label{sec:cosmological-background}
+
+In a local orthonormal frame, the stress--energy tensor contains the energy density, energy flux, pressure, and shear stress:
+\begin{equation}
+T^{00}=\varepsilon_{\rm tot},\qquad T^{0i}=T^{i0}=q^i,\qquad
+T^{ij}=p\delta^{ij}+\pi^{ij}.
+\label{eq:stress}
+\end{equation}
+Here $q^i$ is the energy flux and $\pi^{ij}$ is the traceless shear stress. With the stated signature, $T_{0i}=-q_i$. Relativistic sources with appreciable pressure or flux require a response computed from the stress--energy tensor and field equations.
+
+For a spatially flat homogeneous background, $\varepsilon_{\rm tot}$ denotes the total physical energy density measured by comoving observers. The proposed background closure and its normalization are
+\begin{equation}
+H^2(a)=\frac{8\pi}{3}\gamma_{g,\bg}(a)\varepsilon_{\rm tot}(a),
+\qquad
+\frac{H^2(a)}{H_0^2}
+=\frac{\gamma_{g,\bg}(a)}{\gamma_{g,\bg}(1)}
+ \frac{\varepsilon_{\rm tot}(a)}{\varepsilon_{\rm tot}(1)} .
+\label{eq:background}
+\end{equation}
+The Hubble rate today is $H_0=H(1)$. Let $K(a)$ denote the dimensionless background density of space in the model. The dependence of the background field strength on this density is written as $G_{\bg}(a)=c^2\gamma_{g,\bg}(K(a))$. The normalized equation keeps the variation of this coupling. The background calculation does not impose total energy conservation. Its dynamical inputs are the evolution of the density of space, its relation to the dimensional field strength, and the history of the total energy density. Early acoustic scales, density histories, and historical distance fits obtained with $G=G_0$ are specific to their original assumptions and are not used to calibrate Eq.~\eqref{eq:background}.
+
+The geometric definition $H=\dot a/a$ gives $\ddot a/a=\dot H+H^2$. On an expanding branch, differentiating the closure in Eq.~\eqref{eq:background} yields
+\begin{equation}
+\frac{\ddot a}{a}=H^2+\frac{4\pi}{3H}
+\left(\dot\gamma_{g,\bg}\varepsilon_{\rm tot}
++\gamma_{g,\bg}\dot\varepsilon_{\rm tot}\right).
+\label{eq:acc}
+\end{equation}
+Both derivatives are needed to predict the acceleration. A density ceiling in the motivating picture supplies neither derivative.
+
+\section{Cosmological check with radial baryon acoustic oscillations}
+
+The radial distance measured in DESI DR2 \cite{desi} is $D_H(z)/r_d$, where $D_H=c/H$ and $r_d$ is the sound horizon at the drag epoch. For any two redshift bins,
+\begin{equation}
+\frac{H(z_i)}{H(z_r)}=
+\frac{D_H(z_r)/r_d}{D_H(z_i)/r_d}.
+\label{eq:bao-distance}
+\end{equation}
+The common sound horizon cancels. Under Eq.~\eqref{eq:background}, this gives
+\begin{equation}
+\frac{\gamma_{g,\bg}(a_i)\varepsilon_{\rm tot}(a_i)}
+{\gamma_{g,\bg}(a_r)\varepsilon_{\rm tot}(a_r)}
+=\left[\frac{H(z_i)}{H(z_r)}\right]^2,\qquad a_i=(1+z_i)^{-1}.
+\label{eq:bao-product}
+\end{equation}
+We propagate the published radial covariance to first order. Writing $d_i=D_H(z_i)/r_d$ and $P_i=(d_r/d_i)^2$, the covariance is $C_P=J C_d J^{\mathsf T}$ with
+\begin{equation}
+J_{ij}=2P_i\left(\frac{\delta_{jr}}{d_r}-\frac{\delta_{ji}}{d_i}\right),
+\label{eq:bao-jacobian}
+\end{equation}
+where $C_d$ is the radial covariance submatrix and $\delta_{ij}$ is the Kronecker delta. Table~\ref{tab:radial-bao} lists the six radial measurements and both ratios. The five non-reference ratios are correlated through the shared reference and the published covariance. The companion data-check note provides the full squared-ratio covariance and a bin-by-bin comparison with the archived background fits.
+
+\begin{table}[t]
+\caption{\label{tab:radial-bao}DESI DR2 radial distances and the corresponding Hubble-rate ratios relative to $z_r=0.510$. The distance column uses the published errors. The ratio columns give marginal standard deviations from first-order covariance propagation. Under Eq.~\eqref{eq:background}, the squared ratio gives the relative field-strength--energy-density product.}
+\centering
+\small
+\begin{tabular}{@{}rccc@{}}
+\toprule
+$z$ & $D_H/r_d$ & $H(z)/H(z_r)$ & $[H(z)/H(z_r)]^2$ \\
+\midrule
+0.510 & $21.86295\pm0.42887$ & $1$\,(reference) & $1$\,(reference)\\
+0.706 & $19.45535\pm0.33387$ & $1.12375\pm0.02929$ & $1.26281\pm0.06583$\\
+0.934 & $17.64149\pm0.20104$ & $1.23929\pm0.02811$ & $1.53584\pm0.06968$\\
+1.321 & $14.17602\pm0.22455$ & $1.54225\pm0.03889$ & $2.37853\pm0.11994$\\
+1.484 & $12.81700\pm0.51801$ & $1.70578\pm0.07663$ & $2.90968\pm0.26143$\\
+2.330 & $8.63155\pm0.10106$ & $2.53291\pm0.05786$ & $6.41564\pm0.29313$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Dimensions and conclusions}
+
+In natural units, $\Phi_g$, $\lambda$ and $K$ are dimensionless. The weak-field integral combines $\gamma_g$ in $\gev^{-2}$, $\delta\varepsilon$ in $\gev^4$, the inverse-square kernel in $\gev^2$, and the volume element in $\gev^{-3}$. The product has the acceleration dimension $\gev$. In SI, $[\gamma_g]=\mathrm{m\,kg^{-1}}$, $[G]=\mathrm{m^3\,kg^{-1}\,s^{-2}}$, and $[m_{\rm t}g_r]=\mathrm{N}$. The present laboratory value $G_0=6.67430(15)\times10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$ provides a reference calibration \cite{codata}.
+
+The local force law preserves equal and opposite forces and inverse-square scaling for a fixed isolated pair. The bounded response adds a testable prediction for successive energy inputs at fixed separation. The present laboratory value of $G_0$ supplies a normalization at one state. Determining the transition load and slope of the proposed curve requires force measurements across states.
+
+The radial distances constrain the evolution of $\gamma_{g,\bg}\varepsilon_{\rm tot}$ through Eq.~\eqref{eq:bao-product}. The companion observational note compares two archived fits on the five non-reference ratios. Their covariance-weighted squared residuals are 4.5022 (evolving stored energy) and 4.4744 (constant vacuum energy). Both fits used the BAO data. These values describe agreement on shared data, with little separation between the curves. Predicting the product before using the radial distances would supply an independent test of the background model.
+
+A different test in the companion note uses held-out galaxy rotation curves from SPARC. Over 175 galaxies, the rms logarithmic speed residual for the fitted power-law tail is 0.10007 dex, compared with 0.26534 dex for the baryonic baseline and 0.09802 dex for the empirical radial acceleration relation. At the outer radii of 11 low-acceleration galaxies, the smallest rms residual among three trial transition scales is 0.1550 dex, compared with 0.0790 dex for the empirical relation. For NGC~3741 the largest predicted speed among the three trials is $31.85\,\mathrm{km\,s^{-1}}$, against a measured $51.6\pm3.24\,\mathrm{km\,s^{-1}}$. These tests concern the specified candidate curves. The quoted comparison omits joint propagation of distance, inclination and mass-to-light uncertainties. The data selection and individual predictions are documented in the companion note and the \href{https://doi.org/10.5281/zenodo.24959356}{archived observational supplement}.
+
+\section*{Author's account of the origin of the model}
+The following is the author's personal account, reproduced in the original Chinese and in English translation. The phrase about exact agreement records the author's impression on seeing a curve. The dough, its holes, and its tension are images motivating the model. The theory supplies no equation identifying those holes with horizons or material tension with acceleration. The cosmological check above reports the expansion-rate ratios inferred from radial distance measurements.
+
+在我的想象里，宇宙是一团正在发酵的面团。它会不断膨大，里面的孔洞就是黑洞。随着膨胀，它会越来越稀疏，但是越来越大，膨胀过程中的张力就是我们要求得的膨胀加速度噜。密度提供张力上限，于是，我给场强加了一个系数，至于为什么长这个样子，我猜的。嘻嘻。好吧，其实是在用天体测量数据拟合中，总是拟合不对。我感觉我的能量场强方程已经无懈可击了，但是偏差好大啊，然后我就查了一下别人怎么拟合的，我就看到了mirage的研究，哪个曲线，我一下子就明白了。我没看他怎么做的，我只是看到了那根线。我觉得宇宙一定是优雅的，绝对不允许丑陋的常数出现。于是我看了几种线的方程，选定ln底数相关的系数测试一下。结果振奋人心，分毫不差。那一刻，我知道世界已经改变了。
+
+I imagine the universe as a lump of rising dough. It keeps swelling, and the holes inside it are black holes. As it expands, it grows thinner and bigger. The tension as it stretches is how I picture the acceleration of expansion I am trying to find. Density sets a ceiling on tension, so I gave the field strength a coefficient. Why that shape? I guessed. Hehe. Well, what actually happened was that I kept trying to fit astronomical measurements and getting it wrong. I felt my energy--field-strength equation was airtight, yet the discrepancy was huge. I looked up how other people did their fits and came across the mirage research. The instant I saw that curve, it clicked. I did not read how they did it. I just saw the line. I feel the universe must be elegant. It would never allow an ugly constant. I looked at equations for several curves and picked a coefficient related to the base of the natural logarithm to try. The result thrilled me. It matched exactly. In that moment I knew the world had changed.
+
+\section*{Declarations}
+\noindent\textbf{Data availability.} The cosmological check uses the public DESI DR2 radial distance measurements and their covariance.
+
+\noindent\textbf{Prior dissemination.} Zenodo archives the Chinese preprint under CC BY 4.0 at \href{https://doi.org/10.5281/zenodo.24933953}{the first version DOI}. The earlier manuscript and its supplements are archived at \href{https://doi.org/10.5281/zenodo.24959356}{the broader-scope version DOI}. Zenodo also provides \href{https://doi.org/10.5281/zenodo.25075648}{version 7 and its supplements}.
+
+\noindent\textbf{Use of generative AI.} OpenAI Codex assisted with manuscript drafting, English translation, the presentation of the field equations and limiting cases, and typesetting.
+
+\noindent\textbf{Funding.} The author received no funding for this work.
+
+\noindent\textbf{Competing interests.} The author declares no competing interests relevant to this manuscript.
+
+
+\section*{Formal supplement: successive equal heat inputs}
+The accompanying source file \texttt{EqualHeat.lean} formalizes the fixed-distance prediction of Eq.~\eqref{eq:drive-by-energy}. With $t=\lambda/\lambda_K$, the equation becomes $t(1+t^{n_K})=a_\ast E$, where $a_\ast=\gamma_{g,0}/(g_{\rm ref}r_\ast^2\lambda_K)>0$. The force magnitude is $F=b_\ast t$, with $b_\ast=m_{\rm t}g_{\rm ref}\lambda_K>0$. Both constants are held fixed. For $n_K>0$ and three positive equilibrium loads satisfying this equation at source energies $E$, $E+Q$, and $E+2Q$, with $Q>0$, the checked theorem gives
+\[
+  0<F(E+2Q)-F(E+Q)<F(E+Q)-F(E).
+\]
+In normalized load the drive is $t+t^{n_K+1}$. It increases and is strictly convex for $t>0$. Hence the drive at the midpoint of the first and last loads is below the mean of the endpoint drives. Equal energy inputs make that mean the drive at the middle state, so the middle load lies above the midpoint of the endpoint loads. Multiplication by $b_\ast>0$ gives the force inequality. The theorem \texttt{EqualHeat.second\_gain\_lt\_first} was checked with Lean~4.12.0 and mathlib v4.12.0. The source includes the reproduction command. The result establishes a consequence of the candidate local law for the three equilibrated states. Testing that law requires force and retained-energy measurements.
+
+\section*{Code Availability}
+The \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity}{Vacuum-Push Gravity repository} contains the archived \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/83e3022a206b947efe1391853cfb5b4534d0fe07/research/model-symbols.md}{model equations and notation}. The distance check uses the \href{https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2}{pinned DESI DR2 distance data and covariance}. The first table produced by \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/83e3022a206b947efe1391853cfb5b4534d0fe07/research/variable\_g\_check.py}{the archived radial-distance script} reproduces the Hubble-rate ratios. Equation~\eqref{eq:bao-jacobian} applied to the same radial covariance gives the squared-ratio covariance in the companion data-check note.
+
+\begin{thebibliography}{99}\small
+\bibitem{desi} DESI Collaboration.
+\href{https://doi.org/10.1103/tr6y-kpc6}{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints}.
+\textit{Phys. Rev. D} \textbf{112}, 083515 (2025).
+\bibitem{codata} CODATA.
+\href{https://physics.nist.gov/cuu/Constants/}{2022 Recommended Values of the Fundamental Physical Constants}. NIST.
+\end{thebibliography}
+\end{document}
