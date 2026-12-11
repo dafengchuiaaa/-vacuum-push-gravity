@@ -15,16 +15,16 @@
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
 > [!IMPORTANT]
-> **能量吸引，空间排斥。** 空间斥力场（能量场）是同一个场。$a$ 是无量纲场负载，$K(a)$ 是无量纲场顺应率，$\gamma_g(a)$ 是有量纲的通用场强。$G(a)=c^2\gamma_g(a)$。对数响应系数 $\mathcal S(a)$ 定义见[现行局域读出](#场强与相对强度的换算)。
+> **能量吸引，空间排斥。** 空间斥力场（能量场）是同一个场。$a_{\rm load}$ 是无量纲场负载，$K(a_{\rm load})$ 是无量纲场顺应率，$\gamma_g(a_{\rm load})$ 是有量纲的通用场强。$G(a_{\rm load})=c^2\gamma_g(a_{\rm load})$。对数响应系数 $\mathcal S(a_{\rm load})$ 定义见[现行局域读出](#场强与相对强度的换算)。
 >
 > $$
 > \Delta E=Mc^2,\qquad
-> |\mathbf g|=\frac{G(a)M}{r^2}
-> =\gamma_g(a)\frac{\Delta E}{r^2},\qquad
-> \gamma_g(a)=\frac{G(a)}{c^2}.
+> |\mathbf g|=\frac{G(a_{\rm load})M}{r^2}
+> =\gamma_g(a_{\rm load})\frac{\Delta E}{r^2},\qquad
+> \gamma_g(a_{\rm load})=\frac{G(a_{\rm load})}{c^2}.
 > $$
 >
-> 点源弱场给出 $\gamma_g=g r^2/\Delta E$，其中 $g=\lVert\mathbf g\rVert$。现行宇宙尺度因子写作 $s=(1+z)^{-1}$，今天为 $s=1$。下文注明历史口径的背景公式仍沿用当时的尺度记号 $a$。历史列车算例也有自己的场强归一化。[历史背景拟合](2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+> 点源弱场给出 $\gamma_g=g r^2/\Delta E$，其中 $g=\lVert\mathbf g\rVert$。宇宙尺度因子写作 $a=(1+z)^{-1}$，今天为 $a=1$。历史列车算例也有自己的场强归一化。[历史背景拟合](2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
 
 > **单位制：** 本页主表默认 $c=\hbar=1$，以能量 GeV 为基准。场强 $[\gamma_g]=\mathrm{GeV}^{-2}$，牛顿耦合 $[G]=\mathrm{GeV}^{-2}$，能量 $[\Delta E]=\mathrm{GeV}$，长度 $[r]=\mathrm{GeV}^{-1}$，加速度 $[\mathbf g]=\mathrm{GeV}$。SI 单位只在需要与观测数据对照时保留。
 
@@ -32,7 +32,7 @@
 
 | 类别 | 主要内容 | 阅读入口 |
 |---|---|---|
-| 变 $G$ 理论主线 | 场负载 $a$、顺应率 $K(a)$、通用场强 $\gamma_g(a)$ 与对数响应 $\mathcal S(a)$ | [局域读出](#场强与相对强度的换算)、[弱场定标](#弱场引力定标) |
+| 变 $G$ 理论主线 | 场负载 $a_{\rm load}$、顺应率 $K(a_{\rm load})$、通用场强 $\gamma_g(a_{\rm load})$ 与对数响应 $\mathcal S(a_{\rm load})$ | [局域读出](#场强与相对强度的换算)、[弱场定标](#弱场引力定标) |
 | 场方程与量纲表 | 变 $G$、规范场、方向场与 GeV 量纲 | [自然单位、变 G 与方向场](unified-field-natural-units.md) |
 | 历史观测对照 | 旧拟合固定 $G=G_0$，其中常数背景采用观测定标的 $\Lambda$；现行背景引力随历元演化 | [README](../README.md)、[背景能量账](2026-12-04-space-field.md) |
 | 既有储能对照 | 有界储能刻度 $K$、$\eta_X=2K$、密度曲线、距离与增长预测；数值结果属于恒定 $G$ 对照 | [有界 $K$](2026-12-06-bounded-k.md) |
@@ -46,7 +46,7 @@
 ## 符号统一约定与核查结论
 
 - **哈勃距离统一为 $D_H=c/H$。** 旧稿的 $R_H$ 只保留在查档列，不再作为现行公式符号；$D_H$ 用于径向 BAO，$D_H(0)=c/H_0$ 用于物理尺度对照。
-- **引力强度按 $G=c^2\gamma_g$ 换算。** 论文的 $G_0$ 为今天的局域参考定标，今天的背景定标记作 $G_{\rm bg}(1)$，其中 $1$ 指 $s=1$。历史背景公式注明使用 $G_0$ 的场合。裸引力耦合 $G_*$ 用于 DEF 支线。
+- **引力强度按 $G=c^2\gamma_g$ 换算。** 论文的 $G_0$ 为今天的局域参考定标，今天的背景定标记作 $G_{\rm bg}(1)$，其中 $1$ 指 $a=1$。历史背景公式注明使用 $G_0$ 的场合。裸引力耦合 $G_*$ 用于 DEF 支线。
 - **$X$ 是储能成分的通用标记。** 常数 $\Lambda$ 对照行满足 $\Omega_{X,0}=\Omega_{\Lambda,0}$、$\varepsilon_X=\varepsilon_\Lambda$；其他行不得作此替换。
 - **共形因子与加速度分开。** 无下标的 $\mathcal A(\chi)$ 是 DEF 共形因子，$\mathcal A_{\rm J}=F_{\rm J}^{-1/2}$ 是 Jordan 共形因子；$\mathcal A_{\rm bg}$、$\mathcal A_{\rm loc}$、$\mathcal A_\Lambda$、$\mathcal A_{\rm push}$ 均为相对加速度或加速度贡献。
 - **量纲核查结果：** 弱场、有界 $K$、GR 背景、距离、增长、球壳与双盘公式的量纲彼此一致；已补全符号表和逐公式字符注释。
@@ -54,12 +54,12 @@
 
 ## 弱场引力定标
 
-**先用能量密度算引力。** 在静态弱场中，从局域总能量密度扣除均匀背景，就得到源的超额能量密度。每条射线的能量柱密度 $\Sigma_E$ 使来自该方向的单位质量推力减弱 $\gamma_g\Sigma_E$。各方向的均匀背景推力相消，剩余贡献相加得到引力加速度。一般历元应写 $\gamma_g(a)$ 与 $G(a)$；本节为紧凑省略宗量，均指同一历元。今天的局域参考定标记作 $G_0$。
+**先用能量密度算引力。** 在静态弱场中，从局域总能量密度扣除均匀背景，就得到源的超额能量密度。每条射线的能量柱密度 $\Sigma_E$ 使来自该方向的单位质量推力减弱 $\gamma_g\Sigma_E$。各方向的均匀背景推力相消，剩余贡献相加得到引力加速度。一般历元应写 $\gamma_g(a_{\rm load})$ 与 $G(a_{\rm load})$；本节为紧凑省略宗量，均指同一历元。今天的局域参考定标记作 $G_0$。
 
 $$
 \begin{aligned}
-\delta\varepsilon(\mathbf y)&=\varepsilon_{\rm tot}(\mathbf y)-\varepsilon_{\rm vac},\\
-\Sigma_E(\mathbf x,\hat{\mathbf n})&=\int_0^\infty \delta\varepsilon(\mathbf x+s\hat{\mathbf n})\,ds,\qquad
+\delta\varepsilon(\mathbf y)&=\varepsilon_{\rm tot}(\mathbf y)-\varepsilon_{\rm bg},\\
+\Sigma_E(\mathbf x,\hat{\mathbf n})&=\int_0^\infty \delta\varepsilon(\mathbf x+\ell\hat{\mathbf n})\,d\ell,\qquad
 \Delta E=\int_{\rm source}\delta\varepsilon\,d^3y,\\
 \mathbf g_{\rm lin}(\mathbf x)&=\gamma_g\int\delta\varepsilon(\mathbf y)
 \frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y\\
@@ -73,8 +73,8 @@ $$
 | 字符 | 含义 | 量纲或单位 |
 |---|---|---|
 | $\mathbf x,\mathbf y$ | 探测器位置、源积分点位置 | GeV⁻¹ |
-| $\hat{\mathbf n},s$ | 从探测器指向源的单位方向、沿射线的距离 | 无量纲、GeV⁻¹ |
-| $\varepsilon_{\rm tot},\varepsilon_{\rm vac},\delta\varepsilon$ | 总能量密度、均匀背景密度、源超额能量密度 | GeV⁴ |
+| $\hat{\mathbf n},\ell$ | 从探测器指向源的单位方向、沿射线的距离 | 无量纲、GeV⁻¹ |
+| $\varepsilon_{\rm tot},\varepsilon_{\rm bg},\delta\varepsilon$ | 总能量密度、均匀背景密度、源超额能量密度 | GeV⁴ |
 | $\Sigma_E$ | 沿射线的能量柱密度 | GeV³ |
 | $\Delta E$ | 源区超额总能量 | GeV |
 | $\mathbf g_{\rm lin}$ | 线性极限引力加速度 | GeV |
@@ -84,12 +84,12 @@ $$
 对近似点源，距离 $r$ 从源中心量起，加速度朝向源。普通砝码的超额能量主要是静质量能 $\Delta E\simeq Mc^2$，因此可用扭秤的 $GM/r^2$ 定标：
 
 $$
-|\mathbf g|\simeq\frac{\gamma_g(a)\Delta E}{r^2}
-=\frac{G(a)\Delta E}{c^2r^2},\qquad
-G(a)=\gamma_g(a)c^2,\qquad \Gamma_{\rm lab}\equiv G_0/c^2\simeq6.71\times10^{-39}\ {\rm GeV}^{-2}.
+|\mathbf g|\simeq\frac{\gamma_g(a_{\rm load})\Delta E}{r^2}
+=\frac{G(a_{\rm load})\Delta E}{c^2r^2},\qquad
+G(a_{\rm load})=\gamma_g(a_{\rm load})c^2,\qquad \Gamma_{\rm lab}\equiv G_0/c^2\simeq6.71\times10^{-39}\ {\rm GeV}^{-2}.
 $$
 
-其中 $r$ 为源心到探测器的距离（GeV⁻¹），$M$ 为普通砝码质量（GeV），$\Delta E\simeq Mc^2$ 为超额能量（GeV）；$|\mathbf g|$ 为加速度幅值（GeV）。由 $|\mathbf g|=\gamma_g(a)\Delta E/r^2$ 可得 $\gamma_g(a)=|\mathbf g|r^2/\Delta E$，单位为 GeV⁻²；$G(a)=\gamma_g(a)c^2$ 在自然单位下与 $\gamma_g(a)$ 同单位、同数值。
+其中 $r$ 为源心到探测器的距离（GeV⁻¹），$M$ 为普通砝码质量（GeV），$\Delta E\simeq Mc^2$ 为超额能量（GeV）；$|\mathbf g|$ 为加速度幅值（GeV）。由 $|\mathbf g|=\gamma_g(a_{\rm load})\Delta E/r^2$ 可得 $\gamma_g(a_{\rm load})=|\mathbf g|r^2/\Delta E$，单位为 GeV⁻²；$G(a_{\rm load})=\gamma_g(a_{\rm load})c^2$ 在自然单位下与 $\gamma_g(a_{\rm load})$ 同单位、同数值。
 
 $G=c^2\gamma_g$ 适用于同一环境。扭秤定标其所处环境的有效场强 $\Gamma_{\rm lab}$。极限场强 $\gamma_{g,0}$ 和今天的背景耦合各需相应定标。
 
@@ -98,23 +98,23 @@ $G=c^2\gamma_g$ 适用于同一环境。扭秤定标其所处环境的有效场�
 在新版稿件的局域候选读出中，用测点加速度大小定义负载，并用顺应率调制通用场强：
 
 $$
-g=\lVert\mathbf g\rVert,\qquad a=\frac{g}{g_{\rm ref}},\qquad
-K(a)=\frac{1}{1+(a/a_K)^{n_K}},\qquad
-\gamma_g(a)=\gamma_{g,0}K(a).
+g=\lVert\mathbf g\rVert,\qquad a_{\rm load}=\frac{g}{g_{\rm ref}},\qquad
+K(a_{\rm load})=\frac{1}{1+(a_{\rm load}/a_K)^{n_K}},\qquad
+\gamma_g(a_{\rm load})=\gamma_{g,0}K(a_{\rm load}).
 $$
 
-$g_{\rm ref}>0$ 为参考加速度，$a_K>0$ 为特征负载，$g_K=a_Kg_{\rm ref}$ 与 $g$ 同量纲。$n_K>0$ 时，有界曲线随 $a>0$ 递减。$a_K$ 处 $K=1/2$，是 $K$ 关于 $\ln a$ 的拐点。$a\to0^+$ 时 $K\to1$，$a\to\infty$ 时 $K\to0$。$\gamma_{g,0}$ 是此局域读出下的低负载极限场强。这组读出关系需要物理定标。历史线性换算 $\gamma_g=a\gamma_{\rm ref}$ 所用的 $a$ 是按场强归一化的状态量。
+$g_{\rm ref}>0$ 为参考加速度，$a_K>0$ 为特征负载，$g_K=a_Kg_{\rm ref}$ 与 $g$ 同量纲。$n_K>0$ 时，有界曲线随 $a_{\rm load}>0$ 递减。$a_K$ 处 $K=1/2$，是 $K$ 关于 $\ln a_{\rm load}$ 的拐点。$a_{\rm load}\to0^+$ 时 $K\to1$，$a_{\rm load}\to\infty$ 时 $K\to0$。$\gamma_{g,0}$ 是此局域读出下的低负载极限场强。这组读出关系需要物理定标。历史线性换算 $\gamma_g=a\gamma_{\rm ref}$ 所用的 $a$ 是按场强归一化的状态量。
 
-对与 $a/K(a)$ 成正比的正驱动，固定 $a_K,n_K$，对数响应为
+对与 $a_{\rm load}/K(a_{\rm load})$ 成正比的正驱动，固定 $a_K,n_K$，对数响应为
 
 $$
-\mathcal S(a)=\left[\frac{d\ln[a/K(a)]}{d\ln a}\right]^{-1}
-=\frac{1}{1+n_K[1-K(a)]}.
+\mathcal S(a_{\rm load})=\left[\frac{d\ln[a_{\rm load}/K(a_{\rm load})]}{d\ln a_{\rm load}}\right]^{-1}
+=\frac{1}{1+n_K[1-K(a_{\rm load})]}.
 $$
 
 从低负载到高负载，$\mathcal S$ 分别趋于 $1$ 与 $(1+n_K)^{-1}$，在 $K=1/2$ 处取 $(1+n_K/2)^{-1}$。
 
-背景定标用 $G_{\rm bg}(s)=c^2\gamma_{g,\rm bg}(s)$，相对值用 $G_{\rm bg}(s)/G_{\rm bg}(1)$。若在背景支采用同形的顺应率候选曲线，可写 $K_z(z)=[1+((1+z_K)/(1+z))^{n_z}]^{-1}$，其中 $z_K,n_z$ 属于背景支。用局域读出校准背景演化需要给出两支的匹配关系。
+背景定标用 $G_{\rm bg}(a)=c^2\gamma_{g,\rm bg}(a)$，相对值用 $G_{\rm bg}(a)/G_{\rm bg}(1)$。若在背景支采用同形的顺应率候选曲线，可写 $K_z(z)=[1+((1+z_K)/(1+z))^{n_z}]^{-1}$，其中 $z_K,n_z$ 属于背景支。用局域读出校准背景演化需要给出两支的匹配关系。
 
 ### 从能量输入预测力的变化
 
@@ -122,15 +122,15 @@ $$
 
 $$
 1+\frac{\Delta E}{E_1}
-=x\,\frac{1+(x a_1/a_K)^{n_K}}{1+(a_1/a_K)^{n_K}},
+=x\,\frac{1+(x a_{{\rm load},1}/a_K)^{n_K}}{1+(a_{{\rm load},1}/a_K)^{n_K}},
 \qquad F_{r,2}-F_{r,1}=(x-1)F_{r,1}.
 $$
 
-此式消去 $\gamma_{g,0}$。给定初态及预先确定的 $a_K,n_K$，正支上的 $x$ 唯一。小输入时 $x-1\simeq\mathcal S(a_1)\Delta E/E_1$。例如取 $a_1=a_K$、$n_K=1$，当源超额能量翻倍时 $x=(\sqrt{17}-1)/2\simeq1.562$。这是给定参数的单极预测。
+此式消去 $\gamma_{g,0}$。给定初态及预先确定的 $a_K,n_K$，正支上的 $x$ 唯一。小输入时 $x-1\simeq\mathcal S(a_{{\rm load},1})\Delta E/E_1$。例如取 $a_{{\rm load},1}=a_K$、$n_K=1$，当源超额能量翻倍时 $x=(\sqrt{17}-1)/2\simeq1.562$。这是给定参数的单极预测。
 
 ## 有界剩余强度与密度峰
 
-本节记录历史背景拟合。此处 $a$ 指宇宙尺度因子 $s=(1+z)^{-1}$，今天 $s=1$。曲线用 $K$ 表示有界储能刻度，拟合的尺度 $a_K$ 满足 $K(a_K)=1/2$，$n_K$ 控制变化快慢。
+本节记录历史背景拟合。宇宙尺度因子为 $a=(1+z)^{-1}$，今天 $a=1$。曲线用 $K$ 表示有界储能刻度，拟合的尺度 $a_K$ 满足 $K(a_K)=1/2$，$n_K$ 控制变化快慢。
 
 $$
 \begin{gathered}
@@ -235,7 +235,7 @@ $$
 
 本式 $G$ 为 GeV⁻²，$\varepsilon_{\rm tot}$ 为 GeV⁴，$c=1$，右侧为 GeV²，与 $H^2$ 一致。
 
-这是均匀宇宙的 GR 背景方程。原始引力能量积分用于局域弱场。中间的联系由背景动力学给出。局域换算 $G(a)=c^2\gamma_g(a)$ 保留同一历元的引力响应。[GR 背景与共动能量账](2026-12-04-space-field.md)
+这是均匀宇宙的 GR 背景方程。原始引力能量积分用于局域弱场。中间的联系由背景动力学给出。局域换算 $G(a_{\rm load})=c^2\gamma_g(a_{\rm load})$ 保留同一历元的引力响应。[GR 背景与共动能量账](2026-12-04-space-field.md)
 
 ## 观测接口通用关系
 
@@ -428,18 +428,18 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 
 | 统一符号 | 含义 | 自然单位（$c=\hbar=1$） | 旧稿查档 |
 |---|---|---|---|
-| $s,z,t,H,H_0,E,q$ | 宇宙尺度因子、红移、宇宙时、哈勃率、今天的哈勃率、无量纲哈勃率、减速参数 | $s,z,E,q$ 无量纲；$t$ 为 GeV⁻¹；$H,H_0$ 为 GeV | 历史背景公式以 $a$ 写尺度因子 $s$ |
-| $a,a_K,n_K$ | 无量纲场负载、半顺应率负载、顺应率曲线指数 | 无量纲 | 局域候选读出 $a=g/g_{\rm ref}$ |
-| $K(a),\mathcal S(a)$ | 场顺应率、对数响应系数 | 无量纲 | $\mathcal S$ 与历史背景密度形状 $S$ 用不同符号 |
+| $a,z,t,H,H_0,E,q$ | 宇宙尺度因子、红移、宇宙时、哈勃率、今天的哈勃率、无量纲哈勃率、减速参数 | $a,z,E,q$ 无量纲；$t$ 为 GeV⁻¹；$H,H_0$ 为 GeV | 上一版正文以 $s$ 写尺度因子 |
+| $a_{\rm load},a_K,n_K$ | 无量纲场负载、半顺应率负载、顺应率曲线指数 | 无量纲 | 旧稿以 $a$ 写局域负载 |
+| $K(a_{\rm load}),\mathcal S(a_{\rm load})$ | 场顺应率、对数响应系数 | 无量纲 | $\mathcal S$ 与历史背景密度形状 $S$ 用不同符号 |
 | $g_{\rm ref},g_K$ | 参考加速度、半顺应率加速度 | GeV | $g_K=a_Kg_{\rm ref}$ |
 | $K_z(z),z_K,n_z$ | 背景候选顺应率、半顺应率红移、背景曲线指数 | 无量纲 | 背景支独立定标 |
-| $G_0,G_{\rm bg}(1),\bar G(s),c,\Lambda$ | 今日局域参考引力强度、今日背景引力强度、相对背景引力强度、光速、宇宙学常数 | $G_0,G_{\rm bg}(1)$ 为 GeV⁻²；$\bar G(s)$ 无量纲；$c=1$；$\Lambda$ 为 GeV² | 历史背景对照也有以 $G_0$ 记背景今值的写法 |
-| $\gamma_g(a),\gamma_{g,0},\Gamma_{\rm lab},G(a)$ | 通用场强、候选局域极限场强、实验室读出、局域引力强度 | 自然单位下均为 GeV⁻²；$G(a)=c^2\gamma_g(a)$ | 极限场强与实验室定标的含义不同 |
+| $G_0,G_{\rm bg}(1),\bar G(a),c,\Lambda$ | 今日局域参考引力强度、今日背景引力强度、相对背景引力强度、光速、宇宙学常数 | $G_0,G_{\rm bg}(1)$ 为 GeV⁻²；$\bar G(a)$ 无量纲；$c=1$；$\Lambda$ 为 GeV² | 历史背景对照也有以 $G_0$ 记背景今值的写法 |
+| $\gamma_g(a_{\rm load}),\gamma_{g,0},\Gamma_{\rm lab},G(a_{\rm load})$ | 通用场强、候选局域极限场强、实验室读出、局域引力强度 | 自然单位下均为 GeV⁻²；$G(a_{\rm load})=c^2\gamma_g(a_{\rm load})$ | 极限场强与实验室定标的含义不同 |
 | $S(a),R_X(a)$ | BAO 历史对照中的平直背景密度形状、储能密度比 | 均为无量纲；$S(a)=\Omega_{m,0}a^{-3}+\Omega_{X,0}R_X(a)$ | $S(a)$ 不与增长因子 $D$ 或曲率函数 $S_k$ 混用；三者分别由参数、下标区分 |
 | $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度、质量密度或质量当量密度、压强、状态方程参数 | $\varepsilon_i,\rho_i,p_i$ 为 GeV⁴；$w_i$ 无量纲 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
 | $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度、源的超额总能量 | GeV⁴、GeV⁴、GeV | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
 | $\varepsilon_X,U,U_{\max},V,V_0,M_X,U_{\rm tot}$ | 旧储能对照中的能量密度、实际储能、容量上限、共动区域物理体积、今天体积、储能质量当量、总储能 | GeV⁴、GeV、GeV、GeV⁻³、GeV⁻³、GeV、GeV | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$；$U_{\max}$ 只指上限，不是实际值 |
-| $\varepsilon_{\rm vac},\varepsilon_\Lambda$ | 局部推力假设的背景真空能密度、GR 常数项等效能量密度 | 均为 GeV⁴ | $u_0$；两者相等需要额外引力化条件 |
+| $\varepsilon_{\rm bg},\varepsilon_\Lambda$ | 局域参考背景能量密度、宇宙学常数对应的能量密度 | 均为 GeV⁴ | 弱场原稿以 $\varepsilon_{\rm vac}$ 或 $u_0$ 记局域参考背景 |
 | $\Omega_i(a),\Omega_{i,0},\omega_i,h$ | 历元密度占比、当前占比、物理密度参数、无量纲哈勃常数 | 均为无量纲 | $\Omega_m,\Omega_{m0},\Omega_{X0},\Omega_k$ 在拟合表常写作今值 |
 | $\mathcal A_{\rm bg},\mathcal A_{\rm loc},\mathcal A_\Lambda$ | 平均净相对加速度、局部相对加速度、宇宙学常数贡献 | 均为 GeV² | $A,A_{\rm net},k_0$ |
 | $K,\eta_X,\alpha_X,a_K,z_K,n_K,x,x_K$（历史储能） | 有界储能刻度、储能对数体积斜率、密度对数体积斜率、半值尺度、半值红移、演化指数、对数尺度因子、半值对数尺度 | 无量纲 | 此处 $a_K,n_K$ 属于历史背景计算 |
@@ -451,7 +451,7 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 | $R,R_{\rm h},\mathcal C,M_{\rm MS},v_R,B_R,V_{\rm geom},\varepsilon_{\rm BH,inc}$ | 面积半径、边缘面半径、紧致度、球内质量、径向速度、径向导数、几何体积、临界能量微商 | GeV⁻¹、GeV⁻¹、无量纲、GeV、无量纲、无量纲、GeV⁻³、GeV⁴ | 球壳原用 $R,R_h,C,M,v,B$；能量微商原为 $\varepsilon_{\rm 尺度}$ |
 | $\mathcal R,\mathcal A,\mathcal A_{\rm J}$ | Ricci 标量、DEF 共形因子、Jordan 共形因子 | $\mathcal R$ 为 GeV²；$\mathcal A,\mathcal A_{\rm J}$ 无量纲 | $R,A$；共形因子不作加速度 |
 
-[PDG 天体物理常数与参数](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-astrophysical-constants.pdf) · [Planck 2018 参数论文](https://doi.org/10.1051/0004-6361/201833910)
+[PDG 宇宙学参数](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-cosmological-parameters.pdf) · [PDG 天体物理常数与参数](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-astrophysical-constants.pdf) · [Planck 2018 参数论文](https://doi.org/10.1051/0004-6361/201833910)
 
 ## 附录：历史模型与文献对照
 
@@ -555,7 +555,7 @@ $$
 
 $$
 \begin{gathered}
-\Sigma_E(\mathbf x,\hat{\mathbf n})=\int_0^\infty\delta\varepsilon(\mathbf x+s\hat{\mathbf n})\,ds,\quad
+\Sigma_E(\mathbf x,\hat{\mathbf n})=\int_0^\infty\delta\varepsilon(\mathbf x+\ell\hat{\mathbf n})\,d\ell,\quad
 \Sigma_m=\Sigma_E/c^2,\quad \kappa_m=\kappa_Ec^2,\\
 da_{\rm dir}/d\Sigma_E=-\kappa_Ea_{\rm dir},\quad
 a_{\rm dir}=a_{\rm dir,0}e^{-\kappa_E\Sigma_E}=a_{\rm dir,0}e^{-\kappa_m\Sigma_m},\\

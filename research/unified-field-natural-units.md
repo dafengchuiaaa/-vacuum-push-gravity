@@ -52,21 +52,21 @@ $\psi_i$ 为费米子场，$\Gamma$ 表示双线性的矩阵结构及相应指�
 
 $$
 \begin{aligned}
-\mathbf g_{\rm lin}(\mathbf x)&=\gamma_g(a)\int
+\mathbf g_{\rm lin}(\mathbf x)&=\gamma_g(a_{\rm load})\int
 \delta\varepsilon(\mathbf y)\frac{\mathbf y-\mathbf x}{|\mathbf y-\mathbf x|^3}\,d^3y,\\
 \Delta E&=\int_{\rm source}\delta\varepsilon\,d^3y,\qquad
-|\mathbf g|\simeq\frac{\gamma_g(a)\Delta E}{r^2},\qquad G(a)=c^2\gamma_g(a),\\
+|\mathbf g|\simeq\frac{\gamma_g(a_{\rm load})\Delta E}{r^2},\qquad G(a_{\rm load})=c^2\gamma_g(a_{\rm load}),\\
 \int_{1/2}^K\frac{du}{u(1-u)}&=\ln\frac{K}{1-K},\qquad
-\ln\frac{1-K}{K}=n_K\ln\frac{a}{a_K},\qquad
-K(a)=\frac{1}{1+(a/a_K)^{n_K}} .
+\ln\frac{1-K}{K}=n_K\ln\frac{a_{\rm load}}{a_K},\qquad
+K(a_{\rm load})=\frac{1}{1+(a_{\rm load}/a_K)^{n_K}} .
 \end{aligned}
 $$
 
-$\mathbf x$、$\mathbf y$ 分别为测点和源积分点，$r$ 为点源近似下的源心距离。$a$ 为无量纲场负载，$\gamma_g$ 为有量纲通用场强，$K(a)$ 为无量纲场顺应率。$a_K$ 对应 $K=1/2$ 的位置，$n_K>0$ 为对数赔率曲线的斜率。在局域候选读出中，$a=g/g_{\rm ref}$、$\gamma_g(a)=\gamma_{g,0}K(a)$，其中 $g=\lVert\mathbf g\rVert$，$g_K=a_Kg_{\rm ref}$，$\gamma_{g,0}$ 为低负载极限场强。积分式可在给定测点使用其通用场强。空间变化的耦合与标量势的相容性需按方向场方程检验。[现行符号与弱场定标](model-symbols.md#场强与相对强度的换算)
+$\mathbf x$、$\mathbf y$ 分别为测点和源积分点，$r$ 为点源近似下的源心距离。$a_{\rm load}$ 为无量纲场负载，$\gamma_g$ 为有量纲通用场强，$K(a_{\rm load})$ 为无量纲场顺应率。$a_K$ 对应 $K=1/2$ 的位置，$n_K>0$ 为对数赔率曲线的斜率。在局域候选读出中，$a_{\rm load}=g/g_{\rm ref}$、$\gamma_g(a_{\rm load})=\gamma_{g,0}K(a_{\rm load})$，其中 $g=\lVert\mathbf g\rVert$，$g_K=a_Kg_{\rm ref}$，$\gamma_{g,0}$ 为低负载极限场强。积分式可在给定测点使用其通用场强。空间变化的耦合与标量势的相容性需按方向场方程检验。[现行符号与弱场定标](model-symbols.md#场强与相对强度的换算)
 
-在该静态弱场源项的建模口径下，$\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm bg}$ 是扣除均匀背景之后的超额能量密度，$\Sigma_E=\int\delta\varepsilon\,d\ell$ 是沿视线的能量柱密度。这里的 $\varepsilon_{\rm bg}$ 指所选局域参考背景，仓库弱场原式用 $\varepsilon_{\rm vac}$ 记这项。积分中的核为 $\mathrm{GeV}^2$，体积元为 $\mathrm{GeV}^{-3}$，乘上能量密度与场强后的加速度为 $\mathrm{GeV}$。完整的相对论性引力响应需计入能流和应力。
+在该静态弱场源项的建模口径下，$\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm bg}$ 是扣除均匀背景之后的超额能量密度，$\Sigma_E=\int\delta\varepsilon\,d\ell$ 是沿视线的能量柱密度。$\varepsilon_{\rm bg}$ 指所选局域参考背景。积分中的核为 $\mathrm{GeV}^2$，体积元为 $\mathrm{GeV}^{-3}$，乘上能量密度与场强后的加速度为 $\mathrm{GeV}$。完整的相对论性引力响应需计入能流和应力。
 
-与 $a/K(a)$ 成正比的正驱动有对数响应 $\mathcal S(a)=[1+n_K(1-K(a))]^{-1}$。单一紧致源主导时，它等于加速度大小对源超额能量的对数斜率，取导时固定源距和曲线参数。有限能量输入的力预测见[两态力律取比](model-symbols.md#从能量输入预测力的变化)。
+与 $a_{\rm load}/K(a_{\rm load})$ 成正比的正驱动有对数响应 $\mathcal S(a_{\rm load})=[1+n_K(1-K(a_{\rm load}))]^{-1}$。单一紧致源主导时，它等于加速度大小对源超额能量的对数斜率，取导时固定源距和曲线参数。有限能量输入的力预测见[两态力律取比](model-symbols.md#从能量输入预测力的变化)。
 
 ### 由总能动张量读取弱场源
 
@@ -78,7 +78,7 @@ $$
 &=\sum_\alpha\left[\varepsilon_\alpha-\varepsilon_{\alpha,\rm bg}\right],
 \qquad \varepsilon_{\rm tot}=T_{\rm tot}^{00},\\
 E_{\rm ex}&=\int_V \delta\varepsilon\,d^3x,
-\qquad g_r=-\frac{\gamma_g(a)E_{\rm ex}}{r^2}.
+\qquad g_r=-\frac{\gamma_g(a_{\rm load})E_{\rm ex}}{r^2}.
 \end{aligned}
 $$
 
@@ -86,14 +86,14 @@ $\alpha$ 标记规范场、标量场、物质及相互作用等互不重复的�
 
 ### （5）宇宙背景
 
-本文用 $s=(1+z)^{-1}$ 表示宇宙尺度因子，今天为 $s=1$。总能量密度 $\varepsilon_{\rm tot}(s)$ 按共动观测者所测物理体积计算。采用原稿给出的候选平直背景关系，可写成
+本文用 $a=(1+z)^{-1}$ 表示宇宙尺度因子，今天为 $a=1$。总能量密度 $\varepsilon_{\rm tot}(a)$ 按共动观测者所测物理体积计算。采用原稿给出的候选平直背景关系，可写成
 
 $$
-H^2(s)=\frac{8\pi}{3}\gamma_{g,\rm bg}(s)\varepsilon_{\rm tot}(s),
+H^2(a)=\frac{8\pi}{3}\gamma_{g,\rm bg}(a)\varepsilon_{\rm tot}(a),
 \qquad
-E_H^2(s)\equiv\frac{H^2(s)}{H_0^2}
-=\frac{\gamma_{g,\rm bg}(s)}{\gamma_{g,\rm bg}(1)}
-\frac{\varepsilon_{\rm tot}(s)}{\varepsilon_{\rm tot}(1)} .
+E_H^2(a)\equiv\frac{H^2(a)}{H_0^2}
+=\frac{\gamma_{g,\rm bg}(a)}{\gamma_{g,\rm bg}(1)}
+\frac{\varepsilon_{\rm tot}(a)}{\varepsilon_{\rm tot}(1)} .
 $$
 
 $H$ 为哈勃率，$H_0=H(1)$，$E_H$ 为归一化哈勃率。这是候选背景闭合式的归一化关系。场强是随系统状态变化的变量；背景计算需明确其演化关系与定标。从（1）的变曲率耦合作用量得到平直均匀背景方程时，$3M_{\rm eff}^2H^2=T_{00}-3H\,d(M_{\rm eff}^2)/dt$。若要将上面的简式作为该作用量的预测，须用完整的能动张量与能量联立关系说明曲率系数的导数项如何计入。共用一份总能量账本身不决定背景耦合与曲率耦合的关系；匹配时不预设两者相同或不同。
@@ -106,7 +106,7 @@ $H$ 为哈勃率，$H_0=H(1)$，$E_H$ 为归一化哈勃率。这是候选背景
 
 $$
 \mathbf g=-\nabla\Phi_g,\qquad
-\nabla^2\Phi_g=4\pi\gamma_g(a)\,\delta\varepsilon,\qquad [\Phi_g]=1 .
+\nabla^2\Phi_g=4\pi\gamma_g(a_{\rm load})\,\delta\varepsilon,\qquad [\Phi_g]=1 .
 $$
 
 空间坐标以 $\mathrm{GeV}^{-1}$ 计，$\partial_i$ 以 $\mathrm{GeV}$ 计。梯度给出局部变化方向，拉普拉斯与 $\gamma_g\delta\varepsilon$ 均为 $\mathrm{GeV}^2$。势形式要求加速度可由标量势描述。
@@ -154,10 +154,10 @@ $$
 | --- | --- |
 | $\mathrm{GeV}^4$ | 拉格朗日密度 $\mathcal L$、能量密度 $\varepsilon,\delta\varepsilon$、标量势 $\mathcal V$、压强 $p$、能动张量 $T_{\mu\nu}$ |
 | $\mathrm{GeV}^3$ | 能量柱密度 $\Sigma_E$、粒子数密度 $n_i$、规范电荷流 $J^\mu$、费米子双线性 $\bar\psi\psi$ |
-| $\mathrm{GeV}^2$ | 曲率 $R$、爱因斯坦张量 $\mathcal G_{\mu\nu}$、规范场强 $F_{\mu\nu}^A$、能标平方 $M_{\rm eff}^2,v_0^2$、相对加速度 $\ddot s/s$ 或单位长度的潮汐加速度 |
+| $\mathrm{GeV}^2$ | 曲率 $R$、爱因斯坦张量 $\mathcal G_{\mu\nu}$、规范场强 $F_{\mu\nu}^A$、能标平方 $M_{\rm eff}^2,v_0^2$、相对加速度 $\ddot a/a$ 或单位长度的潮汐加速度 |
 | $\mathrm{GeV}^{3/2}$ | 正则归一化费米子场 $\psi$ |
 | $\mathrm{GeV}$ | 能量 $E,\Delta E,U$、质量 $M,m_{\rm H},M_{X,Y}$、正则场 $A_\mu^A,\phi,\Phi$、导数 $\partial_\mu$、加速度 $\mathbf g$、哈勃率 $H,H_0$ |
-| $1$ | 作用量 $S_{\rm act}$、粒子数 $N_i$、度规 $g_{\mu\nu}$、弱场势 $\Phi_g$、$a,K,n_K,s,z,E_H$及各无量纲耦合 |
+| $1$ | 作用量 $S_{\rm act}$、粒子数 $N_i$、度规 $g_{\mu\nu}$、弱场势 $\Phi_g$、$a_{\rm load},K,n_K,a,z,E_H$及各无量纲耦合 |
 | $\mathrm{GeV}^{-1}$ | 长度 $r,\ell$、物理坐标 $\mathbf x,\mathbf y$、时间 $t$、寿命 $\tau_p$ |
 | $\mathrm{GeV}^{-2}$ | 引力耦合 $G,G_0,G_{\mathcal R}$、通用场强 $\gamma_g$、极限场强 $\gamma_{g,0}$、方向响应 $\gamma_g^{ij}$、接触耦合 $G_F,C_{\rm eff}$ |
 | $\mathrm{GeV}^{-3}$ | 空间体积 $V$、参考体积 $V_0$ 与体积元 $d^3y$ |

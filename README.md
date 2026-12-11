@@ -21,33 +21,33 @@
 
 | 符号 | 含义 |
 |---|---|
-| $a$ | 无量纲场负载。局域候选读出取 $a=g/g_{\rm ref}$，其中 $g=\lVert\mathbf g\rVert$ 为测点加速度大小 |
-| $K(a)$ | 无量纲场顺应率，取值 $0<K<1$ |
-| $\gamma_g(a)$ | 有量纲的通用场强，满足 $G(a)=c^2\gamma_g(a)$ |
-| $\mathcal S(a)$ | 无量纲对数响应系数，表示驱动的相对变化传递到负载的比例 |
+| $a_{\rm load}$ | 无量纲场负载。局域候选读出取 $a_{\rm load}=g/g_{\rm ref}$，其中 $g=\lVert\mathbf g\rVert$ 为测点加速度大小 |
+| $K(a_{\rm load})$ | 无量纲场顺应率，取值 $0<K<1$ |
+| $\gamma_g(a_{\rm load})$ | 有量纲的通用场强，满足 $G(a_{\rm load})=c^2\gamma_g(a_{\rm load})$ |
+| $\mathcal S(a_{\rm load})$ | 无量纲对数响应系数，表示驱动的相对变化传递到负载的比例 |
 
-在 $a>0$、$a_K>0$、$n_K>0$ 的支上，
-
-$$
-K(a)=\frac{1}{1+(a/a_K)^{n_K}},\qquad
-\frac{dK}{d\ln a}=-n_KK(1-K).
-$$
-
-$a=a_K$ 时 $K=1/2$，对应顺应率在 $\ln a$ 坐标上的拐点。场负载的正支允许 $a>1$。在采用 $\gamma_g(a)=\gamma_{g,0}K(a)$ 的局域候选关系时，若正驱动与 $a/K(a)$ 成正比，则
+在 $a_{\rm load}>0$、$a_K>0$、$n_K>0$ 的支上，
 
 $$
-\mathcal S(a)=\left[\frac{d\ln[a/K(a)]}{d\ln a}\right]^{-1}
-=\frac{1}{1+n_K[1-K(a)]}.
+K(a_{\rm load})=\frac{1}{1+(a_{\rm load}/a_K)^{n_K}},\qquad
+\frac{dK}{d\ln a_{\rm load}}=-n_KK(1-K).
 $$
 
-这里 $\gamma_{g,0}$ 为低负载极限场强。宇宙尺度因子写作 $s=(1+z)^{-1}$。背景耦合和局域读出分别定标，历史储能拟合有自己的尺度约定。[现行符号与定标](research/model-symbols.md#场强与相对强度的换算) · [历史有界 K 拟合](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
+$a_{\rm load}=a_K$ 时 $K=1/2$，对应顺应率在 $\ln a_{\rm load}$ 坐标上的拐点。场负载的正支允许 $a_{\rm load}>1$。在采用 $\gamma_g(a_{\rm load})=\gamma_{g,0}K(a_{\rm load})$ 的局域候选关系时，若正驱动与 $a_{\rm load}/K(a_{\rm load})$ 成正比，则
+
+$$
+\mathcal S(a_{\rm load})=\left[\frac{d\ln[a_{\rm load}/K(a_{\rm load})]}{d\ln a_{\rm load}}\right]^{-1}
+=\frac{1}{1+n_K[1-K(a_{\rm load})]}.
+$$
+
+这里 $\gamma_{g,0}$ 为低负载极限场强。宇宙尺度因子写作 $a=(1+z)^{-1}$。背景耦合和局域读出分别定标，历史储能拟合有自己的尺度约定。[现行符号与定标](research/model-symbols.md#场强与相对强度的换算) · [历史有界 K 拟合](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
 
 ### 弱场引力与场强换算
 
 ```math
 \Delta E=Mc^2,\qquad
-|\mathbf g|=\frac{G(a)M}{r^2}=\frac{\gamma_g(a)\Delta E}{r^2},\qquad
-\gamma_g(a)=\frac{G(a)}{c^2}.
+|\mathbf g|=\frac{G(a_{\rm load})M}{r^2}=\frac{\gamma_g(a_{\rm load})\Delta E}{r^2},\qquad
+\gamma_g(a_{\rm load})=\frac{G(a_{\rm load})}{c^2}.
 ```
 
 ## 弱场引力与高能粒子场
@@ -63,7 +63,7 @@ $$
 | 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
-| 变 $G$ 主线 | 场负载 $a$、场顺应率 $K(a)$、通用场强 $\gamma_g(a)$ 与对数响应 $\mathcal S(a)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
+| 变 $G$ 主线 | 场负载 $a_{\rm load}$、场顺应率 $K(a_{\rm load})$、通用场强 $\gamma_g(a_{\rm load})$ 与对数响应 $\mathcal S(a_{\rm load})$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
 | 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
 | 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
 | $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
@@ -90,7 +90,7 @@ $$
 
 ### 宇宙学观测对照与定标
 
-历史距离对照固定 $G=G_0$，其常数背景采用观测定标的 $\Lambda$。后来的晚期距离、增长和早期热史试算采用了已撤回的场强换算，结果留在提交历史。现行背景保留 $G_{\rm bg}(s)=c^2\gamma_{g,\rm bg}(s)$。
+历史距离对照固定 $G=G_0$，其常数背景采用观测定标的 $\Lambda$。后来的晚期距离、增长和早期热史试算采用了已撤回的场强换算，结果留在提交历史。现行背景保留 $G_{\rm bg}(a)=c^2\gamma_{g,\rm bg}(a)$。
 
 ### 中子星支线 v2.2：有质量 DEF 的最小作用量
 
