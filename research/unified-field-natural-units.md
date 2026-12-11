@@ -1,6 +1,6 @@
-# 大一统公式总表：自然单位、变 G 与方向场
+# 场方程与量纲表
 
-以 $c=\hbar=k_B=1$、能量单位 $\mathrm{GeV}$ 书写空间推力引力、热力学与热辐射、超高能规范场与对称性破缺。三类公式共用量纲与能量密度记账口径。统一动力学的检验还需要给定耦合、场方程和观测定标。
+用 $c=\hbar=1$、能量单位 $\mathrm{GeV}$ 记录空间推力模型的弱场引力和方向响应，以及候选规范场与标量场作用量。曲率耦合和局域引力的匹配有待求解。
 
 ## 一、作用量与候选耦合
 
@@ -46,7 +46,7 @@ $$
 
 $\psi_i$ 为费米子场，$\Gamma$ 表示双线性的矩阵结构及相应指标缩并。$G_F$ 是费米常数。远低于重媒介质量 $M_{X,Y}$ 时，可用质量维数为六的算符描述其低能效应，$C_{\rm eff}$ 具有 $M_{X,Y}^{-2}$ 的量纲，并含实际耦合与匹配系数。
 
-## 二、引力源、热辐射与背景能量账
+## 二、引力源与宇宙背景
 
 ### （4）弱场引力与有界 K
 
@@ -64,11 +64,11 @@ $$
 
 $\mathbf x$、$\mathbf y$ 分别为测点和源积分点，$r$ 为点源近似下的源心距离。$a$ 为无量纲场负载，$\gamma_g$ 为有量纲通用场强，$K(a)$ 为无量纲场顺应率。$a_K$ 对应 $K=1/2$ 的位置，$n_K>0$ 为对数赔率曲线的斜率。在局域候选读出中，$a=g/g_{\rm ref}$、$\gamma_g(a)=\gamma_{g,0}K(a)$，其中 $g=\lVert\mathbf g\rVert$，$g_K=a_Kg_{\rm ref}$，$\gamma_{g,0}$ 为低负载极限场强。积分式可在给定测点使用其通用场强。空间变化的耦合与标量势的相容性需按方向场方程检验。[现行符号与弱场定标](model-symbols.md#场强与相对强度的换算)
 
-在该静态弱场源项的建模口径下，$\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm bg}$ 是扣除均匀背景之后的超额能量密度，$\Sigma_E=\int\delta\varepsilon\,d\ell$ 是沿视线的能量柱密度。这里的 $\varepsilon_{\rm bg}$ 指所选局域参考背景，仓库弱场原式用 $\varepsilon_{\rm vac}$ 记这项。静质量、热能与场势能可按超额能量记账。积分中的核为 $\mathrm{GeV}^2$，体积元为 $\mathrm{GeV}^{-3}$，乘上能量密度与场强后的加速度为 $\mathrm{GeV}$。相对论性热源、能流或应力的完整引力响应需要能动张量。
+在该静态弱场源项的建模口径下，$\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm bg}$ 是扣除均匀背景之后的超额能量密度，$\Sigma_E=\int\delta\varepsilon\,d\ell$ 是沿视线的能量柱密度。这里的 $\varepsilon_{\rm bg}$ 指所选局域参考背景，仓库弱场原式用 $\varepsilon_{\rm vac}$ 记这项。积分中的核为 $\mathrm{GeV}^2$，体积元为 $\mathrm{GeV}^{-3}$，乘上能量密度与场强后的加速度为 $\mathrm{GeV}$。完整的相对论性引力响应需计入能流和应力。
 
 与 $a/K(a)$ 成正比的正驱动有对数响应 $\mathcal S(a)=[1+n_K(1-K(a))]^{-1}$。单一紧致源主导时，它等于加速度大小对源超额能量的对数斜率，取导时固定源距和曲线参数。有限能量输入的力预测见[两态力律取比](model-symbols.md#从能量输入预测力的变化)。
 
-### 热场和高能粒子场的共同能量源
+### 由总能动张量读取弱场源
 
 对同一源区，在同一局域正交标架和参考背景下取超额能量密度。按互不重复的贡献拆分总能动张量，再代入空间斥力场（能量场）的静态弱场源项：
 
@@ -82,35 +82,11 @@ E_{\rm ex}&=\int_V \delta\varepsilon\,d^3x,
 \end{aligned}
 $$
 
-$\alpha$ 可包含热内能、规范场、标量场、物质和相互作用。已计入热能的粒子或辐射在总能量中只计一次。热场与高能粒子场由此进入同一个引力源项。在局域乘法读出中，同一测点的各项共用由测点负载确定的通用场强。直接热力加速度和规范力分别依赖各自的动力学；相对论性应力、能流与曲率响应需使用其完整场方程。
+$\alpha$ 标记规范场、标量场、物质及相互作用等互不重复的能量贡献。在局域乘法读出中，测点负载决定该测点采用的通用场强。直接作用于带荷粒子的规范力由粒子的规范荷与相应耦合决定。[超高能粒子场](ultrahigh-energy-field.md)
 
-[热力学与热场](thermal-research.md) · [超高能粒子场与引力耦合](ultrahigh-energy-field.md) · [高能数值算例](ultrahigh-energy-benchmarks.md)
+### （5）宇宙背景
 
-### （5）平衡热辐射与第一定律
-
-$$
-\begin{aligned}
-\varepsilon_{\rm th}&=\frac{\pi^2}{30}g_*T^4,\qquad
-p_{\rm th}=\frac{\varepsilon_{\rm th}}{3},\\
-n_{\rm th}&=\frac{\zeta(3)}{\pi^2}g_{*n}T^3,\qquad
-s_{\rm th}=\frac{2\pi^2}{45}g_{*s}T^3,\\
-Ts_{\rm th}&=\varepsilon_{\rm th}+p_{\rm th}-\sum_i\mu_i n_i,\qquad
-\beta=\frac1T,\qquad dU=T\,dS-p\,dV+\sum_i\mu_i\,dN_i .
-\end{aligned}
-$$
-
-$T$ 是温度，$g_*,g_{*n},g_{*s}$ 分别计能量、粒子数和熵的有效自由度。前三类密度的幂律系数适用于化学势可忽略的热平衡超相对论组分。$\beta$ 是逆温度，也是热平衡配分函数的虚时间周期。$U,S,V$ 为内能、熵和物理体积，$\mu_i,n_i,N_i$ 为第 $i$ 种成分的化学势、数密度和粒子数。热密度与相变能量密度都用 $\mathrm{GeV}^4$；相变潜热的数值须按相变热力学确定。[热力学与热场研究](thermal-research.md)
-
-### （6）宇宙背景
-
-本文用 $s=(1+z)^{-1}$ 表示宇宙尺度因子，今天为 $s=1$。在共动观测者系中按物理体积记能量密度，成分的划分须避免重复计入热能或真空势能。
-
-$$
-\varepsilon_{\rm tot}(s)=\varepsilon_{\rm m}(s)+\varepsilon_{\rm th}(s)
-+\varepsilon_X(s)+\varepsilon_{\rm vac}(s).
-$$
-
-各项依次为物质、热辐射、储能和真空能量密度。若采用原稿给出的平直背景关系，可写成
+本文用 $s=(1+z)^{-1}$ 表示宇宙尺度因子，今天为 $s=1$。总能量密度 $\varepsilon_{\rm tot}(s)$ 按共动观测者所测物理体积计算。采用原稿给出的候选平直背景关系，可写成
 
 $$
 H^2(s)=\frac{8\pi}{3}\gamma_{g,\rm bg}(s)\varepsilon_{\rm tot}(s),
@@ -124,7 +100,7 @@ $H$ 为哈勃率，$H_0=H(1)$，$E_H$ 为归一化哈勃率。这是候选背景
 
 ## 三、方向场的三个层级
 
-### （7）三维矢量场与各向异性响应
+### （6）三维矢量场与各向异性响应
 
 在空间均匀、各向同性的静态弱场耦合下，（4）的保守加速度可写成
 
@@ -145,20 +121,11 @@ $$
 
 $i,j$ 为三维空间指标，$\gamma_g^{ij}$ 是方向响应张量，量纲为 $\mathrm{GeV}^{-2}$。取 $\gamma_g^{ij}=\gamma_g\delta^{ij}$ 可恢复各向同性积分。一般张量响应可以带旋度，方向系数的构成关系及其与标量势的相容条件待定。
 
-### （8）四维方向、规范场强与热流
+### （7）四维规范场强
 
 $A_\mu^A$ 是时空协变矢量，$\mu=0,1,2,3$。式（2）的 $F_{\mu\nu}^A$ 为反对称张量。相对于给定局域正交参考系，$F_{0i}^A$ 对应电型分量，$F_{ij}^A$ 对应磁型分量。阿贝尔方程可写作 $\partial_\mu F^{\mu\nu}=J^\nu$（平直时空），其中 $J^\nu$ 为电荷四流，量纲为 $\mathrm{GeV}^3$。非阿贝尔式使用规范协变导数。
 
-介质局域静止系中的熵四流可写作 $S^\mu=(s_{\rm th},\mathbf J_S)$。近局域热平衡的傅里叶热传导可用
-
-$$
-J_Q^i=-\kappa_{\rm th}^{ij}\partial_j T,\qquad
-\mathbf J_Q=-\kappa_{\rm th}\nabla T\quad\text{（各向同性）}.
-$$
-
-$\mathbf J_S$ 是熵流密度，$\mathbf J_Q$ 是热流密度，$\kappa_{\rm th}^{ij}$ 是热导率张量。热流为单位时间穿过单位面积的能量，故 $[\mathbf J_Q]=\mathrm{GeV}^4$，而 $[\nabla T]=\mathrm{GeV}^2$、$[\kappa_{\rm th}^{ij}]=\mathrm{GeV}^2$。这条传导关系取局域静止系的近似，完备的相对论输运仍须指定动力学。
-
-### （9）能动张量与变耦合引力
+### （8）能动张量与变耦合引力
 
 在号差 $(-,+,+,+)$ 的局域正交参考系中，使用上指标写能流的符号约定。$\varepsilon_{\rm tot}$ 为该系测得的能量密度，$q^i$ 为能流密度，$p$ 为各向同性压强，$\pi^{ij}$ 为无迹剪切应力。
 
@@ -167,7 +134,7 @@ T^{00}=\varepsilon_{\rm tot},\qquad T^{0i}=T^{i0}=q^i,\qquad
 T^{ij}=p\,\delta^{ij}+\pi^{ij}.
 $$
 
-下指标写法满足 $T_{0i}=-q_i$。能流与压强、剪切应力各分量均为 $\mathrm{GeV}^4$；$q^i$ 可包含热流。爱因斯坦张量 $\mathcal G_{\mu\nu}=R_{\mu\nu}-\tfrac12g_{\mu\nu}R$ 的量纲为 $\mathrm{GeV}^2$。
+下指标写法满足 $T_{0i}=-q_i$。能流与压强、剪切应力各分量均为 $\mathrm{GeV}^4$。爱因斯坦张量 $\mathcal G_{\mu\nu}=R_{\mu\nu}-\tfrac12g_{\mu\nu}R$ 的量纲为 $\mathrm{GeV}^2$。
 
 对（1）的标量依赖曲率项，取 $T_{\mu\nu}$ 来自其余作用量项，度规方程的形式为
 
@@ -185,13 +152,13 @@ $$
 
 | 量纲 | 代表物理量 |
 | --- | --- |
-| $\mathrm{GeV}^4$ | 拉格朗日密度 $\mathcal L$、能量密度 $\varepsilon,\delta\varepsilon$、标量势 $\mathcal V$、压强 $p$、能动张量 $T_{\mu\nu}$、热流 $\mathbf J_Q$ |
-| $\mathrm{GeV}^3$ | 能量柱密度 $\Sigma_E$、熵密度与熵流 $s_{\rm th},S^\mu$、粒子数密度 $n_i$、规范电荷流 $J^\mu$、费米子双线性 $\bar\psi\psi$ |
-| $\mathrm{GeV}^2$ | 曲率 $R$、爱因斯坦张量 $\mathcal G_{\mu\nu}$、规范场强 $F_{\mu\nu}^A$、能标平方 $M_{\rm eff}^2,v_0^2$、热导率 $\kappa_{\rm th}^{ij}$、噪声功率 $P_{\rm noise}$、相对加速度 $\ddot s/s$ 或单位长度的潮汐加速度 |
+| $\mathrm{GeV}^4$ | 拉格朗日密度 $\mathcal L$、能量密度 $\varepsilon,\delta\varepsilon$、标量势 $\mathcal V$、压强 $p$、能动张量 $T_{\mu\nu}$ |
+| $\mathrm{GeV}^3$ | 能量柱密度 $\Sigma_E$、粒子数密度 $n_i$、规范电荷流 $J^\mu$、费米子双线性 $\bar\psi\psi$ |
+| $\mathrm{GeV}^2$ | 曲率 $R$、爱因斯坦张量 $\mathcal G_{\mu\nu}$、规范场强 $F_{\mu\nu}^A$、能标平方 $M_{\rm eff}^2,v_0^2$、相对加速度 $\ddot s/s$ 或单位长度的潮汐加速度 |
 | $\mathrm{GeV}^{3/2}$ | 正则归一化费米子场 $\psi$ |
-| $\mathrm{GeV}$ | 能量 $E,\Delta E,U$、亥姆霍兹自由能 $F_{\rm th}=U-TS$、质量 $M,m_{\rm H},M_{X,Y}$、温度与化学势 $T,\mu_i$、正则场 $A_\mu^A,\phi,\Phi$、导数 $\partial_\mu$、加速度 $\mathbf g$、哈勃率 $H,H_0$、频率刻度 $\Delta f$ |
-| $1$ | 作用量 $S_{\rm act}$、熵 $S$、粒子数 $N_i$、度规 $g_{\mu\nu}$、弱场势 $\Phi_g$、$a,K,n_K,s,z,E_H$、有效自由度及各无量纲耦合 |
-| $\mathrm{GeV}^{-1}$ | 长度 $r,\ell$、物理坐标 $\mathbf x,\mathbf y$、时间 $t$、寿命 $\tau_p$、逆温度 $\beta$ |
+| $\mathrm{GeV}$ | 能量 $E,\Delta E,U$、质量 $M,m_{\rm H},M_{X,Y}$、正则场 $A_\mu^A,\phi,\Phi$、导数 $\partial_\mu$、加速度 $\mathbf g$、哈勃率 $H,H_0$ |
+| $1$ | 作用量 $S_{\rm act}$、粒子数 $N_i$、度规 $g_{\mu\nu}$、弱场势 $\Phi_g$、$a,K,n_K,s,z,E_H$及各无量纲耦合 |
+| $\mathrm{GeV}^{-1}$ | 长度 $r,\ell$、物理坐标 $\mathbf x,\mathbf y$、时间 $t$、寿命 $\tau_p$ |
 | $\mathrm{GeV}^{-2}$ | 引力耦合 $G,G_0,G_{\mathcal R}$、通用场强 $\gamma_g$、极限场强 $\gamma_{g,0}$、方向响应 $\gamma_g^{ij}$、接触耦合 $G_F,C_{\rm eff}$ |
 | $\mathrm{GeV}^{-3}$ | 空间体积 $V$、参考体积 $V_0$ 与体积元 $d^3y$ |
 | $\mathrm{GeV}^{-4}$ | 四维体积元 $d^4x$，在此坐标单位下 $\sqrt{-g}$ 无量纲 |
@@ -201,7 +168,6 @@ $$
 | 自然单位刻度 | SI 对应量 |
 | --- | --- |
 | $1\,\mathrm{GeV}$ 的能量 | $1.602176634\times10^{-10}\,\mathrm{J}$ |
-| $1\,\mathrm{GeV}$ 的温度 | $1.160451812\times10^{13}\,\mathrm{K}$，通过 $k_B T$ 换算 |
 | $1\,\mathrm{GeV}^{-1}$ 的长度 | $1.973269804\times10^{-16}\,\mathrm{m}$，通过 $\hbar c$ 换算 |
 | $1\,\mathrm{GeV}^{-1}$ 的时间 | $6.582119569\times10^{-25}\,\mathrm{s}$，通过 $\hbar$ 换算 |
 

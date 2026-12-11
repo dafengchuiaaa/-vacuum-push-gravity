@@ -6,16 +6,16 @@
 
 | 要找什么 | 入口 |
 |---|---|
-| 场强、负载、顺应率、量纲 | [统一符号总表](model-symbols.md) · [大一统公式总表](unified-field-natural-units.md) |
+| 场强、负载、顺应率、量纲 | [统一符号总表](model-symbols.md) · [场方程与量纲表](unified-field-natural-units.md) |
 | NS 的速度、场强、黏度、压力和能量 | [方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68) · [全空间 A](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L299-L444) · [最新符号续算](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/2026-12-09-ns-symbolic-ledger.md) |
 | 储能背景拟合、超新星与 BAO | [有界 K 的拟合](2026-12-06-bounded-k.md) · [载荷弛豫与解冻的比较](2026-12-05-relaxation.md#L113-L170) |
 | 观测核对与复算 | [观测与脚本](#观测与脚本) |
 
 ## 场论主线
 
-- [统一符号总表](model-symbols.md)管记号与定标，[大一统公式总表](unified-field-natural-units.md)管作用量、能动张量、方向场及单位换算。只找三维弱场的叠加，读[弱场叠加笔记](../weak-field-superposition.md)。
+- [统一符号总表](model-symbols.md)管记号与定标，[场方程与量纲表](unified-field-natural-units.md)管作用量、能动张量、方向场及单位换算。只找三维弱场的叠加，读[弱场叠加笔记](../weak-field-superposition.md)。
 - 宇宙学里把**变场强方案**和**恒定 G 的观测基线**分开。背景方程和局域读出各自怎么用，见[符号总表的场强换算](model-symbols.md#场强与相对强度的换算)。旧储能拟合里的尺度和 K 按各页原约定读。
-- [热力学与热场](thermal-research.md)含热噪声核对；[超高能粒子场](ultrahigh-energy-field.md)与[三个数值算例](ultrahigh-energy-benchmarks.md)分开存放。[中子星支线](../README.md#基准参数与中子星算例)记录静态算例与观测约束。
+- [超高能粒子场](ultrahigh-energy-field.md)与[数值算例](ultrahigh-energy-benchmarks.md)分开存放。[中子星支线](../README.md#基准参数与中子星算例)记录静态算例与观测约束。
 
 ## Navier–Stokes
 
@@ -38,13 +38,13 @@
 | 有界 K、星系年龄、平滑储能增长 | [距离与增长记录](2026-12-06-bounded-k.md) · [单颗超新星核对脚本](supernova_check.py) |
 | 距离、增长、ISW 的通用写法 | [观测接口](model-symbols.md#观测接口通用关系) · [历史径向 BAO 复算脚本](variable_g_check.py) |
 | 近邻体系核对 | [地月测距](2026-12-06-earth-moon-ranging.md) · [三组水脉泽测距](2026-12-06-maser-recalibration.md) |
-| 热场实验、高能量纲 | [热噪声实验](thermal-research.md#四热噪声实验) · [高能数值算例](ultrahigh-energy-benchmarks.md) |
+| 高能数值算例 | [高能数值算例](ultrahigh-energy-benchmarks.md) |
 
 脚本和数据按对应原文的样本、定标与依赖复算；单项核对与联合拟合分开记录。
 
 ## 专题与历史
 
-- **专题分支：** [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) · [黑洞套壳与隧道候选模型](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md)。热场和超高能正文可直接从主分支进入。
+- **专题分支：** [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) · [黑洞套壳与隧道候选模型](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md)。
 - **历史模型和比较：** [12 月 4 日空间场骨架](2026-12-04-space-field.md) · [体积增长幂律](2026-12-05-background-fit.md) · [自由峰位](2026-12-05-storage-peak.md) · [历史公式附录](model-symbols.md#附录历史模型与文献对照) · [双圆盘脚本](../dual_disk.py)及[图](../dual-disk-constraints.svg)。
 - **按题查：** [第一至九题](2026-12-06-nine-questions.md) · [第十至十五题](2026-12-06-follow-up-questions.md) · [第十六至三十四题](2026-12-06-boss-questions.md) · [专题随记：宇宙真理](宇宙真理.md)。
 - **交接：** [12 月 4 日](2026-12-04-handoff.md) · [12 月 6 日](2026-12-06-handoff.md) · [NS 符号续算](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/2026-12-09-ns-symbolic-ledger.md)。复算时优先用各手记注明的基线；继续研究时沿相应分支看最新版本。

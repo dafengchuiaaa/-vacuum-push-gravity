@@ -13,7 +13,7 @@
 
 </div>
 
-> **单位制**：正文和大一统公式总表采用 $c=\hbar=k_B=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
+> **单位制**：正文和场方程与量纲表采用 $c=\hbar=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
 **[研究导航](research/README.md)** · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
 
@@ -50,13 +50,9 @@ $$
 \gamma_g(a)=\frac{G(a)}{c^2}.
 ```
 
-## 空间斥力场中的热场与高能粒子场
+## 弱场引力与高能粒子场
 
-**本版已汇总弱场、热力与规范场的公式框架及量纲核验。**
-
-本项目从“能量吸引，空间排斥”出发，用超额能量描述静态弱场源，并研究热力、量子与规范场如何进入同一能量账。现行稿把电功、热内能与试体受力联立。在固定几何、单一紧致源主导的条件下，可以依据独立读出的净能量输入预测末态力。热辐射、规范场及标量场的能量按同一参考背景进入总能动张量。研究正文已纳入本仓库，可从下方入口直接阅读。[共同能量源](research/unified-field-natural-units.md#热场和高能粒子场的共同能量源) · [能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
-
-**[大一统公式总表](research/unified-field-natural-units.md)**采用 $c=\hbar=k_B=1$，汇集变 $G$ 弱场、热辐射与规范场作用量、GeV 量纲和 SI 换算。方向场部分给出三维推力与各向异性响应、四维规范场与热流，以及能动张量与变耦合引力方程。
+[场方程与量纲表](research/unified-field-natural-units.md)列出弱场积分、方向响应、候选规范场作用量与 SI 换算。弱场模型以扣除参考背景后的超额能量密度为源。在固定几何、单一紧致源主导的条件下，两态力律给出净能量输入与试体受力变化的关系。[能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
 
 超高能粒子场的初步实验核对采用了 CMS 的强耦合跑动数据和 Super-Kamiokande 的质子衰变寿命下限。三种规范耦合的共同匹配、同一粒子谱给出的质子衰变率，以及曲率耦合到局域引力的匹配，仍待完成。[CMS 实验](https://arxiv.org/abs/2404.16082) · [Super-Kamiokande 实验](https://doi.org/10.1103/PhysRevD.102.112011)
 
@@ -65,7 +61,6 @@ $$
 | 模块 | 内容 | 直达 |
 |---|---|---|
 | 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
-| 热力学与热场 | 能量单位、热力加速度、场熵与热噪声 | [热力研究](research/thermal-research.md) |
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 场负载 $a$、场顺应率 $K(a)$、通用场强 $\gamma_g(a)$ 与对数响应 $\mathcal S(a)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
@@ -145,7 +140,7 @@ $$
 - **脉冲双星与 GW170817。** 基准点的标量传播阈值约为 2.42 Hz，远高于小时级双星的轨道频率，但双中子星末期旋近的辐射谐波可以超过阈值。已有同类模型的计算表明，若两颗星在远距离时已自发标量化，GW170817 的相位演化可能对轻标量和强耦合构成显著限制。越过阈值只允许相应谐波传播；相位偏移的大小还取决于成员星各自的标量荷。判定本基准点还需计算相应质量下的标量荷、张量与标量的耦合潮汐响应，并与旋近波形联合比较。**本算例尚未证明同时通过 NICER 和 GW170817。** [有质量标量的双星旋近计算](https://doi.org/10.1103/PhysRevD.108.064057) · [标量—张量潮汐响应](https://doi.org/10.1103/PhysRevD.108.124073)
 - **黑洞超辐射。** 即使模型不假定视界发生形变，有质量标量仍受旋转黑洞观测约束。不同自旋样本、黑洞演化史和标量自相互作用假设对应不同排除区间；给定的质量窗口是研究范围，其边缘与部分约束重叠。[GWTC-2 黑洞自旋分析](https://doi.org/10.1103/PhysRevLett.126.151102) · [超辐射约束汇总](https://dev.centra.tecnico.ulisboa.pt/network/grit/files/superradiantbounds/)
 
-### 尚待建立的统一关系
+### 真空能与局域响应的匹配
 
 作用量中的 $\Lambda$ 决定背景引力，$m_\chi$ 决定平衡态附近的回复尺度，$\beta_s$ 决定物质对形变的耦合。给标量势加一个常数会改变真空能，却会保留势在平衡点的二阶导数。因此，要从同一真空态推出背景能密度 $\varepsilon_{\rm vac}$ 与局部压缩场，还需要一条独立的微观关系，把势在平衡点的值、规范归一化后的曲率以及物质耦合联系起来。当前可直接接受观测检验的是上述有限程标量—张量模型。
 
