@@ -44,6 +44,7 @@
 
 ## 专题与历史
 
+- **热力专题（待验证）：** [热力学与热场](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md) · [玻璃化量热对照](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/glass-transition-thermal-response.md) · [有限质量粒子的热学算例](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/c6ae291c43d6ddc795fa78caad896b3d5156d708/research/ultrahigh-energy-benchmarks.md#三跨过电子质量尺度的热能与熵)。
 - **专题分支：** [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) · [黑洞套壳与隧道候选模型](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md)。
 - **历史模型和比较：** [12 月 4 日空间场骨架](2026-12-04-space-field.md) · [体积增长幂律](2026-12-05-background-fit.md) · [自由峰位](2026-12-05-storage-peak.md) · [历史公式附录](model-symbols.md#附录历史模型与文献对照) · [双圆盘脚本](../dual_disk.py)及[图](../dual-disk-constraints.svg)。
 - **按题查：** [第一至九题](2026-12-06-nine-questions.md) · [第十至十五题](2026-12-06-follow-up-questions.md) · [第十六至三十四题](2026-12-06-boss-questions.md) · [专题随记：宇宙真理](宇宙真理.md)。
