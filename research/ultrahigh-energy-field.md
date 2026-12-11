@@ -13,7 +13,7 @@ S_{\rm act}=\int d^4x\,\sqrt{-g}\,\mathcal L,
 \qquad [\mathcal L]=\mathrm{GeV}^4 .
 $$
 
-指标 $I,J,L$ 表示规范群生成元，避免与场负载 $a_{\rm load}$ 混用。$g$ 为度规行列式，$g_{\rm GUT}$ 为规范耦合，$\mathcal R$ 为里奇标量，$D_\mu$ 为规范协变导数。
+指标 $I,J,L$ 表示规范群生成元，避免与场负载 $\lambda$ 混用。$g$ 为度规行列式，$g_{\rm GUT}$ 为规范耦合，$\mathcal R$ 为里奇标量，$D_\mu$ 为规范协变导数。
 
 ## 二、规范场与大一统希格斯场
 
@@ -79,7 +79,7 @@ $$
 G_{\mathcal R}=\frac1{8\pi M_{\rm eff}^2}.
 $$
 
-这里 $G_{\mathcal R}$ 描述作用量的曲率项。与仓库的 $G(a_{\rm load})=c^2\gamma_g(a_{\rm load})$ 接轨，需要求出标量背景与局域弱场响应，再做低能匹配。今日观测定标 $G_0$ 给出的参考约化普朗克质量为 $(8\pi G_0)^{-1/2}\simeq2.435\times10^{18}\,\mathrm{GeV}$。若今天的非最小耦合项有贡献，常数参数 $M_0$ 也须通过匹配确定。[仓库弱场定标](model-symbols.md#弱场引力定标)
+这里 $G_{\mathcal R}$ 描述作用量的曲率项。与仓库的 $G(\lambda)=c^2\gamma_g(\lambda)$ 接轨，需要求出标量背景与局域弱场响应，再做低能匹配。今日观测定标 $G_0$ 给出的参考约化普朗克质量为 $(8\pi G_0)^{-1/2}\simeq2.435\times10^{18}\,\mathrm{GeV}$。若今天的非最小耦合项有贡献，常数参数 $M_0$ 也须通过匹配确定。[仓库弱场定标](model-symbols.md#弱场引力定标)
 
 ## 五、高能场作为空间斥力场的源
 
@@ -97,4 +97,4 @@ $$
 | $\psi_i$ | 费米子场 | $\mathrm{GeV}^{3/2}$ |
 | $v_{\rm GUT},M_{\rm GUT},M_{X,Y},M_0,M_{\rm eff}$ | 真空期望值、质量刻度 | $\mathrm{GeV}$ |
 | $g_{\rm GUT},\alpha_{\rm GUT},\lambda_{\rm H},c_6,\xi_{\rm H},\xi_\phi$ | 规范耦合、自耦合、有效算符系数与曲率耦合 | 无量纲 |
-| $G_{\mathcal R},G(a_{\rm load}),G_0$ | 曲率耦合、空间推力模型引力强度、今日定标 | $\mathrm{GeV}^{-2}$ |
+| $G_{\mathcal R},G(\lambda),G_0$ | 曲率耦合、空间推力模型引力强度、今日定标 | $\mathrm{GeV}^{-2}$ |
