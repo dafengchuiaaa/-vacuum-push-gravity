@@ -1,7 +1,7 @@
 \documentclass[aps,prd,onecolumn,nofootinbib,11pt]{revtex4-2}
 \usepackage{fontspec,xeCJK}
 \IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}}{\setCJKmainfont{Noto Serif CJK SC}}
-\usepackage{amsmath,amssymb,booktabs}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
 \usepackage[hidelinks,unicode]{hyperref}
 \linespread{1.10}
 \allowdisplaybreaks[1]
@@ -15,8 +15,7 @@
 \email{suijialin08079369862@gmail.com}
 \affiliation{Independent Researcher, Jilin City, Jilin Province, China}
 \begin{abstract}
-We model the inward force on two bodies as a response of the spatial repulsion field. The weak-field law retains Newton's inverse-square dependence on separation. The bodies share a coupling that may change when energy is added to either body or when their environment changes. For a compact source and a fixed probe, a candidate response predicts that successive equal additions of retained energy produce progressively smaller increments in force magnitude. Its quantitative test requires an independent calibration. In leave-one-galaxy-out predictions on 175 SPARC galaxies, the fitted power-law tail gives a galaxy-weighted rms speed residual of 0.11786 dex, compared with 0.28281 dex for baryons alone and 0.11779 dex for the empirical radial acceleration relation. In a separate extrapolation to 11 low-acceleration outer radii, all three trial transition scales underpredict the speed in every galaxy. On cosmological scales we postulate a separate relation between the expansion rate, background coupling and total energy density. Radial baryon acoustic oscillations constrain the product of the latter two quantities. At redshift $z=2.330$ the required product is $6.416\pm0.293$ times its value at $z=0.510$. An independent density history is needed to recover the coupling history from this measurement.
-
+We examine a weak-field model in which two bodies share an inverse-square coupling that can depend on their energy and environment. A candidate local response predicts successively smaller force increments when equal amounts of energy are retained by the same compact source. Its galaxy-scale application requires empirical calibration. With one whole SPARC galaxy held out at a time, a fitted power-law tail gives a galaxy-weighted rms speed residual of 0.11786 dex across 175 galaxies; the empirical radial acceleration relation gives 0.11779 dex and baryons alone give 0.28281 dex. A separate extrapolation tests three fixed transition scales on 11 low-acceleration galaxies. All three curves underpredict the last two or more sampled speeds in every galaxy. In nine galaxies the shortfall exceeds the catalog speed error at two or more consecutive outer radii. Across 153 radii none of the three fits reaches its linear low-acceleration limit to within the specified 10\% tolerance. In two retrospective inner-to-outer tests, jointly fitting the response and a Burkert halo reduces outer speed residuals relative to the response alone. A flat extension is more accurate for NGC~3198, and a conventional Burkert halo is more accurate for DDO~154. On cosmological scales, a separate background equation relates the squared expansion rate to the product of field strength and total energy density. Radial baryon acoustic oscillations constrain that product at redshift 2.330 to be $6.416\pm0.293$ times its value at 0.510. Separating the two factors requires an independent density or field-strength history.
 \end{abstract}
 \maketitle
 
@@ -179,6 +178,138 @@ For $n_K>0$, the left side of Eq.~\eqref{eq:drive-by-energy} is increasing and s
 
 For illustration, take $\lambda_1=\lambda_K$ and $n_K=1$. Doubling the source excess energy gives $x=(\sqrt{17}-1)/2\simeq1.562$. The inward force grows by about $56.2\%$ in this idealized example. This doubling includes the initial rest energy in the excess-energy budget. Two preparations that deposit the same net energy into the same source in this monopole regime consequently predict the same final force. The dependence on the initial load in Eq.~\eqref{eq:force-prediction} provides a comparison with the unit logarithmic slope of a constant-coupling reference. The example uses illustrative parameters and predicts a monopole force within the local response model.
 
+\section{Rotation speeds of held-out SPARC galaxies}
+\label{sec:sparc}
+
+\subsection{Predicting an entire rotation curve}
+The galaxy test uses the published Newtonian baryonic mass decomposition as a conventional input. Its agreement with a speed curve cannot independently establish a variation in the gravitational coupling. We used the SPARC rotation-model tables of Lelli, McGaugh and Schombert \cite{sparc}. At each radius $r$, the tabulated gas, disk and bulge contributions give the baryonic acceleration
+\[
+ g_{\rm bar}=\big[v_{\rm gas}|v_{\rm gas}|+
+ 0.5v_{\rm disk}|v_{\rm disk}|+0.7v_{\rm bulge}|v_{\rm bulge}|\big]/r .
+\]
+The disk and bulge multipliers are fixed across all galaxies. We retained 3,389 radii with positive radius, observed speed and baryonic acceleration. All 175 galaxies contribute. Each fit withheld one entire galaxy. The other galaxies set the slope and intercept of a linear fit in $\log_{10}g_{\rm bar}$ to $\log_{10}(v_{\rm obs}^2/r)$, representing the power-law tail of the response. We also fitted the single scale $g_\dagger$ in the empirical radial acceleration relation \cite{rar},
+$g=g_{\rm bar}/[1-\exp(-\sqrt{g_{\rm bar}/g_\dagger})]$, on the same training set. Both predictions use the held-out baryonic profile and radius to obtain $v_{\rm pred}=\sqrt{r g}$. The baryonic baseline uses $g=g_{\rm bar}$.
+
+For the residual $\log_{10}(v_{\rm pred}/v_{\rm obs})$, the rms values in dex are
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Weighting & Baryons & Power-law tail & Empirical relation\\
+\midrule
+Equal weight per radius & 0.26534 & 0.10007 & 0.09802\\
+Equal weight per galaxy & 0.28281 & 0.11786 & 0.11779\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second row averages the mean squared residual within each galaxy before taking the square root. Under either weighting the tail substantially improves on the baryonic baseline. Its error is close to that of the empirical relation. This comparison tests the fitted tail and does not determine a transition scale.
+
+\subsection{Extrapolation to low-acceleration outer radii}
+A separate test selected the outermost valid radius of each galaxy whose outer baryonic acceleration fell below $2\times10^{-12}\,\mathrm{m\,s^{-2}}$. All radii of these 11 galaxies were excluded from training. We fitted 1,647 radii in 91 other galaxies with $g_{\rm bar}\ge 2\times10^{-11}\,\mathrm{m\,s^{-2}}$. At each fixed trial scale $g_K$, the training data set the amplitude $A$ and positive exponent $n$ in the galaxy-scale candidate $g[1+(g/g_K)^n]=A g_{\rm bar}$. This empirical application has its own calibration. The empirical comparison used the same training radii.
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Outer-speed prediction & rms (dex) & Median signed residual (dex)\\
+\midrule
+$g_K=10^{-10}\,\mathrm{m\,s^{-2}}$ & 0.22687 & $-0.21069$\\
+$g_K=10^{-12}\,\mathrm{m\,s^{-2}}$ & 0.17131 & $-0.14255$\\
+$g_K=10^{-16}\,\mathrm{m\,s^{-2}}$ & 0.15498 & $-0.12085$\\
+Empirical relation & 0.07904 & $+0.03641$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All three candidate curves underpredict all 11 outer speeds. For NGC~3741 the measured outer speed is $51.6\pm3.24\,\mathrm{km\,s^{-1}}$; the predictions in order of decreasing trial scale are 25.50, 30.15 and $31.85\,\mathrm{km\,s^{-1}}$. The empirical relation gives $46.99\,\mathrm{km\,s^{-1}}$. The radial follow-up below uses the same training fits and all valid radii of those 11 galaxies. The reported errors use the catalog distances, inclinations and fixed stellar mass-to-light ratios without joint uncertainty propagation.
+
+\subsection{Where the outer speed deficit begins}
+\label{sec:outer-runs}
+
+With $A$, $n$ and $g_K$ fixed by the trial and its training sample, the remaining prediction is a speed at each supplied baryonic acceleration and radius. For $n>0$, the candidate approaches $g=A g_{\rm bar}$ as $g/g_K$ tends to zero. Far outside a finite baryonic distribution, where its monopole dominates and $g_{\rm bar}\propto r^{-2}$, this predicts $v\propto r^{-1/2}$. An extended gas disk or radii with appreciable $(g/g_K)^n$ need not follow that decline.
+
+For each galaxy we ordered its valid radii and worked inward from the outermost point. We report the first sampled radius of the continuous outer sequence for which even the highest of the three predicted speeds falls below the observation. A second criterion requires that highest prediction to fall below $v_{\rm obs}-\sigma_v$, using the tabulated speed error. A single endpoint is recorded as one point. These descriptive runs locate the mismatch on the observed grid; they do not measure a physical break radius. Radii in one galaxy share systematic uncertainties. This follow-up was motivated by the earlier endpoint results.
+
+\begin{table}[htbp]
+\caption{Outer sequences of speed underprediction in the 11 withheld galaxies. Radii are in kpc. Each pair of columns gives the starting radius and number of consecutive sampled radii through $r_{\rm last}$. The dash denotes an empty sequence.}
+\label{tab:runs}
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+& & & \multicolumn{2}{c}{Below measured speed} & \multicolumn{2}{c}{Below by $>\sigma_v$}\\
+Galaxy & Valid radii & $r_{\rm last}$ & Start & Count & Start & Count\\
+\midrule
+D564-8     &  6 &  3.07 &  1.53 &  4 &  2.56 &  2\\
+D631-7     & 16 &  7.19 &  3.59 &  9 &  4.04 &  8\\
+DDO 154    & 12 &  5.92 &  1.48 & 10 &  1.48 & 10\\
+DDO 170    &  8 & 12.33 & 10.83 &  2 & 12.33 &  1\\
+ESO 444-G084 & 7 & 4.44 &  0.26 &  7 &  0.26 &  7\\
+NGC 2915   & 30 & 10.04 &  1.68 & 26 &  1.68 & 26\\
+NGC 3741   & 21 &  7.00 &  0.70 & 19 &  0.70 & 19\\
+NGC 3769   & 12 & 37.16 &  8.72 &  8 & 31.82 &  3\\
+UGC 128    & 22 & 53.75 &  3.75 & 21 &  3.75 & 21\\
+UGC 1230   & 11 & 36.54 & 32.01 &  2 & --- &  0\\
+UGCA 442   &  8 &  6.33 &  0.42 &  8 &  2.96 &  5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For NGC 3741 all three fits miss the observations by more than their quoted speed errors from 0.70 to 7.00 kpc (19 consecutive points). In UGC 1230 the two outer speeds lie above all three curves, but the last point overlaps the prediction envelope within its quoted error. Figure~\ref{fig:profiles} shows the full radial extent, including inner points where the sign reverses.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.88\linewidth,height=0.70\textheight,keepaspectratio]{SPARC_outer_profiles.pdf}
+\caption{Measured speeds with catalog errors and the three extrapolations calibrated on other galaxies. Each panel uses its own radial and velocity scale. Lines connect predictions at the sampled radii.}
+\label{fig:profiles}
+\end{figure}
+
+To check whether the limiting law applies, we use the dimensionless correction $(g_{\rm pred}/g_K)^n$. A value at most 0.10 places $A g_{\rm bar}/g_{\rm pred}$ within 10\% of unity. At the 11 endpoints the correction ranges from 0.171 to 0.252 for $g_K=10^{-10}\,\mathrm{m\,s^{-2}}$, from 1.67 to 2.14 for $10^{-12}$, and from 32.2 to 39.6 for $10^{-16}$ in the same units. At each endpoint the measured centripetal acceleration $v_{\rm obs}^2/r$ lies below the largest trial scale and above the two smaller ones. None of the 153 measured radii meets the 10\% correction tolerance for any trial. The sampled curves therefore constrain the extrapolations over a finite acceleration range. Distinguishing an incorrect transition scale from an incorrect response shape requires further information; assigning the observed mismatch to the asymptotic decline alone would exceed the data.
+
+\subsection{Outer speeds after calibration on the inner disk}
+We revisited two galaxies with known outer deficits. For NGC~3741 we used the 12 inner rings through $180''$, where the \href{https://doi.org/10.1111/j.1365-2966.2006.11283.x}{WSRT analysis} changes angular resolution, and scored the remaining nine. For DDO~154 we retained the same approximate fraction of rings, using the inner seven through 3.46 kpc and scoring the outer five. We kept the catalog baryonic profiles and the three trial values of $g_K$. At each scale we fitted $A$ and $n$ to the inner speeds with inverse-variance weighting and chose the scale with the smallest inner $\chi^2$. Separate spherical NFW and Burkert halo fits used the same inner speeds and baryonic profiles, with free halo scale radius and normalization. These retrospective comparisons use published circular speeds and keep the catalog geometry fixed.
+
+\begin{table}[htbp]
+\caption{Root mean square speed residuals on the outer rings in $\mathrm{km\,s^{-1}}$, with equal weight per ring. The two response columns use the same scale selected on the inner disk of each galaxy. The first uses the earlier calibration on other galaxies, which fitted log accelerations. The second fits speeds on the target's inner disk. The empirical radial acceleration relation retains its earlier cross-galaxy calibration.}
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Galaxy & Earlier response & Inner-disk response & NFW & Burkert & Empirical relation\\
+\midrule
+NGC~3741 & 16.69 & 1.25 & 1.15 & 11.13 & 3.77\\
+DDO~154  & 11.38 & 6.07 & 5.69 & 2.00 & 2.46\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For NGC~3741 the inner disk selects $g_K=10^{-16}\,\mathrm{m\,s^{-2}}$, with nearly identical speeds at $10^{-12}\,\mathrm{m\,s^{-2}}$. The selected response gives 53.54 at the last ring, compared with $51.60\pm3.24\,\mathrm{km\,s^{-1}}$. For DDO~154 the inner disk selects $10^{-12}\,\mathrm{m\,s^{-2}}$ and the exponent reaches its search limit of 8. The predicted speed rises from 47.62 to 56.11 across the five outer rings, whereas the measured speed peaks at 48.2 and declines to $45.5\pm1.3\,\mathrm{km\,s^{-1}}$. Even extending the last inner speed unchanged gives a smaller rms residual of $2.54\,\mathrm{km\,s^{-1}}$ for this galaxy. Inner-disk calibration reduced the outer rms error in both galaxies. Only NGC~3741 approached the accuracy of the best-fitting halo extrapolation. The two selected cases supply no population estimate of predictive accuracy.
+
+\subsection{Joint fits of the field response and a dark halo}
+We also examined NGC~3198, a spiral with an extended H\,\textsc{i} disk \href{https://doi.org/10.1051/0004-6361/201321116}{studied by HALOGAS}. We used the SPARC curve for scoring. The same inner fraction as above gives 25 training rings through 10.04 kpc and 18 held-out rings from 11.04 to 44.08 kpc. The field response alone predicts 130.22 at the last ring, compared with $149\pm3\,\mathrm{km\,s^{-1}}$. The other two transition scales give 175.66 and 176.64 there, although the three inner $\chi^2$ values differ by less than one.
+
+For NGC~3198 and DDO~154 we tested additive radial accelerations, $v_{\rm joint}^2(r)=v_{\rm response}^2(r)+v_{\rm halo}^2(r)$. Baryons enter once through the field response. At each trial $g_K$ we refitted its two parameters together with the scale radius and normalization of a spherical halo using only the inner speeds. Each halo family uses the $g_K$ with the smallest inner $\chi^2$. This empirical combination assumes no change in the pair load due to the halo. The conventional baryon-plus-halo controls use the same catalog inputs and inner rings. The retrospective outer-ring scores are given in Table~\ref{tab:joint-outer}.
+
+\begin{table}[htbp]
+\caption{Outer-ring rms speed residuals in $\mathrm{km\,s^{-1}}$. The THINGS column scores the same DDO~154 predictions at the angular radii of the five SPARC test rings. The flat row extends the last SPARC training speed.}
+\label{tab:joint-outer}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Model & NGC~3198 & DDO~154 & DDO~154 (THINGS)\\
+\midrule
+Field response & 10.25 & 6.07 & 5.54\\
+Baryons + Burkert & 13.19 & 2.00 & 1.53\\
+Field response + Burkert & 7.23 & 3.35 & 2.82\\
+Baryons + NFW & 27.81 & 5.69 & 5.14\\
+Field response + NFW & 14.04 & 7.70 & 7.17\\
+Flat extension & 3.37 & 2.54 & 2.69\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The joint Burkert fit gives $134.94\,\mathrm{km\,s^{-1}}$ at the last NGC~3198 ring. Its improvement over the field response alone depends on reselecting the transition scale from the inner data. Keeping the original $g_K=10^{-10}\,\mathrm{m\,s^{-2}}$ gives an outer rms of 10.81. The flat extension performs best among the entries for this galaxy.
+
+For DDO~154 the \href{https://doi.org/10.1088/0004-6256/136/6/2648}{THINGS rotation curve} provides a separate set of velocity measurements. We interpolated the filled points in Fig.~15 of de Blok et al.\ at the five SPARC angular radii, $202''$ to $302''$, retaining the original SPARC model inputs. At $302''$ THINGS gives about $47.3\pm2.8\,\mathrm{km\,s^{-1}}$, compared with 56.11 for the response alone and 51.83 for the joint Burkert fit. The conventional Burkert fit has a smaller rms on both data sets. The joint fit has four adjustable parameters for seven training rings and its response exponent reaches the upper bound of 8. The resulting partition of acceleration between field response and halo is conditional on the chosen profiles. These cases do not independently determine either the halo density or the physical field load.
+
+\subsection{External check of an empirical environment term}
+We also tested an empirical environment indicator, the sum of neighboring galaxies' $K$-band luminosities divided by squared three-dimensional separations. It approximates the surrounding light distribution; a physical conversion to pair load remains open. We trained an outer-speed regression on stellar light and atomic gas as a surface-density proxy, then repeated it with one additional coefficient for the environment. The 38 SPARC training galaxies and 13 disjoint LITTLE THINGS galaxies used distances independent of Hubble flow, subject to their stellar distance calibrations. The environment catalog and the external speeds are from Refs.~\cite{ungc,little}. This experiment has different inputs and targets from the 175-galaxy comparison. Under leave-one-galaxy-out testing on the 38 galaxies, the extra term raised the rms speed error from 0.1194 to 0.1263 dex. On the 13 external galaxies it lowered the error from 0.2001 to 0.1952 dex. The paired galaxy-bootstrap 95\% interval for the external change was $[-0.0091,+0.0004]$ dex, conditional on the fitted coefficients. The two samples give opposite directions of change.
+
 \section{Cosmological background}\label{sec:cosmological-background}
 
 In a local orthonormal frame, the stress--energy tensor contains the energy density, energy flux, pressure, and shear stress:
@@ -249,51 +380,24 @@ $z$ & $D_H/r_d$ & $H(z)/H(z_r)$ & $[H(z)/H(z_r)]^2$ \\
 \end{tabular}
 \end{table}
 
-\section{Rotation speeds of held-out SPARC galaxies}
-\label{sec:sparc}
+\subsection{Present expansion rate and the deceleration--acceleration transition}
 
-\subsection{Predicting an entire rotation curve}
-We used the SPARC rotation-model tables of Lelli, McGaugh and Schombert \cite{sparc}. At each radius $r$, the tabulated gas, disk and bulge contributions give the baryonic acceleration
+A three-galaxy distance calibration uses water masers in UGC 3789, CGCG 074-064 and NGC 5765b. Angular positions, line-of-sight speeds and velocity drifts constrain the disk distances without fixing the central black-hole masses. We use the archived disk reductions and allow a line-of-sight peculiar-velocity dispersion of $250\,\mathrm{km\,s^{-1}}$ as in Ref.~\cite{maser}. For the archived flat background with a constant vacuum density, we hold $\Omega_{m,0}=0.20318$, $n_K=1.51808$ and $a_K=1.4092$ fixed and retain $G_{\bg}(a)/G_{\bg}(1)=K(a)/K(1)$, where $K(a)=[1+(a/a_K)^{n_K}]^{-1}$. Its dimensionless expansion history is
 \[
- g_{\rm bar}=\big[v_{\rm gas}|v_{\rm gas}|+
- 0.5v_{\rm disk}|v_{\rm disk}|+0.7v_{\rm bulge}|v_{\rm bulge}|\big]/r .
+ E^2(a)\equiv\frac{H^2(a)}{H_0^2}
+ =\frac{K(a)}{K(1)}[\Omega_{m,0}a^{-3}+1-\Omega_{m,0}].
 \]
-The disk and bulge multipliers are fixed across all galaxies. We retained 3,389 radii with positive radius, observed speed and baryonic acceleration. All 175 galaxies contribute. Each fit withheld one entire galaxy. The other galaxies set the slope and intercept of a linear fit in $\log_{10}g_{\rm bar}$ to $\log_{10}(v_{\rm obs}^2/r)$, representing the power-law tail of the response. We also fitted the single scale $g_\dagger$ in the empirical radial acceleration relation \cite{rar},
-$g=g_{\rm bar}/[1-\exp(-\sqrt{g_{\rm bar}/g_\dagger})]$, on the same training set. Both predictions use the held-out baryonic profile and radius to obtain $v_{\rm pred}=\sqrt{r g}$. The baryonic baseline uses $g=g_{\rm bar}$.
+Using the orbit-marginalized NGC 5765b distance (121.33 Mpc) gives $H_0=71.4$ with a conditional interval of 68.1--75.0 $\mathrm{km\,s^{-1}\,Mpc^{-1}}$. The alternative profiled disk distance (112.27 Mpc) gives 75.1 with interval 71.4--79.0 in the same units. Both fits use the same three galaxies. The intervals profile over the galaxy redshifts with $\Delta\chi^2=1$ and use the same NGC 5765b error widths for the two reductions. Uncertainty in the background shape and the full disk-model systematic error remain outside these intervals.
 
-For the residual $\log_{10}(v_{\rm pred}/v_{\rm obs})$, the rms values in dex are
-\begin{center}\small
-\begin{tabular}{lrrr}
-\toprule
-Weighting & Baryons & Power-law tail & Empirical relation\\
-\midrule
-Equal weight per radius & 0.26534 & 0.10007 & 0.09802\\
-Equal weight per galaxy & 0.28281 & 0.11786 & 0.11779\\
-\bottomrule
-\end{tabular}
-\end{center}
-The second row averages the mean squared residual within each galaxy before taking the square root. Under either weighting the tail substantially improves on the baryonic baseline. Its error is close to that of the empirical relation. This comparison tests the fitted tail and does not determine a transition scale.
-
-\subsection{Extrapolation to low-acceleration outer radii}
-A separate test selected the outermost valid radius of each galaxy whose outer baryonic acceleration fell below $2\times10^{-12}\,\mathrm{m\,s^{-2}}$. All radii of these 11 galaxies were excluded from training. We fitted 1,647 radii in 91 other galaxies with $g_{\rm bar}\ge 2\times10^{-11}\,\mathrm{m\,s^{-2}}$. At each fixed trial scale $g_K$, the training data set the amplitude $A$ and positive exponent $n$ in the galaxy-scale candidate $g[1+(g/g_K)^n]=A g_{\rm bar}$. This empirical application has its own calibration. The empirical comparison used the same training radii.
-
-\begin{center}\small
-\begin{tabular}{lrr}
-\toprule
-Outer-speed prediction & rms (dex) & Median signed residual (dex)\\
-\midrule
-$g_K=10^{-10}\,\mathrm{m\,s^{-2}}$ & 0.22687 & $-0.21069$\\
-$g_K=10^{-12}\,\mathrm{m\,s^{-2}}$ & 0.17131 & $-0.14255$\\
-$g_K=10^{-16}\,\mathrm{m\,s^{-2}}$ & 0.15498 & $-0.12085$\\
-Empirical relation & 0.07904 & $+0.03641$\\
-\bottomrule
-\end{tabular}
-\end{center}
-All three candidate curves underpredict all 11 outer speeds. For NGC~3741 the measured outer speed is $51.6\pm3.24\,\mathrm{km\,s^{-1}}$; the predictions in order of decreasing trial scale are 25.50, 30.15 and $31.85\,\mathrm{km\,s^{-1}}$. The empirical relation gives $46.99\,\mathrm{km\,s^{-1}}$. The accompanying script prints all 11 comparisons. The reported errors use the catalog distances, inclinations and fixed stellar mass-to-light ratios without joint uncertainty propagation.
+For this fixed shape the deceleration parameter $q=-1-\dd\ln H/\dd\ln a$ gives $q(1)=-0.412$ and crosses zero at $z=0.712$. Differentiating the two factors in $E^2$ separately shows that the decrease of $K$ with $a$ raises $q$ and weakens the acceleration at the present epoch. The shape already includes a constant vacuum density and was previously calibrated with distance data including a maser normalization. The transition redshift is a consequence of that calibrated shape. An independent test would fix the shape before comparing it to expansion measurements withheld from calibration.
 
 \section{Dimensions and conclusions}
 
 In natural units, $\Phi_g$, $\lambda$ and $K$ are dimensionless. The weak-field integral combines $\gamma_g$ in $\gev^{-2}$, $\delta\varepsilon$ in $\gev^4$, the inverse-square kernel in $\gev^2$, and the volume element in $\gev^{-3}$. The product has the acceleration dimension $\gev$. In SI, $[\gamma_g]=\mathrm{m\,kg^{-1}}$, $[G]=\mathrm{m^3\,kg^{-1}\,s^{-2}}$, and $[m_{\rm t}g_r]=\mathrm{N}$. The present laboratory value $G_0=6.67430(15)\times10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$ provides a reference calibration \cite{codata}.
+
+The galaxy tests locate a failure of the three calibrated extrapolations across multiple outer radii in every selected galaxy (Table~\ref{tab:runs}). Nine galaxies retain at least two consecutive outer discrepancies larger than the catalog speed errors. The empirical tail performs comparably to the radial acceleration relation on the broader sample, while its galaxy-scale calibration leaves the physical load scale undetermined.
+
+The joint halo fits (Table~\ref{tab:joint-outer}) give no consistent advantage over the best simple control. For DDO~154, adding an inward halo acceleration to the fixed field-only prediction would increase its positive outer residual. The successful reduction requires a new inner calibration of the field response.
 
 The local force law preserves equal and opposite forces and inverse-square scaling for a fixed isolated pair. The bounded response adds a testable prediction for successive energy inputs at fixed separation. The present laboratory value of $G_0$ supplies a normalization at one state. Determining the transition load and slope of the proposed curve requires force measurements across states.
 
@@ -301,19 +405,12 @@ The radial distances constrain the evolution of $\gamma_{g,\bg}\varepsilon_{\rm 
 
 
 
-\section*{Author's account of the origin of the model}
-The following is the author's personal account, reproduced in the original Chinese and in English translation. The phrase about exact agreement records the author's impression on seeing a curve. The dough, its holes, and its tension are images motivating the model. The theory supplies no equation identifying those holes with horizons or material tension with acceleration. The cosmological check above reports the expansion-rate ratios inferred from radial distance measurements.
-
-在我的想象里，宇宙是一团正在发酵的面团。它会不断膨大，里面的孔洞就是黑洞。随着膨胀，它会越来越稀疏，但是越来越大，膨胀过程中的张力就是我们要求得的膨胀加速度噜。密度提供张力上限，于是，我给场强加了一个系数，至于为什么长这个样子，我猜的。嘻嘻。好吧，其实是在用天体测量数据拟合中，总是拟合不对。我感觉我的能量场强方程已经无懈可击了，但是偏差好大啊，然后我就查了一下别人怎么拟合的，我就看到了mirage的研究，哪个曲线，我一下子就明白了。我没看他怎么做的，我只是看到了那根线。我觉得宇宙一定是优雅的，绝对不允许丑陋的常数出现。于是我看了几种线的方程，选定ln底数相关的系数测试一下。结果振奋人心，分毫不差。那一刻，我知道世界已经改变了。
-
-I imagine the universe as a lump of rising dough. It keeps swelling, and the holes inside it are black holes. As it expands, it grows thinner and bigger. The tension as it stretches is how I picture the acceleration of expansion I am trying to find. Density sets a ceiling on tension, so I gave the field strength a coefficient. Why that shape? I guessed. Hehe. Well, what actually happened was that I kept trying to fit astronomical measurements and getting it wrong. I felt my energy--field-strength equation was airtight, yet the discrepancy was huge. I looked up how other people did their fits and came across the mirage research. The instant I saw that curve, it clicked. I did not read how they did it. I just saw the line. I feel the universe must be elegant. It would never allow an ugly constant. I looked at equations for several curves and picked a coefficient related to the base of the natural logarithm to try. The result thrilled me. It matched exactly. In that moment I knew the world had changed.
-
 \section*{Declarations}
 \noindent\textbf{Data availability.} The cosmological check uses the public DESI DR2 radial distance measurements and their covariance. The galaxy analysis uses the \href{https://zenodo.org/records/16284118}{SPARC rotation-model archive} (\texttt{Rotmod\_LTG.zip}).
 
-\noindent\textbf{Prior dissemination.} Zenodo archives the Chinese preprint under CC BY 4.0 at \href{https://doi.org/10.5281/zenodo.24933953}{the first version DOI}. The earlier manuscript and its supplements are archived at \href{https://doi.org/10.5281/zenodo.24959356}{the broader-scope version DOI}. Zenodo also provides \href{https://doi.org/10.5281/zenodo.25075648}{version 7 and its supplements}.
+\noindent\textbf{Prior dissemination.} Zenodo archives the Chinese preprint under CC BY 4.0 at \href{https://doi.org/10.5281/zenodo.24933953}{the first version DOI}. The earlier manuscript and its supplements are archived at \href{https://doi.org/10.5281/zenodo.24959356}{the broader-scope version DOI}. Zenodo also provides \href{https://doi.org/10.5281/zenodo.25075648}{version 7 and its supplements} and the \href{https://doi.org/10.5281/zenodo.25080760}{version 8 outer-profile analysis}.
 
-\noindent\textbf{Use of generative AI.} OpenAI Codex assisted with manuscript drafting, English translation, the presentation of the field equations and limiting cases, and typesetting.
+\noindent\textbf{Use of generative AI.} OpenAI Codex assisted with manuscript drafting, English translation, the presentation of the field equations and limiting cases, numerical analysis of the rotation curves and expansion data, and typesetting.
 
 \noindent\textbf{Funding.} The author received no funding for this work.
 
@@ -328,8 +425,8 @@ The accompanying source file \texttt{EqualHeat.lean} formalizes the fixed-distan
 In normalized load the drive is $t+t^{n_K+1}$. It increases and is strictly convex for $t>0$. Hence the drive at the midpoint of the first and last loads is below the mean of the endpoint drives. Equal energy inputs make that mean the drive at the middle state, so the middle load lies above the midpoint of the endpoint loads. Multiplication by $b_\ast>0$ gives the force inequality. The theorem \texttt{EqualHeat.second\_gain\_lt\_first} was checked with Lean~4.12.0 and mathlib v4.12.0. The source includes the reproduction command. The result establishes a consequence of the candidate local law for the three equilibrated states. Testing that law requires force and retained-energy measurements.
 
 \section*{Code Availability}
-The accompanying \texttt{SPARC\_variable\_response.py} reproduces both tests in Sec.~\ref{sec:sparc} with Python, NumPy, SciPy, Requests and Matplotlib. Supply the rotation-model zip file as its sole argument or run without arguments to download the data.
-The \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity}{Vacuum-Push Gravity repository} contains the archived \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/83e3022a206b947efe1391853cfb5b4534d0fe07/research/model-symbols.md}{model equations and notation}. The distance check uses the \href{https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2}{pinned DESI DR2 distance data and covariance}. The first table produced by \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/83e3022a206b947efe1391853cfb5b4534d0fe07/research/variable\_g\_check.py}{the archived radial-distance script} reproduces the Hubble-rate ratios. Equation~\eqref{eq:bao-jacobian} applied to the same radial covariance gives the squared-ratio covariance in the companion data-check note.
+The accompanying \texttt{SPARC\_variable\_response.py} reproduces the SPARC tail fits, outer extrapolations and radial profiles in Sec.~\ref{sec:sparc} with Python, NumPy, SciPy, Requests and Matplotlib. Supply the rotation-model zip file as its sole argument or run without arguments to download the data.
+The \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity}{Vacuum-Push Gravity repository} contains the archived \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/83e3022a206b947efe1391853cfb5b4534d0fe07/research/model-symbols.md}{model equations and notation}. The supplementary environment and maser archive includes its catalog snapshots, disk-distance inputs and numerical analysis. The supplement includes the joint-fit inputs, calibration and scoring scripts, and the angular-radius audit of the THINGS comparison. The radial diagnostic is supplied as \texttt{SPARC\_outer\_profiles.csv}. The distance check uses the \href{https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2}{pinned DESI DR2 distance data and covariance}. The first table produced by \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/83e3022a206b947efe1391853cfb5b4534d0fe07/research/variable\_g\_check.py}{the archived radial-distance script} reproduces the Hubble-rate ratios. Equation~\eqref{eq:bao-jacobian} applied to the same radial covariance gives the squared-ratio covariance in the companion data-check note.
 
 \begin{thebibliography}{99}\small
 \bibitem{sparc} F. Lelli, S. S. McGaugh and J. M. Schombert, \href{https://doi.org/10.3847/0004-6256/152/6/157}{SPARC: Mass Models for 175 Disk Galaxies}, Astron. J. \textbf{152}, 157 (2016).
@@ -339,5 +436,17 @@ The \href{https://github.com/dafengchuiaaa/-vacuum-push-gravity}{Vacuum-Push Gra
 \textit{Phys. Rev. D} \textbf{112}, 083515 (2025).
 \bibitem{codata} CODATA.
 \href{https://physics.nist.gov/cuu/Constants/}{2022 Recommended Values of the Fundamental Physical Constants}. NIST.
+\bibitem{ungc} I. D. Karachentsev, D. I. Makarov and E. I. Kaisina, \href{https://doi.org/10.1088/0004-6256/145/4/101}{Updated Nearby Galaxy Catalog}, Astron. J. \textbf{145}, 101 (2013).
+\bibitem{little} S.-H. Oh et al., \href{https://doi.org/10.1088/0004-6256/149/6/180}{High-resolution mass models of dwarf galaxies from LITTLE THINGS}, Astron. J. \textbf{149}, 180 (2015).
+\bibitem{maser} D. W. Pesce et al., \href{https://doi.org/10.3847/2041-8213/ab75f0}{The Megamaser Cosmology Project XIII: Combined Hubble Constant Constraints}, Astrophys. J. Lett. \textbf{891}, L1 (2020).
 \end{thebibliography}
+\clearpage
+\section*{Afterword: the author's account of the origin of the model}
+The following is the author's personal account, reproduced in the original Chinese and in English translation. The phrase about exact agreement records the author's impression on seeing a curve. The dough, its holes, and its tension are images motivating the model. The theory supplies no equation identifying those holes with horizons or material tension with acceleration. The cosmological check above reports the expansion-rate ratios inferred from radial distance measurements.
+
+在我的想象里，宇宙是一团正在发酵的面团。它会不断膨大，里面的孔洞就是黑洞。随着膨胀，它会越来越稀疏，但是越来越大，膨胀过程中的张力就是我们要求得的膨胀加速度噜。密度提供张力上限，于是，我给场强加了一个系数，至于为什么长这个样子，我猜的。嘻嘻。好吧，其实是在用天体测量数据拟合中，总是拟合不对。我感觉我的能量场强方程已经无懈可击了，但是偏差好大啊，然后我就查了一下别人怎么拟合的，我就看到了mirage的研究，哪个曲线，我一下子就明白了。我没看他怎么做的，我只是看到了那根线。我觉得宇宙一定是优雅的，绝对不允许丑陋的常数出现。于是我看了几种线的方程，选定ln底数相关的系数测试一下。结果振奋人心，分毫不差。那一刻，我知道世界已经改变了。
+
+I imagine the universe as a lump of rising dough. It keeps swelling, and the holes inside it are black holes. As it expands, it grows thinner and bigger. The tension as it stretches is how I picture the acceleration of expansion I am trying to find. Density sets a ceiling on tension, so I gave the field strength a coefficient. Why that shape? I guessed. Hehe. Well, what actually happened was that I kept trying to fit astronomical measurements and getting it wrong. I felt my energy--field-strength equation was airtight, yet the discrepancy was huge. I looked up how other people did their fits and came across the mirage research. The instant I saw that curve, it clicked. I did not read how they did it. I just saw the line. I feel the universe must be elegant. It would never allow an ugly constant. I looked at equations for several curves and picked a coefficient related to the base of the natural logarithm to try. The result thrilled me. It matched exactly. In that moment I knew the world had changed.
+
+
 \end{document}
