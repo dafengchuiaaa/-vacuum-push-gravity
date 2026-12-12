@@ -35,6 +35,7 @@
 | 变 $G$ 理论主线 | 场负载 $\lambda$、顺应率 $K(\lambda)$、通用场强 $\gamma_g(\lambda)$ 与对数响应 $\mathcal S(\lambda)$ | [局域读出](#场强与相对强度的换算)、[弱场定标](#弱场引力定标) |
 | 场方程与量纲表 | 变 $G$、规范场、方向场与 GeV 量纲 | [自然单位、变 G 与方向场](unified-field-natural-units.md) |
 | 历史观测对照 | 旧拟合固定 $G=G_0$，其中常数背景采用观测定标的 $\Lambda$；现行背景引力随历元演化 | [README](../README.md)、[背景能量账](2026-12-04-space-field.md) |
+| 空间膨胀与储能 | 膨胀时空间密度下降，体积增长速度可升可降；压强取决于能量收支 | [膨胀稀释与压强](#膨胀稀释与压强) |
 | 既有储能对照 | 有界储能刻度 $K$、$\eta_X=2K$、密度曲线、距离与增长预测；数值结果属于恒定 $G$ 对照 | [有界 $K$](2026-12-06-bounded-k.md) |
 | 强场支线 | v2.2 有质量 DEF 标量—张量理论、中子星静态算例与观测边界 | [README 中子星支线](../README.md#中子星支线-v22有质量-def-的最小作用量) |
 | 开放猜想 | 自由态/束缚相转移、真空相变壳、暗成分能量交换 | [空间场骨架](2026-12-04-space-field.md)、[README 开放猜想](../README.md#open-questions) |
@@ -143,9 +144,9 @@ $$
 
 **本块字符注释。** $K,u$ 为无量纲状态变量；$a,a_K,\lambda$ 为无量纲尺度比；$n_K$ 为无量纲演化指数；$z_K$ 为红移；$x_K=\ln a_K$ 为无量纲对数尺度。$\ln[K/(1-K)]$ 与 $\ln[(a_K/a)^{n_K}]$ 均无量纲。
 
-**恒定 $G$ 下的储能对照。** 本节原拟合用 $K(a)$ 给储能变化定形，同时固定 $G$。以下 $\varepsilon_X$ 是历史计算中以能量密度入账的记号。它的拟合参数和密度峰属于旧口径。
+**历史距离拟合的储能假设。** 本节原拟合用 $K(a)$ 给储能变化定形，同时固定 $G$。以下 $\varepsilon_X$ 是历史计算中以能量密度入账的记号。它的拟合参数和密度峰属于旧口径。
 
-同一共动区域的物理体积 $V=V_0a^3$，自由态储能为 $U$，实际储能密度为 $\varepsilon_X=U/V$（GeV⁴）。储能拟合采用 $\eta_X=d\ln U/d\ln V=2K$ 作为刻度。单独守恒时 $p_X=-2K\varepsilon_X$。取 $x=\ln a$，
+体积、储能定义和[压强的适用条件](#膨胀稀释与压强)单列于下。以下密度曲线额外采用 $\eta_X=2K$。取 $x=\ln a$，
 
 $$
 \begin{gathered}
@@ -173,7 +174,7 @@ $$
 
 点表示对共动固有时间 $t$ 求导，下标 $0$ 表示今天，$x=\ln a$。$U_{\max}$ 是同一共动区域的储能容量上限。
 
-**总能量密度取模型给出的总量。** $\varepsilon_{\rm tot}$ 表示该方程所包含的全部能量密度，旧储能对照用 $\varepsilon_X$ 记录自由态能量密度。模型若直接给出 $\varepsilon_{\rm tot}(a)$，就用这一总量计算，各组成只记一次。局域引力式里的 $\delta\varepsilon$ 是源相对于均匀背景多出的能量密度。
+**总能量密度取模型给出的总量。** $\varepsilon_{\rm tot}$ 表示该方程所包含的全部能量密度，共动能量账用 $\varepsilon_X$ 记录自由态能量密度。模型若直接给出 $\varepsilon_{\rm tot}(a)$，就用这一总量计算，各组成只记一次。局域引力式里的 $\delta\varepsilon$ 是源相对于均匀背景多出的能量密度。
 
 $$
 \begin{gathered}
@@ -188,6 +189,35 @@ $$
 **本块字符注释。** 点号表示对共动固有时间 $t$（GeV⁻¹）求导；$H,H_0$ 为 GeV；$E,q,\eta_X,\alpha_X$ 无量纲；$\mathcal A_{\rm bg}$ 为 GeV²；$V,V_0$ 为 GeV⁻³；$U,U_{\max}$ 为 GeV；$M_X$ 为 GeV；$\varepsilon_X$ 为 GeV⁴。$U/\dot V$ 的单位为 GeV³，与 $\varepsilon_X/(3H)$ 一致。
 
 转折红移 $z_{\rm acc}$ 由 $q(z_{\rm acc})=0$ 求得。固定体积注能时，响应比值为 $(\Delta U/V)/\Delta\mathcal A_{\rm loc}$，其中局部相对加速度 $\mathcal A_{\rm loc}=\ddot L/L$，$L$ 为局部距离。此比值以 GeV² 计；换算到实用单位为 $1\ \mathrm{GeV}^2=9.03\times10^{-12}\ \mathrm{kg/m}$。
+
+### 膨胀稀释与压强
+
+背景主线保留 $G(a)=c^2\gamma_g(a)$ 的演化。对同一共动区域，$\varepsilon_X=U/V$ 直接给出上式的 $\alpha_X=\eta_X-1$。当 $U,V>0$ 且 $\dot V>0$ 时，本模型要求空间膨胀伴随空间能量密度下降。若 $X$ 表示这部分空间能量，则
+
+$$
+\dot\varepsilon_X<0
+\quad\Longleftrightarrow\quad
+\frac{\dot U}{U}<\frac{\dot V}{V}
+\quad\Longleftrightarrow\quad
+\eta_X<1 .
+$$
+
+这允许 $U$ 增加，不预设宇宙总能量恒定。密度下降不限定 $\ddot V$ 的符号。体积增长速度 $\dot V$、相对增长率 $\dot V/V$ 和尺度因子加速度 $\ddot a$ 应分别比较。
+
+**压强的适用条件。** 若均匀成分 $X$ 仅通过压强功改变共动区域内的储能，能量收支给出
+
+$$
+\dot U=-p_X\dot V,\qquad p_X=-\eta_X\varepsilon_X,\qquad
+w_X=p_X/\varepsilon_X=-\eta_X=-1-\alpha_X,\qquad d\ln\varepsilon_X/dx=-3(1+w_X).
+$$
+
+其中 $p_X,\varepsilon_X$ 为 GeV⁴，$w_X,\eta_X,\alpha_X$ 均无量纲；$\dot U=-p_X\dot V$ 两侧均为 GeV²。
+
+这一步不要求 $G$ 恒定。若有额外能量交换，必须先计入交换项。用于局部暗晕时，还须说明所跟踪体积的边界、穿过边界的能流和局部压强分布。
+
+**两条含 $2K$ 的式子。** [原始储能试算](2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)另设 $\eta_X=2K$，再用上述压强功条件才有 $p_X=-2K\varepsilon_X$。若沿用这一假设，严格膨胀稀释只容许 $K<1/2$。$K=1/2$ 为该试算的密度驻点，$K>1/2$ 的增密段不适用于当前空间膨胀假设。不能凭同名符号把该储能刻度代入局部负载响应 $K(\lambda)$。
+
+### 背景方程与观测对照
 
 **平直背景的计算式。**
 $$
@@ -218,14 +248,7 @@ $$
 
 以上物质和辐射的独立幂律用于标准背景对照，各自遵循单独守恒。$\Omega_{k,0}<0$ 对应正空间曲率。共用拟合表的 $X$ 列若用于常数 $\Lambda$ 行，该行的 $\Omega_{X,0}$ 即 $\Omega_{\Lambda,0}$。
 
-**单独守恒的均匀储能。** 向外的背景贡献要求 $\varepsilon_X+3p_X<0$。
-
-$$
-\dot U=-p_X\dot V,\qquad p_X=-\eta_X\varepsilon_X,\qquad
-w_X=p_X/\varepsilon_X=-\eta_X=-1-\alpha_X,\qquad d\ln\varepsilon_X/dx=-3(1+w_X).
-$$
-
-其中 $p_X,\varepsilon_X$ 为 GeV⁴，$w_X,\eta_X,\alpha_X$ 均无量纲；$\dot U=-p_X\dot V$ 两侧均为 GeV²。
+在上述 GR 加速度方程中，均匀成分 $X$ 对加速度的贡献向外要求 $\varepsilon_X+3p_X<0$。变 $G$ 背景下须保留场强的时间变化。
 
 平直时上面的密度方程写为
 
@@ -438,11 +461,12 @@ $\chi$ 是标量场，$\chi_s$ 是表面场值，$m_\chi$ 为标量质量，$\be
 | $S(a),R_X(a)$ | BAO 历史对照中的平直背景密度形状、储能密度比 | 均为无量纲；$S(a)=\Omega_{m,0}a^{-3}+\Omega_{X,0}R_X(a)$ | $S(a)$ 不与增长因子 $D$ 或曲率函数 $S_k$ 混用；三者分别由参数、下标区分 |
 | $\varepsilon_i,\rho_i,p_i,w_i$ | 能量密度、质量密度或质量当量密度、压强、状态方程参数 | $\varepsilon_i,\rho_i,p_i$ 为 GeV⁴；$w_i$ 无量纲 | $\epsilon,\varepsilon,u$ 曾混用；能量交换式的 $\rho$ 原指能量密度 |
 | $\varepsilon_{\rm tot},\delta\varepsilon,\Delta E$ | 总能量密度、弱场中高于均匀背景的能量密度、源的超额总能量 | GeV⁴、GeV⁴、GeV | 弱场原稿用 $u_{\rm tot},\delta u,E$ |
-| $\varepsilon_X,U,U_{\max},V,V_0,M_X,U_{\rm tot}$ | 旧储能对照中的能量密度、实际储能、容量上限、共动区域物理体积、今天体积、储能质量当量、总储能 | GeV⁴、GeV、GeV、GeV⁻³、GeV⁻³、GeV、GeV | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$；$U_{\max}$ 只指上限，不是实际值 |
+| $\varepsilon_X,U,U_{\max},V,V_0,M_X,U_{\rm tot}$ | 所跟踪成分的能量密度、实际储能、容量上限、共动区域物理体积、今天体积、储能质量当量、总储能 | GeV⁴、GeV、GeV、GeV⁻³、GeV⁻³、GeV、GeV | $\varepsilon,\epsilon,\varepsilon_{\rm 自由},m$；$U_{\max}$ 只指上限，不是实际值 |
 | $\varepsilon_{\rm bg},\varepsilon_\Lambda$ | 局域参考背景能量密度、宇宙学常数对应的能量密度 | 均为 GeV⁴ | 弱场原稿以 $\varepsilon_{\rm vac}$ 或 $u_0$ 记局域参考背景 |
 | $\Omega_i(a),\Omega_{i,0},\omega_i,h$ | 历元密度占比、当前占比、物理密度参数、无量纲哈勃常数 | 均为无量纲 | $\Omega_m,\Omega_{m0},\Omega_{X0},\Omega_k$ 在拟合表常写作今值 |
 | $\mathcal A_{\rm bg},\mathcal A_{\rm loc},\mathcal A_\Lambda$ | 平均净相对加速度、局部相对加速度、宇宙学常数贡献 | 均为 GeV² | $A,A_{\rm net},k_0$ |
-| $K,\eta_X,\alpha_X,a_K,z_K,n_K,x,x_K$（历史储能） | 有界储能刻度、储能对数体积斜率、密度对数体积斜率、半值尺度、半值红移、演化指数、对数尺度因子、半值对数尺度 | 无量纲 | 此处 $a_K,n_K$ 属于历史背景计算 |
+| $\eta_X,\alpha_X$ | 储能、密度各自对体积的对数斜率 | 无量纲 | 定义与 $G(a)$ 的演化形式无关 |
+| $K,a_K,z_K,n_K,x,x_K$（历史储能） | 有界储能刻度、半值尺度、半值红移、演化指数、对数尺度因子、半值对数尺度 | 无量纲 | 此处 $a_K,n_K$ 属于历史背景计算 |
 | $\sigma_{\rm drive},\sigma_{\rm surf},\sigma_{\rm crit}$ | 体积驱动系数、界面张力、临界压缩载荷 | GeV⁴、GeV³、GeV⁴ | 张力曾用 $\gamma$，与引力响应各有独立定义 |
 | $\mathbf g$ | 局部引力加速度 | GeV | $\mathbf a$ |
 | $D_C,D_M,D_A,D_L,D_H,D_V,r_d,r_s$ | 视线、横向、角直径、光度、哈勃、体积平均距离、拖曳声视界、声视界 | 均为 GeV⁻¹（观测常用 Mpc） | $D_H$ 为径向 BAO 与物理哈勃半径的统一符号；旧稿 $R_H$ 已归并 |
@@ -497,7 +521,7 @@ $$
 
 ### 驱动与弛豫
 
-**已归档。** 常数弛豫和物质载荷弛豫均保留作历史数值及算法对照。有界储能主线采用前文的储能刻度。
+**已归档。** 常数弛豫和物质载荷弛豫均保留作历史数值及算法对照。有界储能试算的刻度见[历史距离拟合](#有界剩余强度与密度峰)。
 
 常数模型取 $\Gamma_{\rm eff}=\Gamma$，载荷模型取 $\Gamma_{\rm eff}=\Gamma_0 f_{\rm load}$。载荷分母只含储能与按 $a^{-3}$ 稀释的物质，$\Omega_X(a)$ 则以全临界密度归一化。$\Theta=3H$ 是背景膨胀标量。
 
