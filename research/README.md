@@ -7,6 +7,7 @@
 | 要找什么 | 入口 |
 |---|---|
 | 场强、负载、顺应率、量纲 | [统一符号总表](model-symbols.md) · [场方程与量纲表](unified-field-natural-units.md) |
+| 暗晕几何与外圈转速 | [NGC 7331 三维引力积分](NGC7331-vector-volume.md) · [逐圈数据](NGC7331-vector-volume.csv) |
 | NS 的速度、场强、黏度、压力和能量 | [方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68) · [全空间 A](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L299-L444) · [最新符号续算](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/2026-12-09-ns-symbolic-ledger.md) |
 | 储能背景拟合、超新星与 BAO | [有界 K 的拟合](2026-12-06-bounded-k.md) · [载荷弛豫与解冻的比较](2026-12-05-relaxation.md#L113-L170) |
 | 观测核对与复算 | [观测与脚本](#观测与脚本) |
