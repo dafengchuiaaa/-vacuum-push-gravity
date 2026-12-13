@@ -15,7 +15,7 @@
 
 > **单位制**：正文和场方程与量纲表采用 $c=\hbar=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
-**[研究导航](research/README.md)** · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
+**[研究导航](research/README.md)** · [第九版论文与复算附件](research/README.md#论文与复算附件) · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
 
 ## 场负载、场顺应率与通用场强
 
@@ -64,7 +64,8 @@ $$
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
 | 变 $G$ 主线 | 场负载 $\lambda$、场顺应率 $K(\lambda)$、通用场强 $\gamma_g(\lambda)$ 与对数响应 $\mathcal S(\lambda)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
-| 储能背景对照 | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) |
+| 储能背景对照（恒定 G） | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) · [DES 与 Pantheon+ 载荷弛豫试验](research/README.md#恒定-g-储能背景) |
+| 星系转速与三维静态场 | 外圈留出检验、等能量及等密度壳层对照 | [星系导航](research/README.md#星系转速与静态壳层) |
 | 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
 | $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
 | 六道续题 | 局域场强与太阳系约束、早期热史、超新星、增长、ISW 与标准警笛；附分类目录 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
