@@ -4,6 +4,8 @@
 
 **空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
+[![暗物质与星系：橙色星盘与紫色壳层，几何动画示意](assets/dark-matter-hero.svg)](research/dark-matter-index.md)
+
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
 ![Python](https://img.shields.io/badge/python-3.10%2B-0e7490)
