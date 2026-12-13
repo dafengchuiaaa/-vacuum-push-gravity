@@ -2,13 +2,15 @@
 
 原稿、算式、数据和历史版本都留在原位置。这里按问题找入口；公式和结论以链接指向的原文为准。
 
+**本轮主线：[暗物质与星系](dark-matter-index.md)。** 先看观测留出、三维静态壳层与演化构造各自回答什么。其余专题仍在原处。
+
 ## 先从这里找
 
 | 要找什么 | 入口 |
 |---|---|
 | 第九版论文、公开数据、复算附件 | [论文与复算附件](#论文与复算附件) |
 | 场强、负载、顺应率、量纲 | [统一符号总表](model-symbols.md) · [场方程与量纲表](unified-field-natural-units.md) |
-| 星系转速、外圈留出与暗晕几何 | [星系转速与静态壳层](#星系转速与静态壳层) |
+| 暗物质：星系转速、外圈留出、暗晕几何 | [主线索引](dark-matter-index.md) |
 | NS 的速度、场强、黏度、压力和能量 | [方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68) · [全空间 A](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L299-L444) · [全空间符号续算](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/2026-12-09-ns-symbolic-ledger.md) |
 | 储能背景拟合、超新星与 BAO | [恒定 G 储能背景](#恒定-g-储能背景) |
 | 观测核对与复算 | [观测与脚本](#观测与脚本) |
@@ -32,10 +34,7 @@
 
 ## 星系转速与静态壳层
 
-| 问题 | 对应资料 | 不要混读 |
-|---|---|---|
-| 只用内圈定标，外圈能预报到什么程度？ | [第九版 SPARC 章节](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/45afe43745b946c3d7beb00c1dbc21b2914f863b/%E6%8A%95%E7%A8%BF%E7%A8%BF/vacuum-push-theory-revised.tex#L181-L311) · [脚本](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/45afe43745b946c3d7beb00c1dbc21b2914f863b/%E6%8A%95%E7%A8%BF%E7%A8%BF/SPARC_variable_response.py) | 正文同时报告外圈的低估、联合暗晕拟合和简单平坦外推对照。第九版含 DDO 154 的 THINGS 交叉对照，并不只列改善的例子。 |
-| 相同外尺度下，压扁壳层会怎样？ | [NGC 7331 三维静态积分](NGC7331-vector-volume.md) · [逐圈数据](NGC7331-vector-volume.csv) | 固定超额能量与固定超额密度是两套对照，结果方向相反；只算壳层分量，不是总旋转曲线，也不是银河系的时间演化。 |
+已集中到[暗物质与星系主线](dark-matter-index.md)。那里分别列出 SPARC 整星留出、低加速度外推、外圈联合拟合、NGC 7331 静态壳层，以及尚未在本仓库归档的演化资料。
 
 ## 恒定 G 储能背景
 
