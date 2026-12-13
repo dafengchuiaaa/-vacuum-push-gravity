@@ -4,11 +4,11 @@
 
 **空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
-[![深空循环动画：四颗行星沿不同轨道公转，同时各自自转](assets/spinning-nebula-orbits.svg)](research/dark-matter-index.md)
+[![深空循环动画：四颗行星沿不同轨道公转，同时各自自转](assets/spinning-nebula-orbits.svg)](#model-foundation)
 
 <sub>概念动画，轨道与网格形变不代表数值模拟结果。</sub>
 
-[暗物质与星系主线](research/dark-matter-index.md) · [K 的伪 3D 对数曲线](assets/log-compliance-cover.svg) · [公式原文](research/model-symbols.md#场强与相对强度的换算)
+[模型起点](#model-foundation) · [分层导览](research/README.md) · [论文与复算](research/README.md#论文与复算附件)
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
@@ -19,11 +19,17 @@
 
 </div>
 
+<a id="model-foundation"></a>
+
+## 01 / 一句话模型
+
+点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
+
+均匀的方向推力在静态弱场的净力积分中相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙膨胀用同一历元的背景场强与总能量密度。
+
 > **单位制**：正文和场方程与量纲表采用 $c=\hbar=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
-**本轮主线：[暗物质与星系](research/dark-matter-index.md)** · [研究导航](research/README.md) · [第九版论文与复算附件](research/README.md#论文与复算附件) · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
-
-## 场负载、场顺应率与通用场强
+### 场负载、场顺应率与通用场强
 
 | 符号 | 含义 |
 |---|---|
@@ -48,7 +54,7 @@ $$
 
 这里 $\gamma_{g,0}$ 为低负载极限场强。宇宙尺度因子写作 $a=(1+z)^{-1}$。背景耦合和局域读出分别定标，历史储能拟合有自己的尺度约定。[现行符号与定标](research/model-symbols.md#场强与相对强度的换算) · [历史有界 K 拟合](research/2026-12-06-bounded-k.md#沿膨胀方向写状态曲线)
 
-### 弱场引力与场强换算
+#### 弱场引力与场强换算
 
 ```math
 \Delta E=Mc^2,\qquad
@@ -56,48 +62,40 @@ $$
 \gamma_g(\lambda)=\frac{G(\lambda)}{c^2}.
 ```
 
-## 弱场引力与高能粒子场
-
 [场方程与量纲表](research/unified-field-natural-units.md)列出弱场积分、方向响应、候选规范场作用量与 SI 换算。弱场模型以扣除参考背景后的超额能量密度为源。在固定几何、单一紧致源主导的条件下，两态力律给出净能量输入与试体受力变化的关系。[能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
 
-超高能粒子场的初步实验核对采用了 CMS 的强耦合跑动数据和 Super-Kamiokande 的质子衰变寿命下限。三种规范耦合的共同匹配、同一粒子谱给出的质子衰变率，以及曲率耦合到局域引力的匹配，仍待完成。[CMS 实验](https://arxiv.org/abs/2404.16082) · [Super-Kamiokande 实验](https://doi.org/10.1103/PhysRevD.102.112011)
+[普通张量表达](research/model-symbols.md#空间推力引力的普通张量表达) · [三维弱场叠加](weak-field-superposition.md) · [有界 $K$ 的对数曲线图](assets/log-compliance-cover.svg)
 
-## 00 / 快速入口
+<a id="scale-tests"></a>
 
-| 模块 | 内容 | 直达 |
-|---|---|---|
-| **暗物质与星系** | 外圈留出、三维静态暗晕几何、银河系演化的资料边界 | [主线入口](research/dark-matter-index.md) |
-| 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
-| 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
-| 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
-| 变 $G$ 主线 | 场负载 $\lambda$、场顺应率 $K(\lambda)$、通用场强 $\gamma_g(\lambda)$ 与对数响应 $\mathcal S(\lambda)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
-| 储能背景对照（恒定 G） | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) · [DES 与 Pantheon+ 载荷弛豫试验](research/README.md#恒定-g-储能背景) |
-| 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
-| $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
-| 六道续题 | 局域场强与太阳系约束、早期热史、超新星、增长、ISW 与标准警笛；附分类目录 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
-| 进阶与新增观测检验 | 理论骨架、早期宇宙、距离几何、结构各向异性与高能传播，共十九题；附分类目录 | [第十六至第三十四题](research/2026-12-06-boss-questions.md) |
-| 观测接口公式 | 距离与传播、结构增长及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
-| 独立脚本 | 单超新星对照与径向 BAO 反推 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
-| 黑洞套壳与列车模型 | 我为人类献上的礼物 | [分支文档](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md) |
-| 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
+## 02 / 从局域核对到大尺度
 
-## 01 / 一句话模型
+从同一套定义出发，分别检查近邻体系、星系和宇宙背景。各尺度的定标、数据与适用条件分开记录。
 
-点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
+### 局域与近邻体系
 
-均匀的方向推力在静态弱场的净力积分中相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙膨胀用同一历元的背景场强与总能量密度。
+先用[地月测距](research/2026-12-06-earth-moon-ranging.md)核对局域换算，再看[水脉泽距离重标定](research/2026-12-06-maser-recalibration.md)怎样衔接到星系尺度。两项核对各沿用原文的输入和定标。
 
-既有储能对照采用有界储能刻度 $K$，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
+### 星系尺度：旋转曲线与暗物质
 
-[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
-
-[历史模型归档](#history) · [归档模型公式](research/model-symbols.md#附录历史模型与文献对照)
-
-## 02 / 变 $G$ 主线、观测对照与中子星支线
+从给定的重子剖面出发，先看 [SPARC 留出与外圈外推、NGC 7331 静态壳层](research/dark-matter-index.md)，再看哪些问题需要银河系演化资料。旋转曲线核对、静态暗晕积分和暗晕形成各自回答不同的问题。
 
 ### 宇宙学观测对照与定标
 
 历史距离对照固定 $G=G_0$，其常数背景采用观测定标的 $\Lambda$。后来的晚期距离、增长和早期热史试算采用了已撤回的场强换算，结果留在提交历史。现行背景保留 $G_{\rm bg}(a)=c^2\gamma_{g,\rm bg}(a)$。
+
+既有储能对照采用有界储能刻度 $K$，早期刻度沿用标准物质与辐射背景。端点、储能历史与 GR 背景方程见[空间场骨架](research/2026-12-04-space-field.md)。
+
+[背景膨胀与共动能量账](research/model-symbols.md#背景膨胀与共动能量账) · [恒定 G 储能背景](research/README.md#恒定-g-储能背景) · [观测与脚本](research/README.md#观测与脚本)
+
+<a id="extensions"></a>
+<a id="02--变-g-主线观测对照与中子星支线"></a>
+
+## 03 / 专题延伸
+
+### 弱场引力与高能粒子场
+
+超高能粒子场的初步实验核对采用了 CMS 的强耦合跑动数据和 Super-Kamiokande 的质子衰变寿命下限。三种规范耦合的共同匹配、同一粒子谱给出的质子衰变率，以及曲率耦合到局域引力的匹配，仍待完成。[CMS 实验](https://arxiv.org/abs/2404.16082) · [Super-Kamiokande 实验](https://doi.org/10.1103/PhysRevD.102.112011)
 
 ### 中子星支线 v2.2：有质量 DEF 的最小作用量
 
@@ -126,7 +124,7 @@ $$
 
 对物理能量密度 $\tilde\varepsilon$、压强 $\tilde p$ 的完美流体，有 $T_*=\mathcal A^4(-\tilde\varepsilon+3\tilde p)$。在 $\beta_s<0$ 且 $T_*<0$ 的星内区域，有效质量平方可能变负。若这一条件在足够大的区域内成立，零场解可能失稳，恒星可出现非零的标量场。核物质的压强与密度共同决定这一过程。
 
-### 基准参数与中子星算例
+#### 基准参数与中子星算例
 
 考察区间为 $\beta_s\in[-10,-4.5]$、$m_\chi\in[10^{-16},10^{-13}]\,\mathrm{eV}$（自然单位）。下表只计算 **$\beta_s=-5$、$m_\chi=10^{-14}\,\mathrm{eV}$**。该点的约化康普顿长度约为 19,733 km。区间其余部分的观测可行性须逐点检验。**量纲注记：** 当前作用量把 $\chi$ 取为无量纲标量场，故 $\beta_s$ 为无量纲耦合；$\beta_s=-5$ 与作用量归一化一致。若改取 canonical 标量场，须同时重写动能项和耦合归一化。详见[符号量纲核查](research/model-symbols.md#中子星强场支线)。
 
@@ -141,21 +139,54 @@ $$
 
 半径差按舍入前的数值计算。将星外积分边界从两倍约化康普顿长度推到四倍，并收紧积分容差，四个标量化半径的变化均小于 1 m。两种状态方程在 $1.4\,M_\odot$ 处给出相反方向的小偏移，在 $2.0\,M_\odot$ 处都给出较大的半径增量。数值收敛只检验了静态解；各分支的径向稳定性仍待计算。
 
-### 观测约束的边界
+#### 观测约束的边界
 
 - **NICER 半径。** J0437–4715 的质量约为 $1.418\,M_\odot$，报告半径为 $11.36^{+0.95}_{-0.63}$ km，与两组低质量算例的半径尺度相容。对 J0740+6620，Salmi 等给出 $M=2.073\pm0.069\,M_\odot$、$R=12.49^{+1.28}_{-0.88}$ km。APR4_EPP 在 $2.08\,M_\odot$ 给出 11.53 km，略低于该分析的 68% 边际半径区间下沿 11.61 km。SLy 非零场分支在已扫描的转折附近达到约 $2.05\,M_\odot$。这些是静态半径对照；统计检验还需在物理度规下拟合旋转星的 X 射线脉冲轮廓。[J0437 观测](https://xmm-tools.cosmos.esa.int/external/xmm_science/workshop/2024_science/presentations/DChoudhury.pdf) · [J0740 观测](https://doi.org/10.3847/1538-4357/ad5f1f)
 - **脉冲双星与 GW170817。** 基准点的标量传播阈值约为 2.42 Hz，远高于小时级双星的轨道频率，但双中子星末期旋近的辐射谐波可以超过阈值。已有同类模型的计算表明，若两颗星在远距离时已自发标量化，GW170817 的相位演化可能对轻标量和强耦合构成显著限制。越过阈值只允许相应谐波传播；相位偏移的大小还取决于成员星各自的标量荷。判定本基准点还需计算相应质量下的标量荷、张量与标量的耦合潮汐响应，并与旋近波形联合比较。**本算例尚未证明同时通过 NICER 和 GW170817。** [有质量标量的双星旋近计算](https://doi.org/10.1103/PhysRevD.108.064057) · [标量—张量潮汐响应](https://doi.org/10.1103/PhysRevD.108.124073)
 - **黑洞超辐射。** 即使模型不假定视界发生形变，有质量标量仍受旋转黑洞观测约束。不同自旋样本、黑洞演化史和标量自相互作用假设对应不同排除区间；给定的质量窗口是研究范围，其边缘与部分约束重叠。[GWTC-2 黑洞自旋分析](https://doi.org/10.1103/PhysRevLett.126.151102) · [超辐射约束汇总](https://dev.centra.tecnico.ulisboa.pt/network/grit/files/superradiantbounds/)
 
-### 真空能与局域响应的匹配
+#### 真空能与局域响应的匹配
 
 作用量中的 $\Lambda$ 决定背景引力，$m_\chi$ 决定平衡态附近的回复尺度，$\beta_s$ 决定物质对形变的耦合。给标量势加一个常数会改变真空能，却会保留势在平衡点的二阶导数。因此，要从同一真空态推出背景能密度 $\varepsilon_{\rm vac}$ 与局部压缩场，还需要一条独立的微观关系，把势在平衡点的值、规范归一化后的曲率以及物质耦合联系起来。当前可直接接受观测检验的是上述有限程标量—张量模型。
 
 **下一步强场检验。** 先在 GW170817 成员星的质量范围计算标量荷与耦合四极潮汐 Love 数，再比较带标量相互作用的旋近波形。后续计划向较大 $m_\chi$、较短作用程 $\bar\lambda_\chi=\hbar/(m_\chi c)$ 移动，逐点重算标量化是否仍发生、分支是否稳定，并复核双星与超辐射界限。短程窗口是待扫描方案，目前仅上述基准点完成了静态半径计算。
 
+### 其他独立专题
+
+[Navier–Stokes：方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68) · [NS 全空间与周期问题导航](research/README.md#ns-research) · [量子引力、热场和黑洞套壳](research/README.md#专题与历史)
+
+<a id="00--快速入口"></a>
+
+## 04 / 资料速查
+
+[第九版论文与复算附件](research/README.md#论文与复算附件) · [完整研究导航](research/README.md)
+
+| 模块 | 内容 | 直达 |
+|---|---|---|
+| 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
+| 变 $G$ 主线 | 场负载 $\lambda$、场顺应率 $K(\lambda)$、通用场强 $\gamma_g(\lambda)$ 与对数响应 $\mathcal S(\lambda)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
+| 观测接口公式 | 距离与传播、结构增长及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
+| 独立脚本 | 单超新星对照与径向 BAO 反推 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
+| 暗物质与星系 | 外圈留出、三维静态暗晕几何、银河系演化的资料边界 | [星系尺度专题](research/dark-matter-index.md) |
+| 储能背景对照（恒定 G） | 有界曲线、能量密度与既有拟合 | [有界 K](research/2026-12-06-bounded-k.md) · [DES 与 Pantheon+ 载荷弛豫试验](research/README.md#恒定-g-储能背景) |
+| 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
+| 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
+| 黑洞套壳与列车模型 | 我为人类献上的礼物 | [分支文档](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md) |
+| 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
+| $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
+| 六道续题 | 局域场强与太阳系约束、早期热史、超新星、增长、ISW 与标准警笛；附分类目录 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
+| 进阶与新增观测检验 | 理论骨架、早期宇宙、距离几何、结构各向异性与高能传播，共十九题；附分类目录 | [第十六至第三十四题](research/2026-12-06-boss-questions.md) |
+| 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
+
+[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
+
+[历史模型归档](#history) · [归档模型公式](research/model-symbols.md#附录历史模型与文献对照)
+
 <a id="open-questions"></a>
 
-## 03 / 下一阶段待检验的开放猜想
+<a id="03--下一阶段待检验的开放猜想"></a>
+
+## 05 / 下一阶段待检验的开放猜想
 
 [2026-12-04 阶段记录：有限储能的空间斥力场](research/2026-12-04-space-field.md) 汇总容量稀释、暗物质束缚相与视界张力猜想，并记录两项沿用标准距离关系的超新星检验。
 
@@ -179,7 +210,9 @@ DESI DR2 与其他观测组合给出了继续检验暗能量演化的动机，�
 
 <a id="history"></a>
 
-## 04 / 历史模型归档
+<a id="04--历史模型归档"></a>
+
+## 06 / 历史模型归档
 
 **已归档的数值对照。**
 
