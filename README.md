@@ -4,7 +4,9 @@
 
 **空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
-[![轨道概念动画：四颗行星绕黑洞公转，网格凹陷跟着移动](assets/orbiting-gravity-wells.svg)](research/dark-matter-index.md)
+[![深空概念动画：圆形网格开口下方的黑洞，以及四条内外公转轨道](assets/deep-space-orbits.svg)](research/dark-matter-index.md)
+
+<sub>概念动画，轨道与网格形变不代表数值模拟结果。</sub>
 
 [暗物质与星系主线](research/dark-matter-index.md) · [K 的伪 3D 对数曲线](assets/log-compliance-cover.svg) · [公式原文](research/model-symbols.md#场强与相对强度的换算)
 
