@@ -8,7 +8,7 @@
 
 <sub>概念动画，轨道与网格形变不代表数值模拟结果。</sub>
 
-[模型起点](#model-foundation) · [张量方程](#weak-field-tensor) · [分层导览](research/README.md) · [论文与复算](research/README.md#论文与复算附件)
+[导航](#navigation) · [张量方程](#weak-field-tensor) · [论文与复算](research/README.md#论文与复算附件)
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
@@ -20,12 +20,25 @@
 </div>
 
 <a id="model-foundation"></a>
-
-## 01 / 一句话模型
+<a id="01--一句话模型"></a>
 
 点源的弱场加速度朝向源。[换算与定标](research/model-symbols.md#场强与相对强度的换算)
 
 均匀的方向推力在静态弱场的净力积分中相消。超额能量减弱其所在方向传来的推力，留下朝向源的净加速度。宇宙膨胀用同一历元的背景场强与总能量密度。
+
+<a id="navigation"></a>
+
+## 导航
+
+1. [模型与方程](#model-equations) · [三维弱场张量式](#weak-field-tensor)
+2. [变 G 主线](research/model-symbols.md#场强与相对强度的换算)：场负载、顺应率与场强换算。
+   - [小题狂做：第 1–9 题](research/2026-12-06-nine-questions.md) · [第 10–15 题](research/2026-12-06-follow-up-questions.md) · [第 16–34 题](research/2026-12-06-boss-questions.md)
+3. [从局域核对到大尺度](#scale-tests)：地月测距、星系、宇宙背景。
+4. [论文与复算附件](research/README.md#论文与复算附件) · [完整研究导航](research/README.md) · [独立专题](#extensions)
+
+<a id="model-equations"></a>
+
+## 01 / 模型与方程
 
 > **单位制**：正文和场方程与量纲表采用 $c=\hbar=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
@@ -183,7 +196,6 @@ $$
 | 模块 | 内容 | 直达 |
 |---|---|---|
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
-| 变 $G$ 主线 | 场负载 $\lambda$、场顺应率 $K(\lambda)$、通用场强 $\gamma_g(\lambda)$ 与对数响应 $\mathcal S(\lambda)$ | [现行约定](research/model-symbols.md#场强与相对强度的换算) |
 | 观测接口公式 | 距离与传播、结构增长及加性 ISW | [通用关系](research/model-symbols.md#观测接口通用关系) |
 | 独立脚本 | 单超新星对照与径向 BAO 反推 | [supernova_check.py](research/supernova_check.py) · [variable_g_check.py](research/variable_g_check.py) |
 | 暗物质与星系 | 外圈留出、三维静态暗晕几何、银河系演化的资料边界 | [星系尺度专题](research/dark-matter-index.md) |
@@ -191,13 +203,10 @@ $$
 | 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 黑洞套壳与列车模型 | 我为人类献上的礼物 | [分支文档](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md) |
-| 九题复核 | 哈勃张力、$\Lambda$、$S_8$、量子引力与时间箭头；附分类目录 | [小题狂做 · 第一至第九题](research/2026-12-06-nine-questions.md) |
 | $\Lambda$ 与 $10^{-122}$ | 两条观测定标、纯能量消元与普朗克尺度对照 | [第二题补充](research/2026-12-06-nine-questions.md#cosmological-constant) |
-| 六道续题 | 局域场强与太阳系约束、早期热史、超新星、增长、ISW 与标准警笛；附分类目录 | [第十至第十五题](research/2026-12-06-follow-up-questions.md) |
-| 进阶与新增观测检验 | 理论骨架、早期宇宙、距离几何、结构各向异性与高能传播，共十九题；附分类目录 | [第十六至第三十四题](research/2026-12-06-boss-questions.md) |
 | 历史档案 | 弃用、搁置与文献对照路线 | [归档模型公式](research/model-symbols.md#附录历史模型与文献对照) |
 
-[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md) · [小题狂做](research/2026-12-06-nine-questions.md)
+[有界 K 的公式、拟合与研究手记](research/2026-12-06-bounded-k.md) · [12 月 6 日会话交接](research/2026-12-06-handoff.md)
 
 [历史模型归档](#history) · [归档模型公式](research/model-symbols.md#附录历史模型与文献对照)
 
