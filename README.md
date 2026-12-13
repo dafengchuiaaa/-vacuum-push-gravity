@@ -4,7 +4,9 @@
 
 **空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
-[![K 的对数曲线：对数赔率、场顺应率与 50% 拐点](assets/log-compliance-cover.svg)](research/model-symbols.md#场强与相对强度的换算)
+[![引力井概念动画：星球压出不同深度的凹陷，黑洞位于网格破口下方](assets/gravity-well-cover.svg)](research/dark-matter-index.md)
+
+[暗物质与星系主线](research/dark-matter-index.md) · [K 的伪 3D 对数曲线](assets/log-compliance-cover.svg) · [公式原文](research/model-symbols.md#场强与相对强度的换算)
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
