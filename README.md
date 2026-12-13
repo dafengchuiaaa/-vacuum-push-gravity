@@ -4,7 +4,7 @@
 
 **空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
-[![深空概念动画：圆形网格开口下方的黑洞，以及四条内外公转轨道](assets/deep-space-orbits.svg)](research/dark-matter-index.md)
+[![深空概念动画：四颗行星各循一道渐隐光弧，围绕网格圆形开口下的黑洞](assets/orbital-light-arcs.svg)](research/dark-matter-index.md)
 
 <sub>概念动画，轨道与网格形变不代表数值模拟结果。</sub>
 
