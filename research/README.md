@@ -4,10 +4,14 @@
 
 <a id="先从这里找"></a>
 
+## 阅读顺序
+
 1. [模型定义、量纲、张量与弱场叠加](#场论主线)
-2. [从近邻体系到星系与宇宙背景](#nearby-tests)
-3. [观测脚本与论文复算](#观测与脚本)
-4. [独立专题与历史](#专题与历史)
+2. [变 G 主线](model-symbols.md#场强与相对强度的换算)
+   - [小题狂做：第 1–9 题](2026-12-06-nine-questions.md) · [第 10–15 题](2026-12-06-follow-up-questions.md) · [第 16–34 题](2026-12-06-boss-questions.md)
+3. [从近邻体系到星系与宇宙背景](#nearby-tests)
+4. [论文与复算附件](#论文与复算附件) · [观测与脚本](#观测与脚本)
+5. [独立专题与历史](#专题与历史)
 
 ## 场论主线
 
@@ -62,7 +66,7 @@
 - **热力专题（待验证）：** [热力学与热场](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/thermal-research.md) · [玻璃化量热对照](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/thermal-research/research/glass-transition-thermal-response.md) · [有限质量粒子的热学算例](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/c6ae291c43d6ddc795fa78caad896b3d5156d708/research/ultrahigh-energy-benchmarks.md#三跨过电子质量尺度的热能与熵)。
 - **专题分支：** [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) · [黑洞套壳与隧道候选模型](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/black-hole-tunnel-formulas/research/black_hole_tunnel_formulas.md)。
 - **历史模型和比较：** [12 月 4 日空间场骨架](2026-12-04-space-field.md) · [体积增长幂律](2026-12-05-background-fit.md) · [自由峰位](2026-12-05-storage-peak.md) · [历史公式附录](model-symbols.md#附录历史模型与文献对照) · [双圆盘脚本](../dual_disk.py)及[图](../dual-disk-constraints.svg)。
-- **按题查：** [第一至九题](2026-12-06-nine-questions.md) · [第十至十五题](2026-12-06-follow-up-questions.md) · [第十六至三十四题](2026-12-06-boss-questions.md) · [专题随记：宇宙真理](宇宙真理.md)。
+- **专题随记：** [专题随记：宇宙真理](宇宙真理.md)。
 - **交接：** [12 月 4 日](2026-12-04-handoff.md) · [12 月 6 日](2026-12-06-handoff.md) · [NS 符号续算](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/2026-12-09-ns-symbolic-ledger.md)。复算时优先用各手记注明的基线；继续研究时沿相应分支看最新版本。
 
 新增记录时，把**公式、数据／脚本、结果与限制**放在同一条研究入口下。跨分支的定稿引用固定提交；旧稿保留原链接，在导航里标明历史、条件结果或待验证。
