@@ -8,7 +8,7 @@
 
 <sub>概念动画，轨道与网格形变不代表数值模拟结果。</sub>
 
-[模型起点](#model-foundation) · [分层导览](research/README.md) · [论文与复算](research/README.md#论文与复算附件)
+[模型起点](#model-foundation) · [张量方程](#weak-field-tensor) · [分层导览](research/README.md) · [论文与复算](research/README.md#论文与复算附件)
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
@@ -63,6 +63,25 @@ $$
 ```
 
 [场方程与量纲表](research/unified-field-natural-units.md)列出弱场积分、方向响应、候选规范场作用量与 SI 换算。弱场模型以扣除参考背景后的超额能量密度为源。在固定几何、单一紧致源主导的条件下，两态力律给出净能量输入与试体受力变化的关系。[能量输入与力变化](research/model-symbols.md#从能量输入预测力的变化)
+
+<a id="weak-field-tensor"></a>
+
+#### 空间推力引力的张量方程
+
+在局域弱场的正交坐标中，把扣除背景后的能量密度 $\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm bg}$ 作为源，$\gamma_g^{ij}$ 给出各方向的场强响应。
+
+```math
+\begin{aligned}
+g^i(\mathbf x)
+&=\gamma_g^{ij}(\mathbf x)
+\int_{\mathbb R^3} \frac{(y-x)_j}{|\mathbf y-\mathbf x|^3}
+\,\delta\varepsilon(\mathbf y)\,d^3y,\\
+\gamma_g^{ij}&=\gamma_g(\lambda)\delta^{ij}
+\qquad \text{（各向同性）}.
+\end{aligned}
+```
+
+各向同性时，三个方向用同一个 $\gamma_g(\lambda)$；一般的各向异性响应还需给出本构关系。
 
 [普通张量表达](research/model-symbols.md#空间推力引力的普通张量表达) · [三维弱场叠加](weak-field-superposition.md) · [有界 $K$ 的对数曲线图](assets/log-compliance-cover.svg)
 
