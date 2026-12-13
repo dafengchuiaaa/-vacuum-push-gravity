@@ -10,7 +10,7 @@
 
 </div>
 
-[原始引力式](#弱场引力定标) · [场负载与顺应率](#场强与相对强度的换算) · [历史储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [观测接口通用关系](#观测接口通用关系) · [小题狂做 · 哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
+[原始引力式](#弱场引力定标) · [普通张量表达](#空间推力引力的普通张量表达) · [场负载与顺应率](#场强与相对强度的换算) · [历史储能密度](#有界剩余强度与密度峰) · [背景膨胀与总能量密度](#背景膨胀与共动能量账) · [观测接口通用关系](#观测接口通用关系) · [小题狂做 · 哈勃张力](2026-12-06-nine-questions.md#第一题哈勃张力)
 
 [距离与似然](#距离声学尺度与拟合) · [结构增长](#线性结构增长) · [局域黑洞](#球对称黑洞临界面) · [中子星强场](#中子星强场支线) · [待验证猜想](#待验证的能量交换与边界猜想) · [符号与单位](#符号单位与原稿对照) · [历史模型附录](#附录历史模型与文献对照)
 
@@ -93,6 +93,151 @@ $$
 其中 $r$ 为源心到探测器的距离（GeV⁻¹），$M$ 为普通砝码质量（GeV），$\Delta E\simeq Mc^2$ 为超额能量（GeV）；$|\mathbf g|$ 为加速度幅值（GeV）。由 $|\mathbf g|=\gamma_g(\lambda)\Delta E/r^2$ 可得 $\gamma_g(\lambda)=|\mathbf g|r^2/\Delta E$，单位为 GeV⁻²；$G(\lambda)=\gamma_g(\lambda)c^2$ 在自然单位下与 $\gamma_g(\lambda)$ 同单位、同数值。
 
 $G=c^2\gamma_g$ 适用于同一环境。扭秤定标其所处环境的有效场强 $\Gamma_{\rm lab}$。极限场强 $\gamma_{g,0}$ 和今天的背景耦合各需相应定标。
+
+## 空间推力引力的普通张量表达
+
+沿用[论文](../投稿稿/vacuum-push-theory-revised.tex)第 I、II、IV、V 节的物理量。局域弱场取正交笛卡尔坐标，空间指标 $i,j,k=1,2,3$，用 $\delta_{ij}$ 升降，重复的上下指标求和。物体标签 $A,B,C$ 不参与指标求和。以下把三个问题分开写。
+
+| 要读出的量 | 张量表达 | 物理含义 |
+|---|---|---|
+| 一点上的作用 | $g^i$ | 单位质量受到的合推力 |
+| 相邻探针的差异 | $(\partial_j g^i)\Delta x^j$ | 沿给定间隔的一阶加速度差 |
+| 各方向的总汇聚 | $-\partial_i g^i$ | 加速度场的负散度，单位为 $\mathrm{s^{-2}}$ |
+
+### 1　两体与多体
+
+令 $r_{AB}^i=x_B^i-x_A^i$，$r_{AB}^2=\delta_{ij}r_{AB}^i r_{AB}^j$。论文的两体力和合力为
+
+$$
+\boxed{
+F^i_{A\gets B}=c^2\gamma_{AB}m_A m_B
+\frac{r_{AB}^i}{r_{AB}^3}},
+\qquad
+F_A^i=\sum_{B\ne A}F^i_{A\gets B}.
+$$
+
+交换端点时，$\gamma_{BA}=\gamma_{AB}$，$r_{BA}^i=-r_{AB}^i$，故 $F^i_{B\gets A}=-F^i_{A\gets B}$。第三体 $C$ 直接贡献 $F^i_{A\gets C}$，还通过 $r_{AC}^{-2}+r_{BC}^{-2}$ 影响 $AB$ 的状态。后者是对称的标量距离因子，如何归一化并合成物理对负载 $\lambda$ 尚待给定。
+
+### 2　连续源与场强响应
+
+论文第 II 节已经给出二阶响应张量。把各向同性条件写在同一式旁，就能看清原式用到了哪些分量。
+
+$$
+\boxed{
+g^i(\mathbf x)=\gamma_g^{ij}(\mathbf x)
+\int_{\mathbb R^3}
+\frac{(y-x)_j}{|\mathbf y-\mathbf x|^3}
+\,\delta\varepsilon(\mathbf y)\,d^3y
+},
+\qquad
+\underbrace{\gamma_g^{ij}=\gamma_g(\lambda)\delta^{ij}}_{\text{各向同性原式}} .
+$$
+
+$\delta\varepsilon=\varepsilon_{\rm tot}-\varepsilon_{\rm bg}$，$E_{\rm ex}=\int\delta\varepsilon\,d^3y$。积分按源体元累加，系数按物理对取值。各向同性时三个方向共用同一标量场强，每个输出分量只取积分的对应分量。一般的 $\gamma_g^{ij}$ 可以混合方向，属于论文的候选扩展，尚缺本构关系。
+
+**场强响应与场的空间变化是两个不同的二阶张量。** $\gamma_g^{ij}$ 的 SI 单位为 $\mathrm{m\,kg^{-1}}$，$\partial_j g^i$ 的单位为 $\mathrm{s^{-2}}$。即使前者各向同性，后者也可以沿径向与横向取不同的值。
+
+### 3　相邻探针沿哪个方向分开
+
+在同一物理对、系数空间均匀的保守弱场下，$g^i=-\partial^i\Phi_g$。将加速度梯度拆成迹和无迹部分，利用论文的泊松方程得到
+
+$$
+\boxed{
+\partial_j g^i=
+-\frac{4\pi}{3}\gamma_g(\lambda)\,\delta\varepsilon\,\delta^i{}_j
+-\left(\partial^i\partial_j\Phi_g
+-\frac{\delta^i{}_j}{3}\nabla^2\Phi_g\right)} .
+$$
+
+第一项在三个方向上相等。括号内的迹为零，记录方向间的差别。对上式缩并 $i=j$，恰好恢复 $\partial_i g^i=-4\pi\gamma_g(\lambda)\delta\varepsilon$。这里的 $1/3$ 来自 $\delta^i{}_i=3$，只在分解迹时出现。
+
+对原点正点源，取向外为正，$r>0$，$\hat r^i=x^i/r$。此时
+
+$$
+g^i=-\frac{\gamma_g(\lambda)E_{\rm ex}}{r^2}\hat r^i,
+\qquad
+\partial_jg^i=\frac{\gamma_g(\lambda)E_{\rm ex}}{r^3}
+\left(3\hat r^i\hat r_j-\delta^i{}_j\right).
+$$
+
+把间隔 $\Delta x^i$ 投影到径向和横向，分别有
+
+$$
+\Delta x_\parallel^i=\hat r^i\hat r_j\Delta x^j,\qquad
+\Delta x_\perp^i=(\delta^i{}_j-\hat r^i\hat r_j)\Delta x^j .
+$$
+
+在 $|\Delta\mathbf x|\ll r$ 时，两个探针的加速度差为
+
+$$
+\boxed{\displaystyle
+\Delta g^i\simeq\frac{\gamma_g(\lambda)E_{\rm ex}}{r^3}
+\left(2\Delta x_\parallel^i-\Delta x_\perp^i\right)} .
+$$
+
+例如把第一轴指向径向，间隔为 $(\ell,\ell,0)$，加速度差就正比于 $(2\ell,-\ell,0)$。第三轴没有贡献。点源外的迹为零，依然存在径向拉伸和横向压缩。
+
+对有限间隔，直接用两端的 $g^i$ 相减。若考察物质团当时是否收缩，需要其体积变化率。加速度梯度本身不能给出当前速度，也不能据此指定空间自身的运动或能量通量。
+
+### 4　固定几何，改变源的状态
+
+同一探针在同一位置测量两个静态单极源状态，$F_r=\hat r_i F^i$。沿用 $\delta_{21}X=X_2-X_1$，
+
+$$
+\delta_{21}F^i
+=-\frac{m_{\rm t}\hat r^i}{r^2}
+\delta_{21}\!\left[\gamma_g(\lambda)E_{\rm ex}\right],
+\qquad
+\delta_{21}F_r=-\frac{m_{\rm t}}{r^2}
+\delta_{21}\!\left[\gamma_g(\lambda)E_{\rm ex}\right].
+$$
+
+局域负载和顺应率都是标量。论文保留能量实验的候选读出为
+
+$$
+\lambda=\frac{|g_r(r_\ast)|}{g_{\rm ref}},\qquad
+K(\lambda)=\frac{1}{1+(\lambda/\lambda_K)^{n_K}},\qquad
+\gamma_g(\lambda)=\gamma_{g,0}K(\lambda).
+$$
+
+定标半径 $r_\ast$ 固定。孤立物理对仅改变间距时保持已定标的负载。取 $x=|F_{r,2}|/|F_{r,1}|$，论文预测仍为 $1+\Delta E_{\rm in}/E_1=xK(\lambda_1)/K(x\lambda_1)$。
+
+### 5　同一能量动量张量的两种读出
+
+按论文取 $c=1$、度规号差 $(-,+,+,+)$。希腊指标取 $0,1,2,3$。在观察者的局域正交系中，其单位四速度 $u^\mu=(1,0,0,0)$，$u_\mu u^\mu=-1$。论文第 IV 节的分量写成分块矩阵为
+
+$$
+T^{\mu\nu}=
+\begin{pmatrix}
+\varepsilon_{\rm tot}&q^j\\
+q^i&p\delta^{ij}+\pi^{ij}
+\end{pmatrix},
+\qquad \delta_{ij}\pi^{ij}=0 .
+$$
+
+沿观察者时间方向作两次投影，$T^{\mu\nu}u_\mu u_\nu=T^{00}$。由此可以并列写出两个源项。
+
+$$
+\begin{aligned}
+\text{局域弱场}\qquad
+\delta\varepsilon&=T^{\mu\nu}u_\mu u_\nu-\varepsilon_{\rm bg},\\
+\text{均匀背景}\qquad
+H^2(a)&=\frac{8\pi}{3}\gamma_{g,\rm bg}(a)
+\,T^{\mu\nu}u_\mu u_\nu .
+\end{aligned}
+$$
+
+第一行取局域参考系，扣除均匀背景。第二行取共动观察者，计入全部成分各一次。投影只选出能量密度。显著能流、压强及剪切应力如何参与引力响应，仍需场方程。
+
+恢复 $G_{\rm bg}(a)=c^2\gamma_{g,\rm bg}(K(a))$，令 $U_{\rm tot}=V_0a^3\varepsilon_{\rm tot}$、$\dot U_{\rm tot}>0$。在膨胀支上原式给出
+
+$$
+\frac{\ddot a}{a}=\frac{H^2}{2}
+\left(\frac{d\ln G_{\rm bg}}{d\ln a}
++\frac{d\ln U_{\rm tot}}{d\ln a}-1\right).
+$$
+
+背景 $K(a)$ 与局域 $K(\lambda)$ 的自变量和定标仍分开。第 V 节径向 BAO 约束的仍是不同历元间 $\gamma_{g,\rm bg}\varepsilon_{\rm tot}$ 的比值。上述投影没有增加独立观测量，也未假定新的四维引力场方程。
 
 ## 场强与相对强度的换算
 
