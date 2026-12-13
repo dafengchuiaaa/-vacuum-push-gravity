@@ -4,7 +4,7 @@
 
 **空间斥力场（能量场）的弱场响应、变引力耦合与能量核验**
 
-[![暗物质与星系：橙色星盘与紫色壳层，几何动画示意](assets/dark-matter-hero.svg)](research/dark-matter-index.md)
+[![K 的对数曲线：对数赔率、场顺应率与 50% 拐点](assets/log-compliance-cover.svg)](research/model-symbols.md#场强与相对强度的换算)
 
 ![Status](https://img.shields.io/badge/status-research-1f6feb)
 ![Units](https://img.shields.io/badge/units-natural-7c3aed)
