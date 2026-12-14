@@ -13,8 +13,6 @@
 
 </div>
 
-**[置顶 · 银河三维演化计划与云端交接](research/galaxy-2026-12-14/PLAN.md)**
-
 > **单位制**：正文和场方程与量纲表采用 $c=\hbar=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
 **[研究导航](research/README.md)** · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
@@ -64,6 +62,7 @@ $$
 
 | 模块 | 内容 | 直达 |
 |---|---|---|
+| 银河三维演化 | 初态核对、已有实验与下一步任务 | [计划表与云端交接](research/galaxy-2026-12-14/PLAN.md) |
 | 量子引力 | 薛定谔–牛顿方程、普朗克尺度与量子波动 | [量子研究](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/codex/quantum-research/research/quantum-research.md) |
 | 超高能粒子场 | 规范场、重粒子退耦与曲率耦合 | [超高能粒子场研究](research/ultrahigh-energy-field.md) · [数值算例](research/ultrahigh-energy-benchmarks.md) |
 | 公式总表 | 符号、量纲、逐式字符注释 | [model-symbols.md](research/model-symbols.md) |
