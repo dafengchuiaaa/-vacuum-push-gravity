@@ -17,6 +17,8 @@
 
 **[研究导航](research/README.md)** · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
 
+**[银河旋臂、空间暗晕与引力透镜 · 2026-12-14 阶段研究记录](research/galaxy-2026-12-14/README.md)** · 三维星云、运动近邻、视线投影与七张数据表
+
 ## 场负载、场顺应率与通用场强
 
 | 符号 | 含义 |
