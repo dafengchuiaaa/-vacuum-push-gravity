@@ -13,6 +13,8 @@
 
 </div>
 
+**[置顶 · 银河三维演化计划与云端交接](research/galaxy-2026-12-14/PLAN.md)**
+
 > **单位制**：正文和场方程与量纲表采用 $c=\hbar=1$、度规号差 $(-,+,+,+)$，能量以 GeV 计。通用场强 $\gamma_g$ 与引力强度 $G$ 按 $G=c^2\gamma_g$ 换算，自然单位下均为 $\mathrm{GeV}^{-2}$。观测量按需要保留实用单位。
 
 **[研究导航](research/README.md)** · [统一符号](research/model-symbols.md) · [Navier–Stokes 方程总表](https://github.com/dafengchuiaaa/-vacuum-push-gravity/blob/48016bd33db991d17720a52eab09a9e3dc1ca147/research/field-acceleration-shear.md#L7-L68)
